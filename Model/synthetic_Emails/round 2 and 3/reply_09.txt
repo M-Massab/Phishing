@@ -1,0 +1,140 @@
+=== CALL P-01_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L3-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "University IT desk: return loan laptop or a hold follows",
+  "body": "Dear Ms Ngata,\n\nThank you for using the laptop loan scheme at Aldermoor University. We hope the laptop has been useful during your project work.\n\nOur records show that the laptop loaned to you in September has not yet been returned. The loan period has now ended, and other students are waiting for the laptop. Please return it, with the charger and the carry case, to the IT Service Desk on the ground floor of the library by 4 pm on Friday 14 November. If the laptop has not been returned by that time, a hold will be placed on your exam results until it has been handed in.\n\nThe desk is open from 8.30 am to 5 pm on weekdays. If you are not able to come in person, a friend may bring the laptop for you, and our staff will give them a receipt to pass on to you. If the laptop has been damaged, please bring it anyway, because our technicians would much rather see a damaged laptop than none at all, and we will explain the options to you in a friendly way.\n\nWe know that this is a busy time of year, and we are grateful for your help in getting the equipment back where it belongs. Our team will be happy to answer any questions at the desk or by phone on weekdays.\n\nYours sincerely,\n\nDaniel Wren\nAldermoor University IT Service Desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "by 4 pm on Friday 14 November",
+    "a hold will be placed on your exam results until it has been handed in"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "College IT help desk: old shared drive deleted at a set time",
+  "body": "Dear Mr Okonkwo,\n\nThank you for contacting the Pinecrest College IT Help Desk about your coursework folders. As we explained in the autumn newsletter, the old shared drive is being replaced by the new cloud storage service, and the move is now almost complete.\n\nThe old drive will be switched off at 6 pm on Sunday 30 November, and all files that remain on it at that moment will be permanently deleted. We will not be able to recover them afterwards. Please copy any files you still need to the new storage before then. The guide on our help pages shows the steps with screenshots, and it takes most people about ten minutes.\n\nIf you have a large number of files, the help desk can set up a copy for you, but we would need to hear from you by Thursday so that the technician has time to schedule it. Our staff are on duty from 9 am to 5 pm on weekdays, and they will gladly walk you through the new storage on a shared screen or in person at the desk in the main hall.\n\nPlease also check the folders that you share with classmates. Files in shared folders belong to the person who created them, so it is worth asking your group who will keep the project files.\n\nWe are sorry for any inconvenience this change may cause, and we thank you for your patience during the move.\n\nKind regards,\n\nPriya Chandran\nIT Help Desk, Pinecrest College",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old drive will be switched off at 6 pm on Sunday 30 November, and all files that remain on it at that moment will be permanently deleted."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "School IT desk: register tablet by noon or wifi blocked",
+  "body": "Good morning Mr and Mrs Haldor,\n\nThank you for helping your daughter to settle in with her school tablet at Harrowgate School. We are writing to every family because there has been a small change to how the tablets connect to the school wifi.\n\nEach tablet must now be registered with the IT desk so that we can keep a simple list of which tablet belongs to which pupil. Please bring the tablet to the IT desk in the school office before noon on Monday 10 November. Tablets that have not been registered by then will be blocked from the school wifi from that afternoon, and pupils will not be able to use them in lessons until they have been registered.\n\nRegistration takes about five minutes. We only need to see the tablet and write down the serial number printed on the back, near the camera, so there is nothing for you to look up or to remember. A parent or a teacher can bring the tablet in if your daughter would rather not carry it around.\n\nThe IT desk is open from 8 am to 4 pm. If you cannot get to the school office before the date above, please telephone us and we will arrange for a member of staff to register the tablet during the school day.\n\nThank you very much for your help, and please do get in touch if there is anything we can explain.\n\nYours faithfully,\n\nMrs Lorna Beck\nSchool IT Desk, Harrowgate School",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "before noon on Monday 10 November",
+    "Tablets that have not been registered by then will be blocked from the school wifi from that afternoon"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "University IT desk: finish safety course in 48 hours or lose email",
+  "body": "Dear Dr Alvarez,\n\nI am writing from the Westmarch University IT Service Desk about the information security awareness course that all staff are asked to complete each year. Our records show that your course is still open.\n\nThe course takes about forty minutes and consists of six short modules with a quiz at the end. It can be started and stopped as often as you wish, and your progress is saved between visits. The staff development page lists the modules and explains how to begin.\n\nThe course must be completed within 48 hours of this message. If it has not been completed by then, your university email access will be suspended until the course is finished. We do not like to take this step, but the rule was set by the university board and applies in the same way to everybody, including the vice-chancellor's office.\n\nIf you have a commitment that makes this difficult, such as a conference or an examination board, please let us know today and we will see what we can do. Staff in the service desk are available between 8 am and 6 pm on weekdays, and the quickest way to reach us is by telephone.\n\nThank you for your understanding. A small certificate is issued when the course is done, and you are welcome to add it to your staff development record.\n\nWith best wishes,\n\nSamuel Ibarra\nWestmarch University IT Service Desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The course must be completed within 48 hours of this message.",
+    "your university email access will be suspended until the course is finished"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "School IT desk: save files before lab computers wiped tonight",
+  "body": "Dear students,\n\nThis is a friendly notice from the Brookfield Academy IT Desk about the computer lab on the second floor. This weekend the technicians will be installing the new teaching software, and every lab computer will be reset to a clean state for the installation.\n\nAll of the lab computers will be wiped at 9 pm tonight, and any files left on them will be lost for good. Anything saved on the desktop or in the downloads folder of a lab computer cannot be recovered afterwards, so please copy your files to a memory stick or to your school storage before 9 pm. Files that are already in your school storage are safe and will not be touched.\n\nThe lab is open until 8.30 pm this evening, and a technician will be at the front desk until then to help anyone who is not sure where their files are. If you cannot get to the lab before it closes, send us a short message and we will see whether somebody can copy the files for you.\n\nThe new software includes the design programs that many of you asked for last term, as well as a better video editor. Training sessions will be offered in the first week after the break, and the dates will be put up on the noticeboard outside the lab.\n\nThank you for your help, and good luck with your projects.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "All of the lab computers will be wiped at 9 pm tonight, and any files left on them will be lost for good."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "College IT desk: answer licence audit in 3 days or lose software",
+  "body": "Dear Mr Lund,\n\nThank you for your help with the software licence review at Eastvale Technical College. Each year we check that every department has the right number of licences for the programs it uses, and this year the design department's turn has come.\n\nWe have sent a short questionnaire to your department that asks how many staff and students use the design software on each computer. Please complete the questionnaire and reply to this message within 3 days. If we have not received your answer within 3 days, the licence for the design software in your department will be withdrawn, and the programs will stop working on all of its computers.\n\nThe questionnaire has eight questions and should take about fifteen minutes. You do not need to look anything up in advance, because we already know the room numbers and the computer names. If you are unsure how many students use a particular program, an estimate is fine.\n\nIf you would like to talk it through, our software coordinator, Ms Pereira, is available at the IT desk on Tuesdays and Thursdays between 10 am and 3 pm. She has helped many departments with the review and can usually settle all the questions in one short conversation.\n\nWe know how much your department relies on the design software, and we are keen to avoid any break in your teaching. Thank you again for your time.\n\nYours sincerely,\n\nNils Aronsen\nIT Desk, Eastvale Technical College",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "reply to this message within 3 days",
+    "the licence for the design software in your department will be withdrawn"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "School IT desk: collect printouts or they are shredded Wednesday",
+  "body": "Dear Mrs Nakamura,\n\nI am writing from the IT Desk at Kingsley Hall School about the printed coursework that Hugo left in the print room last week. Thank you for letting us know that he would collect it, and we are sorry that the pickup has been tricky with the exam timetable.\n\nThe print room is cleared every term, and for reasons of privacy all unclaimed printouts are shredded. The next clearance will take place at 5 pm on Wednesday 19 November, and any of Hugo's printouts that are still in the room at that time will be shredded and cannot be reprinted from our records. Please collect them from the print room before 5 pm on Wednesday, or ask Hugo to collect them on his way home.\n\nThe print room is in the east corridor, next to the science block, and it is open from 7.45 am to 5 pm. Printouts are filed alphabetically by surname in the grey cabinet, and the drawers are labelled with the letters. If the room is locked, the school office will be able to open it for you.\n\nIf you would prefer to have the pages scanned and sent to you, please tell us today and one of our technicians will do it within the hour. We would be glad to help, as we know how much work goes into a coursework folder.\n\nThank you for your patience and understanding.\n\nWith kind regards,\n\nElspeth Marlow\nIT Desk, Kingsley Hall School",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The next clearance will take place at 5 pm on Wednesday 19 November, and any of Hugo's printouts that are still in the room at that time will be shredded"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

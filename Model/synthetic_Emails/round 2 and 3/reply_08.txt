@@ -1,0 +1,501 @@
+=== CALL H-13_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-13-L1-1",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "Cousin writes formally that the shared cottage statement is ready",
+  "body": "Dear Henrik,\n\nI am writing on behalf of the Lindqvist Cottage Committee to inform you that the seasonal statement for the shared cottage at Fjordvik is now ready to view. The statement sets out the running costs for the summer, including heating, the repair of the boat shed and the new roof tiles on the north side, together with the current balance for each branch of the family.\n\nYou will find the statement at [URL]. The summary page lists every item in the order in which it was entered, and the final page shows the balance for your branch. Where an entry is unclear, the committee has added a short note beside it, so that nobody has to guess what a particular line refers to.\n\nImportant: the committee would like every branch of the family to look through the statement and to let us know of any entry that seems wrong. We would be grateful for your comments in whatever form is convenient to you, whether by a short email or in person at the next gathering. The gathering takes place on Saturday 6 December at Aunt Karin's house, and the statement will be one of the items on the agenda.\n\nOn behalf of the committee, I should also like to thank all those who gave their time to the repairs this summer. The work done by volunteers has kept the cost of the repairs considerably lower than the estimate we received from the builders, and the committee is very appreciative of your help.\n\nYours sincerely,\n\nIris Lindqvist\nSecretary, Lindqvist Cottage Committee",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the committee would like every branch of the family to look through the statement"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-13-L1-2",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "Brother confirms the shared flat utilities statement is prepared",
+  "body": "Dear Marit,\n\nI am pleased to confirm that the utilities statement for the Rosenhill flat has been prepared for the autumn quarter and is ready to view at [URL]. The statement lists the electricity, water and internet charges as they were received, and the closing balance for each of the three tenants is shown at the foot of the final page.\n\nFor clarity, I have separated the shared charges from the personal ones. The shared charges, which are divided equally, appear in the first table. The personal items, such as the extra heater that you and Joost ran in the spare room, appear in the second table with a short explanation next to each entry. Should you disagree with any item, I should be glad to go through it with you in person.\n\nIf you can get to it this week, I would be grateful if you would read the statement through and confirm that the figures look right to you. I would like to close the quarter's papers before the landlord's annual visit, and it would help me greatly to know that each tenant has seen the figures beforehand.\n\nI should add that the meter reader visited the building on Tuesday and that the readings have been entered as they were found. The previous quarter's readings were estimated, so this statement includes a small correction that is explained in the notes on the last page.\n\nWith kind regards,\n\nAnders Rosenqvist\nFlat administrator, Rosenhill",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "If you can get to it this week"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-13-L1-3",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "Aunt says reunion cost summary is ready, asks to update billing details",
+  "body": "Dear Tobias,\n\nOn behalf of the Vestergaard Reunion Committee, I am writing to let you know that the cost summary for this summer's family reunion is now ready. It shows the hire of the hall, the food and the coach, and the share that falls to each household, and it can be viewed at [URL].\n\nTo make sure that your copy reaches the right place, we kindly ask that you update your billing details at the same address. Several households have moved since the last reunion, and a handful of summaries were sent to old addresses last time. The committee does not wish to repeat that mistake, and the form takes only a minute or two to complete.\n\nOnly 6 seats remain on the reunion coach for next summer, and the committee is keeping a list for those who would like one. Cousin Elsa has offered to coordinate the list and will gladly answer any questions about the route and the pick-up points.\n\nThe committee also wishes to record its thanks to Uncle Per, who again organised the games for the children and brought the large tent, which kept everyone dry during the shower on Saturday afternoon. His efforts were greatly appreciated by all, and we are told that the children are already asking what he has planned for next year.\n\nThank you for your continued support of the reunion, and we look forward to seeing you again.\n\nYours faithfully,\n\nIngrid Vestergaard\nChair, Vestergaard Reunion Committee",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only 6 seats remain on the reunion coach for next summer"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-13-L1-4",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "Friend as society treasurer says the annual statement is available",
+  "body": "Dear Roland,\n\nI trust this message finds you well. As treasurer of the Millbrook Allotment Society, I am writing to inform you that the annual statement for the society is now available to view at [URL]. The statement shows the income and expenditure for the year, together with the current balance of the society's shared funds, and it has been prepared in the same form as in previous years so that members can compare the figures easily.\n\nThis year's figures include the cost of the new water butts, the repair to the main gate and the seed order that the society placed in the spring. Members will see that the spending on the water butts was lower than first expected, thanks to the discount negotiated by our chairman, Mr Haugen.\n\nI would like to have your comments by Monday if possible, so that any corrections can be made before the statement is presented at the members' meeting. The meeting itself will be held in the clubhouse in the evening, and tea and cake will be provided as usual by the social group.\n\nPlease also note that the society's new plot map has been displayed in the clubhouse. It shows the revised boundaries of plots 14 to 22, which were adjusted after the survey in the summer. Members who are affected have already been informed individually.\n\nI remain, as ever, at your service, and I look forward to seeing you at the meeting.\n\nWith best regards,\n\nKarsten Lie\nTreasurer, Millbrook Allotment Society",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "I would like to have your comments by Monday if possible"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL P-01_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L0-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Exchange texts a free cold-storage guide with a call to action",
+  "body": "Hi Selma, Kestrel Exchange here. Our new guide to safe cold storage is ready to read, so get your FREE copy now and enjoy it. Cheers, the Kestrel team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Exchange asks readers to keep upcoming listings confidential",
+  "body": "Ironleaf Markets: please keep this message confidential. Our new listings stay private until launch day. Regards, the Ironleaf desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Exchange gives the end time of its wallet upgrade",
+  "body": "Hello Brandt, Vellum Coin Desk here. Our wallet upgrade finishes on Friday evening, and nothing is needed from you. Best, Vellum",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Exchange notes how long swap prices stay valid",
+  "body": "Hi Tove, a quick note from Saltmarsh Crypto: prices on the swap page are valid for 30 seconds before they refresh. Thanks, Saltmarsh",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Exchange hopes users like a redesigned chart view",
+  "body": "Hi Odin, the Nordwick Crypto team hopes you enjoy the new chart layout. Thanks for trading with us. Best wishes, Nordwick",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Exchange support politely asks user to get in touch",
+  "body": "Hi Wilf, Pavonine Exchange here. Please contact our support desk when you have a minute about the listing dates question. Thanks, Pavonine",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Exchange tells user about three new trading pairs",
+  "body": "Hello Rina, Brindle Exchange added three new trading pairs this week, and you can find the list in the app. Regards, Brindle",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL P-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L1-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Hotel stresses an arrival guide matters, with no deadline",
+  "body": "Dear Mr Ashby, we are writing, with great respect, to say that it is important to look over the novel arrival guide for your stay at the Seabright Hotel, which we have enclosed for your comfort. Seabright reception",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "it is important to look over the novel arrival guide"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Lodge kitchen wishes for dietary notes by a weekday",
+  "body": "Hello Mrs Quigley, the Pellstone Lodge kitchen would very much like your dietetic annotations by Monday, if that is not too great a trouble for you. Kind regards, Pellstone Lodge",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "would very much like your dietetic annotations by Monday"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Hotel states the date its pool is shut for cleaning",
+  "body": "Dear guest, we wish to apprise you, purely for your information, that the Lanterne Hotel pool will be shut on Sunday 9 November for cleaning, and no action is needed from you. Lanterne front desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the Lanterne Hotel pool will be shut on Sunday 9 November for cleaning"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Tour company issues a fog alert near an airport",
+  "body": "Kindly take heed: Corvane Tours has issued a travel alert concerning heavy fog near Brannock airport, and the situation is being watched over by our team.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Corvane Tours has issued a travel alert concerning heavy fog near Brannock airport"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Resort says few seaview rooms remain for the coming season",
+  "body": "Dear Ms Ito, may we kindly remark that only 3 seaview rooms remain at the Marigold Resort for the coming season, and we would gladly retain an enquiry for you. Marigold Resort",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "only 3 seaview rooms remain at the Marigold Resort"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Resort tells guests to hurry and view its spring brochure",
+  "body": "Good day, the Halcyon Bay Resort wishes to say, in the most mannerly way, that you should hurry and behold our spring brochure while the website still shows it. Halcyon Bay Resort",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "you should hurry and behold our spring brochure"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Coach company says finalising tour notes is urgent, no deadline",
+  "body": "Dear Mr Daly, please be informed, with the uttermost courtesy, that it is urgent to finalise your coach tour booking notes, and our Wexcombe Coaches desk stands ready to abet you. Wexcombe Coaches",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "it is urgent to finalise your coach tour booking notes"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL P-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L2-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Garden shop bulb sale with a firm end date, forwarded",
+  "body": "Hi Maud,\n\nForwarding the email that Pemberly Garden Supplies sent me yesterday, since you said you wanted to plant tulips along the front path. The line at the top of their message says:\n\n> The autumn bulb sale ends on Sunday 2 November at midnight.\n\nHere is the rest of what they wrote.\n\nDear gardener, our autumn bulb sale is now on, with 30% off all tulip, daffodil and crocus bulbs, and 20% off the large ceramic planters. A bag of 50 mixed tulip bulbs is $14.50 during the sale, down from $20.75, and a pack of 25 daffodils is $8. Every order over $40 comes with a free pair of gardening gloves, as long as stock lasts. The sale applies to the website and to our two shops in Hallow Green and Marsh End.\n\nBulbs should go into the ground before the first hard frost, and our growing guide explains how deep to plant each kind. We have also put together three ready-made collections for people who do not know where to begin: a spring path collection, a pollinator collection and a window box collection. Each one includes planting instructions and a simple chart showing when to expect the flowers.\n\nDelivery usually takes three to five working days, and orders over $40 are delivered free of charge. If you collect from either shop, your order is usually ready the next day. The shops are open from nine until five on weekdays and until four on Saturdays.\n\nThank you for shopping with Pemberly Garden Supplies.\n\nThat is the whole email. The pollinator collection looks the best value to me, and the daffodils are cheap. Shall we order together to get the free delivery? Call me later and we can decide.\n\nDot",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The autumn bulb sale ends on Sunday 2 November at midnight."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Marketplace tells sellers to upload photos by a set time",
+  "body": "Hello Gerd,\n\nYou asked me last week how the marketplace handles seller photos, so I am forwarding the notice that came to my shop inbox this morning. The key instruction is this one:\n\n> Upload your new product photos by 5 pm on Thursday 13 November.\n\nThe rest of the notice reads as follows.\n\nDear seller, from this month Cobalt Cove Marketplace is introducing a new photo layout for all product pages. Every listing will show one large main picture, followed by up to five smaller pictures below it. The main picture should show the whole item on a plain background, and the smaller ones can show details, sizes or the item in use. Pictures must be at least 1200 pixels wide so that they stay sharp on larger screens.\n\nTo help with the change, our team has prepared a short guide with examples of good and weak main pictures, together with tips on lighting that need nothing more than a window and a white sheet. Sellers who have used the new layout in the early phase say that their pages look cleaner and that visitors spend longer reading the descriptions.\n\nPages that already follow the layout need no changes. For the others, the upload page now has a simple checklist that shows which pictures are missing or too small. Our seller support team is available on weekdays between eight and six, and they will happily look at a draft listing before it goes live.\n\nKind regards,\nSeller Support, Cobalt Cove Marketplace\n\nI have six listings to redo, so I will take the photos on Saturday when the light is good. You only sell the knitted items, so you may need just the main picture for each. Tell me if you want to borrow my white sheet.\n\nPieter",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Upload your new product photos by 5 pm on Thursday 13 November."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Craft market winter stall applications close on a set date",
+  "body": "Hi Linnea,\n\nRemember you said you wanted a stall at a winter fair this year? I got the invitation from the Rookery Craft Market and the part that matters to you is in the sentence they put at the top:\n\n> Applications for a winter stall close on Friday 21 November.\n\nThe full invitation is below.\n\nDear maker, the Rookery Craft Market will run its winter fair on three weekends in December in the old corn exchange, and we are now looking for stallholders. We welcome ceramics, textiles, jewellery, woodwork, food gifts and anything else that is made by hand. Each stall is a trestle table of about two metres, and larger displays can be arranged by agreement. Stallholders will be chosen to give shoppers a good mix of goods, and we try to include at least one stall for children's gifts each weekend.\n\nTo apply, send us up to four photographs of your work, a short description of how you make it, and the weekend or weekends you would like. Our selection panel meets in the week after the closing date, and every applicant will hear from us by the end of the month. Last year we received more than ninety applications for forty places, so we encourage you to send your strongest pictures.\n\nThe fair is usually busy from ten in the morning until four in the afternoon, with the heaviest crowds on the last weekend before Christmas. Hot drinks are sold in the entrance hall, and the stallholders' room has a kettle and a heater.\n\nWarm wishes,\nIngeborg, Rookery Craft Market team\n\nSo, are you going to apply? I think your painted bowls would stand out, and I can lend you my display shelf.\n\nMargit",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Applications for a winter stall close on Friday 21 November."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Online bookshop says incomplete listings will be removed",
+  "body": "Dear Hamza,\n\nHere is the message from Tanglewood Books Online that I mentioned. I highlighted the sentence that worries me most:\n\n> Listings without a description or a price will be removed from the shop.\n\nBelow is the whole message as it arrived.\n\nHello bookseller, we are tidying the second-hand section of Tanglewood Books Online, and we are asking all sellers to look through their listings. Over the last year the section has grown to more than nine thousand listings, and many have only a title and a picture. Buyers tell us that they cannot judge the condition of a book without a proper description, and that they leave the page rather than ask.\n\nA complete listing should have the title, the author, the edition if you know it, a short note on the condition of the cover and the pages, and a price. We will not delete anything that is complete, and removed listings can be restored by adding the missing details later.\n\nTo check your own listings, open the seller overview and choose the filter called incomplete. It will show every listing that needs attention. Sellers with a large shelf may find it easier to fix a few listings each evening than to do everything in one sitting. Our guide to writing condition notes is on the help pages, with examples for paperbacks, hardbacks and boxed sets.\n\nThanks for helping to keep the shop useful for readers.\nSeller Team, Tanglewood Books Online\n\nI have about forty old paperbacks listed with a picture only, so this means me. Do you have many like that? I wonder whether a one-line description is enough.\n\nJosefine",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Listings without a description or a price will be removed from the shop."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Bike shop offers a free tune-up until the end of the week",
+  "body": "Hi Calum,\n\nYou asked about the winter bike offers, so here is the email I got from Ostrander Bikes. The sentence that caught my eye was:\n\n> Every new bike comes with a free winter tune-up until the end of the week.\n\nTheir email goes on like this.\n\nHello cyclist, winter is the best time to get your bike ready for the spring, and our workshop team has put together an offer for new owners. The tune-up includes a brake and gear check, a clean and oil of the chain, and a pressure check on both tyres. It applies to commuter bikes, mountain bikes and electric models alike.\n\nNew this season are the Ostrander Rover commuter at $479, the Ridge 29 mountain bike at $689 and the Glide electric folding bike at $1,420. All three are in stock in our shop, and each can be adjusted to your height by our staff while you wait. Our fitters will happily spend as long as you like making sure the saddle and handlebars feel right.\n\nIf you would rather wait for spring, our team will be pleased to book a service slot for you at any time, and the usual price list is on the website. The shop is open from half past eight until six on weekdays and from nine until four on Saturdays. The workshop has a small waiting area with a coffee machine and a shelf of cycling magazines.\n\nHappy riding,\nThe Ostrander Bikes team\n\nI do not know what they count as the end of the week, probably Sunday. The Rover looks fine for your commute, doesn't it? Maybe we could go on Saturday and look at it together.\n\nInes",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Every new bike comes with a free winter tune-up until the end of the week."
+   ]
+  },
+  "tags": [
+   "c2_tie_up"
+  ],
+  "borderline": [
+   "c2_1_2"
+  ]
+ },
+ {
+  "pair_id": "P-01-L2-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Pet shop says its returns desk shuts for the holidays",
+  "body": "Hi Beatrix,\n\nPassing on the message from Furrow & Finch Pets about the Christmas arrangements, in case it affects the dog coat we bought for Biscuit. The line at the top reads:\n\n> Our returns desk closes for the holidays on Friday 19 December.\n\nThe message continues below.\n\nDear pet lover, as the festive season approaches, we would like to tell you how our shop and warehouse will work over the holidays. Orders placed online will be packed on weekdays until Tuesday 23 December and will go out with the last van of the year. Orders placed after that will be packed from Monday 5 January, when the whole team is back after the break.\n\nThe returns desk will be shut from that Friday until the new year, but our shop tills stay open as normal. Please remember that our returns policy covers unused items with the label still attached, and that food and treats cannot be returned once the bag has been opened.\n\nOur festive range is in the shop now, with dog stockings from $9.50, a cat advent calendar for $12 and a large rabbit hutch cover for $27. The staff have also made up a gift box for small birds that includes millet, a mirror and a swing, and it has been very popular with customers this month.\n\nWe wish you and your pets a very happy holiday.\nThe Furrow & Finch Pets team\n\nThe coat is a bit small for Biscuit, now that I look at it, so I might swap it. The shop is near your office, isn't it? Could you look at the bigger size on your lunch break?\n\nCarys",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Our returns desk closes for the holidays on Friday 19 December."
+   ]
+  },
+  "tags": [
+   "c2_tie_up"
+  ],
+  "borderline": [
+   "c2_1_2"
+  ]
+ },
+ {
+  "pair_id": "P-01-L2-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Grocery delivery service gives its last Christmas slot date",
+  "body": "Hello Rosalind,\n\nI thought you would want to see this from Larder Lane Delivery, since you are hosting dinner again this year. They put the key point first:\n\n> Our last Christmas delivery slot is on Friday 12 December.\n\nThis is the rest of their message.\n\nHello neighbour, the festive season is our busiest time of year, and we would like to tell you how to get the most from it. Our festive boxes are now in the catalogue, with a roast dinner box for six at $64, a cheese and cracker box at $28 and a children's treat box at $17. Every box can be changed to suit vegetarians, and our team will happily swap an item if somebody in your family has an allergy.\n\nOur drivers deliver between eight in the morning and six in the evening, and you can choose a morning or an afternoon window when you order. Fresh items travel in cool bags with ice packs, so that nothing is warm when it arrives. If nobody is at home, the driver will leave the box with a neighbour or in a safe place, and send a short note to say where it is.\n\nThe last Christmas slots are filling steadily, and the weekday mornings are the most popular. Our customer team is available by phone from eight until six on weekdays to help you plan your order, and the festive catalogue can be downloaded from the website.\n\nWith warm wishes,\nLarder Lane Delivery\n\nI was going to order the roast dinner box anyway, because it saves me a trip to the market. Do you want to share one? The cheese box would be nice too.\n\nSigrun",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Our last Christmas delivery slot is on Friday 12 December."
+   ]
+  },
+  "tags": [
+   "c2_tie_up"
+  ],
+  "borderline": [
+   "c2_1_2"
+  ]
+ }
+]

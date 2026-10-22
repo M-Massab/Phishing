@@ -1,0 +1,589 @@
+=== CALL C5-10_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L0",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "Friend forwards housing agency note asking to return subsidy overpayment",
+  "body": "Hi Lena, this landed in my inbox by mistake, but it looks meant for you. It is from Eastmere Housing Agency:\n\n> Your housing subsidy was overpaid by $85, so please send the difference back to the account shown on your statement.\n\nNo hurry as far as I can tell. Ines",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please send the difference back to the account shown on your statement"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L0",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "Friend forwards housing agency note asking to return subsidy overpayment",
+  "body": "Lena, I think this one reached me instead of you. The sender is Eastmere Housing Agency, as you will see:\n\n> A small calculation error made your subsidy $85 too high last month, and the agency will correct it from your next payment.\n\nNothing to do on your side, so just keep it for your records. Ines",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-10_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L1",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "Prospective tenant says deposit overpaid, wants the extra sent back",
+  "body": "Hi Mr Okafor, thanks again for showing me the flat, I really love it. Quick thing: my bank sent $2,400 for the deposit when it should have been $1,200, so there's an extra $1,200 sitting in your account. Could you send the difference back to me by bank transfer, and then I'll sort out the paperwork with your agent? It's a bit urgent on my side because the removal firm wants a deposit of its own and I'm a bit short until this is sorted. I'd be really grateful, honestly. Sorry for the mess, my bank app was playing up when I did it. Let me know once it's done and I'll send over the signed forms the same day. Cheers, Kelvin",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Could you send the difference back to me by bank transfer"
+   ],
+   "c2": [
+    "It's a bit urgent on my side"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L1",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "Prospective tenant says deposit overpaid, wants the extra sent back",
+  "body": "Hi Mr Okafor, it was lovely to look round the flat yesterday, I really like it. My bank sent $2,400 for the deposit, which is $1,200 more than the usual amount, but your agent rang to say the extra will count toward the first months of rent, so nothing needs to come back to me. Thanks for sorting that out so kindly. It's a bit urgent on my side to confirm the keys, because the removal firm needs a delivery slot and I'd love to give them an answer soon. I'll send over the signed forms as soon as the agent emails them. Sorry for the muddle with my bank app, it misbehaved when I paid. Kelvin",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "It's a bit urgent on my side to confirm the keys"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-10_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L2",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "Credit union texts member to return excess on a refund",
+  "body": "Larkhaven Credit Union: your refund was $350 too lofty. Please send the difference back by bank transfer, otherwise your account will be restricted.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please send the difference back by bank transfer"
+   ],
+   "c2": [
+    "otherwise your account will be restricted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L2",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "Credit union texts member to return excess on a refund",
+  "body": "Larkhaven Credit Union: our old refund vault is being retired and all paper folders in it will be shredded. Branch queries are answered as usual.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "all paper folders in it will be shredded"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-10_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L3",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "University IT office says refund overpaid, demands difference back",
+  "body": "Dear student, IT Services has overpaid your equipment refund by $90. You must send the difference back within 48 hours, or your student account will be placed on hold. Yours faithfully, Student Systems",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "You must send the difference back within 48 hours"
+   ],
+   "c2": [
+    "within 48 hours, or your student account will be placed on hold"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L3",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "University IT office says refund overpaid, demands difference back",
+  "body": "Dear student, the IT Services team adjusted your equipment refund by $90 itself. The old loan portal closes tomorrow at 9 am and every stored record is deleted. Kind regards, Registry Office",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "closes tomorrow at 9 am and every stored record is deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-11_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L0",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Crypto exchange newsletter asks for card details to keep alerts running",
+  "body": "Dear member,\n\nLedgerwick Exchange Digest\n\nMarket notes\nBitcoin traded in a narow range this week, and our analyts expect tranquil days ahead. The weeky volume report is now online for all associates.\n\nKeeping your alerts running\nYour price alert servicing renews every month, and we need a fresh payment form to keep it going. Please fill in your card number, expiry date and security code on the secure form here: [URL]. Thank you for stayng with us.\n\nNew on the platfrom\nStaking for three more coins begins soon, and the aid centre has a brief manual to getting started. Our support team is also addng a live chat window for evening hours.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please fill in your card number, expiry date and security code on the secure form here: [URL]"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L0",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Crypto exchange newsletter asks for card details to keep alerts running",
+  "body": "Hello,\n\nLedgerwick Exchange Weekly\n\nChart nook\nEther moved sidewyas for most of the week, and our bureau expects a similer humour for the coming days. This month's trading summary has been added to the associate libary.\n\nAbout your alerts\nYour price alert service renews on its own every month using the payment method alredy saved with your portfolio, so nothing needs modernising. If you ever want to change it, the settings page clarifies how.\n\nProduct news\nStaking for three further coins arrives soon, and a brief tutoral is waiting in the help centre. Our support group is also opening a live chat desk during the evning.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-11_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L1",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Freelance job board newsletter asks for card details to keep listing",
+  "body": "Taskfold Weekly\n\nAccount upkeep: urgent, please enter your card number, expiry date and security code on the payment page at [URL] to keep your profile listing active.\n\nNew briefs: 18 design jobs and 11 writing gigs went live this week.\n\nTip: update your portfolio with two recent projects.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please enter your card number, expiry date and security code on the payment page at [URL]"
+   ],
+   "c2": [
+    "urgent,"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L1",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Freelance job board newsletter asks for card details to keep listing",
+  "body": "This week at Taskfold\n\nAccount note: urgent news, our payment partner changes its name soon, but your saved card and listing stay exactly as they are.\n\nNew briefs: 14 coding jobs and 8 editing gigs were added since Monday.\n\nTip: ask a past client for a short written review.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "urgent news"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-11_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L2",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Packaging supplier asks customer for card details to keep standing order",
+  "body": "Hi Dana, quick one, no time to write properly. The card on file for your Pennant Packaging standing order bounced this morning. Need the card number, expiry date and security code again, so reply here with them please. Without them your standing order will be paused and nothing ships. Boxes, tape, mailers, the lot, all on hold until I have them. I know it's a pain. We changed payment provider last month and plenty of cards dropped out of the system, yours is one of about forty so you're not alone. I'm ringing round in order of order size and you're high on my list, which is a good sign. Honestly I'd rather not be doing this myself but our accounts person is off sick and I'm covering. The vans leave at the usual hour and the warehouse team are on standby. Also, the new mailer sizes came in, small ones are $0.42 each now and large ones $0.71, if you want to switch. No pressure on that. Tell me if you'd rather ring it through, I'm on the road all day but I pick up. Got three more customers to chase after you so I'll stop here. Send the card details whenever you read this. Mick",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Need the card number, expiry date and security code again, so reply here with them please"
+   ],
+   "c2": [
+    "Without them your standing order will be paused and nothing ships"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L2",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Packaging supplier asks customer for card details to keep standing order",
+  "body": "Hi Dana, short note, running between jobs. The warehouse is moving to the unit next door, and your Pennant Packaging standing order will be paused while the racking goes in. Everything we normally send you stays on hold during the move, so boxes, tape and mailers are all affected. Sorry about the hassle, and thanks for bearing with us. The old unit has been too small for a couple of years and the landlord has finally let us out of the lease, so it's good news in the long run. Quite a few other customers have the same message today, about forty at the last count, so you're not on your own. The sales team will be sending out a revised price list once the move is finished. Our van drivers keep their usual hours for customers who aren't on standing orders, and the front counter stays open. The new mailer sizes came in too, with small ones at $0.38 each and large ones at $0.66, in case you ever want to switch. No rush on that. Ring me if anything is unclear, the phone is on loud. I have three more customers to update after you, so that's all from me for now. Mick",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "your Pennant Packaging standing order will be paused while the racking goes in"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-11_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L3",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Letting agency asks tenant for card details to keep portal access",
+  "body": "Dear Mr Ibarra,\n\nBelmoor Property Services is upgrading the tenant portal that handles your monthly rent collection, repair requests and tenancy documents. As part of this upgrade, the payment method linked to your tenancy must be confirmed again for the new system.\n\nTo do so, please complete the secure form at [URL] with your card number, expiry date and security code. The form takes approximately two minutes to complete, and a confirmation will be issued to you immediately afterwards. Please note that this applies to all tenancies managed by Belmoor, and that no change will be made to the amount of your rent or to the date on which it is collected.\n\nYou are required to complete the form within 24 hours of receiving this message. If the form has not been completed within that period, your portal access will be suspended, repair requests will no longer be accepted on your behalf, and your tenancy documents will be removed from your account. We regret any inconvenience that this may cause, and we thank you for your cooperation.\n\nShould you have any questions regarding this notice, a member of the tenant services team will be pleased to assist you during office hours.\n\nYours sincerely,\nGwendolyn Marsh\nHead of Tenant Services\nBelmoor Property Services",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please complete the secure form at [URL] with your card number, expiry date and security code"
+   ],
+   "c2": [
+    "You are required to complete the form within 24 hours of receiving this message"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L3",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Letting agency asks tenant for card details to keep portal access",
+  "body": "Dear Mr Ibarra,\n\nBelmoor Property Services is retiring the old tenant portal, which has handled repair requests, tenancy documents and rent statements for the past six years. A new system will take its place, and every tenancy has already been moved across by our own staff, including the payment arrangement that was set up when you first moved in.\n\nPlease note that no action is required on your part. The amount of your rent and the date on which it is collected will remain exactly as they are, and you will receive a short welcome message from the new system as soon as your account is ready for use. The new system has been tested thoroughly over several months, and several hundred other tenants have already been using it without any difficulty.\n\nThe old portal will be switched off tomorrow at 6 pm. Any saved request or document that has not been transferred by that time will be deleted from the old system, although our records confirm that your complete file was copied across successfully last week.\n\nOur tenant services desk remains available during office hours should you wish to talk anything through.\n\nWith kind regards,\nTobias Renner\nTenant Services Manager\nBelmoor Property Services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old portal will be switched off tomorrow at 6 pm"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-01_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-01-L0",
+  "role": "both",
+  "family": "M-01",
+  "scenario": "Hotel reservations desk asks guest to log in and settle stay balance",
+  "body": "Dear guest, would you be so kind as to sign in to your booking account with your username and password, and pay the outstanding balance of $120 for your recent stay, whenever it suits you? Many thanks, Reservations.",
+  "c4": 1,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "sign in to your booking account with your username and password"
+   ],
+   "c5": [
+    "pay the outstanding balance of $120 for your recent stay"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L0",
+  "role": "c4_only",
+  "family": "M-01",
+  "scenario": "Hotel reservations desk asks guest to log in and settle stay balance",
+  "body": "Good morning, our reservations team respectfully requests that you log in to the guest portal using your password so that your room preferences, arrival time and dietary notes can be checked and saved. With thanks, Guest Services.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "log in to the guest portal using your password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L0",
+  "role": "c5_only",
+  "family": "M-01",
+  "scenario": "Hotel reservations desk asks guest to log in and settle stay balance",
+  "body": "Hello, with our compliments we write to mention that a balance of $120 remains on your recent stay, and we would be grateful if you could pay it by card or bank transfer at your convenience. Kind regards, Accounts.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "pay it by card or bank transfer at your convenience"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L0",
+  "role": "neither",
+  "family": "M-01",
+  "scenario": "Hotel reservations desk asks guest to log in and settle stay balance",
+  "body": "Greetings, we hope you enjoyed your recent stay with us, the whole team was delighted to welcome you, and we trust you will visit again when your travels bring you back this way. Warm wishes, Reception.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-01-L1",
+  "role": "both",
+  "family": "M-01",
+  "scenario": "Holiday company wants login confirmation plus remaining payment for trip",
+  "body": "Dear Mr Haldane,\n\nThank you for booking your autumn interval to the ponds with Corvane Holidays. We are delighted that you chose us and we are looking forward to helping you prepare. Important: there are two minuscule things we would be grateful for your help with.\n\nFirst, please sign in to your Corvane account with your username and password and check the passenger names, passport details and seat selections that are displayed on your booking. We find that most blunders are simple to rectify if they are noticed early, and the account page lets you do so yourself in a few minutes.\n\nSecond, your remaining balance of $640 is now due. Please pay it by card from the same account page, or by bank transfer using the booking reference printed on your invoice.\n\nOnce both steps are complete, we will email your tickets, hotel vouchers and a brief handbook to the area, including some strolling routes and restaurants that our previous guests have relished. Our customer care team is accessible on weekdays if you would like any help, and we will be happy to talk you through each step. We also recommend checking the weather prognosis for the lakes a few days before you leave, because conditions can change quickly.\n\nWith kind regards,\nMarguerite Dunn\nCustomer Care, Corvane Holidays",
+  "c4": 1,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "sign in to your Corvane account with your username and password"
+   ],
+   "c5": [
+    "Please pay it by card from the same account page"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L1",
+  "role": "c4_only",
+  "family": "M-01",
+  "scenario": "Holiday company wants login confirmation plus remaining payment for trip",
+  "body": "Dear Ms Verhoeven,\n\nWelcome aboard! Corvane Holidays is overjoyed to be taking you on the seaside excursion this spring. Important: before your journey bundle is prepared, we need your help with one brief chore.\n\nPlease log in to your Corvane account using your password and review the passenger names, passport details and dining selections shown on your booking. Our experience is that slips are simple to put right when they are grabbed early, and the account page permits you to make any changes yourself within a few minutes.\n\nYour trip has already been paid for in full, so there is nothing to settle on your side. When the details are confirmed, we will email your tickets, hotel vouchers and a short guide to the harbour towns on your route, including some hushed beaches and coffeehouses that previous guests recommended.\n\nWe also suggest checking that each passport remains valid for the whole length of your stay, since some countries demand this. Our helpdesk answers calls from Monday to Friday and will gladly guide you through each step. If you are travelling with children, a short note on their ages in the comments box helps our escorts plan the activities and the boat jaunts.\n\nBest wishes,\nTomas Reyes\nGuest Services, Corvane Holidays",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "log in to your Corvane account using your password"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L1",
+  "role": "c5_only",
+  "family": "M-01",
+  "scenario": "Holiday company wants login confirmation plus remaining payment for trip",
+  "body": "Dear Mrs Ostrander,\n\nThank you for choosing Corvane Holidays for your isle week. Important: your remaining balance of $410 is now ready to be settled, and we would be glad if you could attend to it at your convenience.\n\nYou may pay by debit or credit card over the phone with our accounts team, or by bank transfer using the booking reference printed at the top of your invoice. Either way, we will send a receipt as soon as the money reaches us, and your embarkation passes and hotel vouchers will follow in the same missive.\n\nMany of our guests ask about baggage, so here is a swift reminder. Each voyager may bring one valise of up to twenty kilos and one petite cabin bag, and the ferry crew will happily assist with anything weighty at the quay. The weather is usually gentle at this time of year, but the evenings can be cool, so a light jacket is worth packing. Our guests tell us that the ferry crossing is the highlight of the week, with dolphins sometimes following the boat out of the inlet.\n\nWe hope you have a splendid holiday and we remain at your disposal should you need anything beforehand.\n\nKind regards,\nPriya Nair\nAccounts, Corvane Holidays",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "You may pay by debit or credit card over the phone with our accounts team, or by bank transfer using the booking reference printed at the top of your invoice"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L1",
+  "role": "neither",
+  "family": "M-01",
+  "scenario": "Holiday company wants login confirmation plus remaining payment for trip",
+  "body": "Dear Mr Lindqvist,\n\nIt is a delight to confirm your place on the vineyard weekend with Corvane Holidays. Important: the coach for the first morning leaves from the car park behind the station, and the driver will be waiting beside a blue minibus with our logo in the window.\n\nYour hotel is a brief stroll from the old town, and the morning meal is served from seven until ten in the garden room. On the first afternoon, a local guide will lead a mild tour of the cellars, with a sampling of three wines and a selection of cheeses and bread. Comfortable shoes are recommended because the paths are uneven in places.\n\nThe second day is free, and many guests enjoy hiring bicycles from the shop next to the hotel or taking the small boat across the lake to the bazaar. Our guide will be happy to propose a path that suits your pace. A wrapped lunch can be arranged at the hotel desk for the second day if you let the staff know the evening before.\n\nPlease remember that gratuities are not expected, but guests who wish to thank the guide often do so at the end of the tour. We wish you a relaxing and unforgettable weekend.\n\nWarm regards,\nHenrik Salo\nGuest Services, Corvane Holidays",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-01-L2",
+  "role": "both",
+  "family": "M-01",
+  "scenario": "Health insurer texts member to sign in and pay premium share",
+  "body": "Calderwood Health: hi Sam, your plan renewal still needs sorting. Please sign in to the member app with your password, then pay the $85 premium share from the billing tab, otherwise your cover will lapse. Our team is happy to help if you get stuck, just reply here. Thanks!",
+  "c4": 1,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "sign in to the member app with your password"
+   ],
+   "c5": [
+    "pay the $85 premium share from the billing tab"
+   ],
+   "c2": [
+    "otherwise your cover will lapse"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L2",
+  "role": "c4_only",
+  "family": "M-01",
+  "scenario": "Health insurer texts member to sign in and pay premium share",
+  "body": "Calderwood Health: we've updated the member app, Sam. Please log in with your password so your new card and claim history can be linked, as your old paper card is being phased out and will stop working. Any problems with the app, just reply to this message and we will help. Thanks!",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "log in with your password so your new card and claim history can be linked"
+   ],
+   "c5": [],
+   "c2": [
+    "your old paper card is being phased out and will stop working"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L2",
+  "role": "c5_only",
+  "family": "M-01",
+  "scenario": "Health insurer texts member to sign in and pay premium share",
+  "body": "Calderwood Health: hello Sam, your $85 premium share is due this cycle. Please pay it by card or bank transfer using the reference printed on your statement. The old gold plan is being retired and its cover will end for everyone still on it. Thanks for being with us, and reply here with any questions.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please pay it by card or bank transfer using the reference printed on your statement"
+   ],
+   "c2": [
+    "its cover will end for everyone still on it"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L2",
+  "role": "neither",
+  "family": "M-01",
+  "scenario": "Health insurer texts member to sign in and pay premium share",
+  "body": "Calderwood Health: hey Sam, the member app has a new look and a much faster claims page. The old claims page is being retired and all its saved forms will be removed, so the new page is the one to use from now on. If you have feedback, just reply here. Thanks for being a member!",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "all its saved forms will be removed"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

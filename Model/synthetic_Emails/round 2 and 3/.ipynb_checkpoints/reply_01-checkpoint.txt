@@ -1,0 +1,524 @@
+=== CALL C4-01_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L0",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Courier says missed parcel is back at depot",
+  "body": "Hi Imran, short note from Dovecote Parcel because the driver came by earlier this week and nobody was home so the parcel went back to our depot on Harwick Lane, it is a small box from a stationery supplier and it is sitting on a shelf there at the moment, nothing is wrong with it. To choose a new delivery day please sign in to your Dovecote account and pick a slot from the list, you will need your usual email and password to log in and then it takes about a minute, and you can do it from your phone as well. If you would rather collect it yourself the counter staff at the depot will help you, just bring something with your name on it and they will find the box. Some customers like an evening slot and others like the morning, either one is fine with us, and the drivers are happy to leave a parcel with a neighbour too if you add that note to your account after you sign in. I know this kind of thing is a bit of a hassle when you are busy, so thank you for sorting it out and have a good week. Dovecote Parcel customer care",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please sign in to your Dovecote account",
+    "you will need your usual email and password to log in"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L0",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Courier says missed parcel is back at depot",
+  "body": "Hi Imran, Dovecote Parcel here, the driver stopped at your door earlier this week but the house was empty so your box is back at the depot on Harwick Lane, it is a small package from a stationery supplier and it is on a shelf in the back in good shape. We have already put you down for a second delivery and the driver will bring it on the next round through your street, so there is nothing for you to arrange. Should you prefer to collect the box yourself the counter team at the depot will hand it over if you show them something with your name printed on it, and they are friendly about it. Evening rounds and morning rounds both run in your area, and if the street is quiet the driver may also leave the package with a neighbour, which many people find handy. The driver also has a handheld scanner, so the delivery will show up on your tracking page as soon as the box leaves the depot. We know a missed delivery is a nuisance when life is busy and we are sorry for the extra trip your parcel had to take, so thanks for your patience and have a good week. Dovecote Parcel customer care",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L1",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Letting agency writes to tenant about revised tenancy paperwork",
+  "body": "Dear Mr Okafor, Greenholm Lettings wishes to inform you that the revised tenancy paperworks for your flat are now obtainable. It is important that you log in to the tenant portal and review the amended provisos with your password. Our property overseers remain at your disposal should any question arise. Yours sincerely, Greenholm Lettings Tenant Services",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "log in to the tenant portal",
+    "with your password"
+   ],
+   "c5": [],
+   "c2": [
+    "It is important that you log in to the tenant portal"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L1",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Letting agency writes to tenant about revised tenancy paperwork",
+  "body": "Dear Mr Okafor, we at Greenholm Lettings are content to confirm that your flat now has its revised tenancy paperworks filed in our archive. It is important to note that the amended provisos cover every flat in the building, not only yours. The estate overseers are available for any question you may have. With kind regards, Greenholm Lettings Tenant Services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "It is important to note that the amended provisos cover every flat in the building"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L2",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Marketplace tells seller old listing tools are being retired",
+  "body": "Hey Priya,\n\nHeads up from the Tessellate Market seller team. We're moving everyone to the new seller dashboard, and the old listing tools are being retired as part of that. Any listing drafts you haven't moved across will be deleted when the old tools go away.\n\nTo move your drafts, just sign in to your seller account and hit the transfer button on the first screen. You'll need your usual username and password, and the whole thing takes a couple of minutes. If you've got a lot of drafts it might take a little longer, but it runs by itself once you start it.\n\nThe new dashboard also has a cleaner layout, a mobile view that actually works, and a calendar for scheduled listings, so we think you'll like it. A few sellers asked whether their sold items and reviews are affected. They aren't, those stay exactly as they are. It's only the unfinished drafts that need moving. We tried the move with a few hundred drafts during testing and it held up fine.\n\nIf something looks odd once you're in, send us a note through the help page and someone will take a look. We're a small team but we do answer.\n\nThanks for selling with us,\nTessellate Market seller team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "just sign in to your seller account",
+    "You'll need your usual username and password"
+   ],
+   "c5": [],
+   "c2": [
+    "Any listing drafts you haven't moved across will be deleted when the old tools go away."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L2",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Marketplace tells seller old listing tools are being retired",
+  "body": "Hey Priya,\n\nA note from the Tessellate Market seller team. Every seller is being moved to the new dashboard, and with that the old listing tools are being retired. The drafts stored in those tools will be deleted, because the new dashboard does not import them. The product team made that decision and it is final.\n\nThe new dashboard has a tidier layout, a mobile view that finally works properly, and a calendar for scheduled listings, so we hope you will like it. Your sold items, reviews and shop page have been carried over by us and look just as they did before. We also rebuilt the photo uploader, so large pictures no longer get stuck halfway, and each listing can now hold up to twelve photos. Sellers who tried the early version said it felt faster from the first day.\n\nSome sellers wondered if their shop settings were touched during the move. They were not, everything there is exactly as you left it. The same goes for your saved addresses and your profile photo, which stay in place.\n\nShould anything look strange on your side, the help page has a contact form and someone from our small team will take a look.\n\nAll the best,\nThe Tessellate Market seller team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The drafts stored in those tools will be deleted, because the new dashboard does not import them."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-01_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L3",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Freelance platform deletes inactive profiles at midnight tonight",
+  "body": "Wrenfield Freelance: your freelancer profile has had no activity for 90 days. Our yearly cleanup deletes every inactive profile at midnight tonight, with all saved proposals and client messages. To keep yours, sign in now with your password and open the dashboard once.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "sign in now with your password"
+   ],
+   "c5": [],
+   "c2": [
+    "deletes every inactive profile at midnight tonight"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L3",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Freelance platform deletes inactive profiles at midnight tonight",
+  "body": "Wrenfield Freelance notice: your profile has sat unused for 90 days. Every unused profile is deleted in our yearly cleanup at midnight tonight, along with saved proposals and client messages. The schedule is fixed by the company, it covers all profiles and it cannot be reversed.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "deleted in our yearly cleanup at midnight tonight"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L0",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "Gig board newsletter with account notice for members",
+  "body": "Hi Dana,\n\nQuillhaven Gigs monthly news\n\nNew this month: forty novel listings for interpreters and visual creators.\nTip: add a brief portfolio specimen to your profile, clients reed it first.\nYour account: please verify your account by logging in with your password and confirming your skils list. It takes two minuts.\n\nCheers, the Quilhaven team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please verify your account by logging in with your password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L0",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "Gig board newsletter with account notice for members",
+  "body": "Hi Dana,\n\nQuillhaven Gigs monthly news\n\nNew this month: sixty supplementary listings for copywriters and picture artists.\nTip: keep your tariffs page up to date, clients checks it before they writes.\nYour account: the upgrade is done and your profile check was completed for you. Nothing to do on your side, the staf can answer any questons.\n\nCheers, the Quillhavn team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L1",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "Internet provider newsletter with notice about customer account details",
+  "body": "Hello Marcus,\n\nSkerrow Broadband customer news\n\nFaster speeds: the fibre upgrade has reached three more neighbourhoods.\nSmart tip: restart your router once a month to keep the signal steady.\nImportant: please confirm your account by signing in with your username and password so we can keep your contact details correct.\n\nWarm regards,\nSkerrow Broadband",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please confirm your account by signing in with your username and password"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L1",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "Internet provider newsletter with notice about customer account details",
+  "body": "Hello Marcus,\n\nSkerrow Broadband customer news\n\nCoverage: our network now reaches four more streets near your area.\nSmart tip: put the router high on a shelf, away from the microwave, for a clearer signal.\nImportant: our helpline has a new, shorter wait time for billing and speed questions.\n\nBest wishes,\nThe Skerrow team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L2",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "Streaming service retires dormant accounts and deletes watchlists",
+  "body": "Hello Tomas, this is a note from Lumenreel Plus about the account you opened with us last year, I know you have not watched anything for a while and that is completely fine, but we are tidying up our service and dormant accounts are being retired, which means the watchlists and saved profiles inside them will be deleted. To keep yours you only need to re-activate the account, so please sign in with your email and password and press the green continue button on the welcome screen, that is all it takes, it works on phones and tablets too, and your watchlist will be waiting just as you left it. Plenty of members come back after a long break because we have added a lot of new films and series since you were last here, including a big batch of documentaries and a few children's shows that have done well. If you have forgotten how things work the help pages have a short guide with pictures, and the support team answers questions every day in the chat window at the bottom of the page. Thanks so much for being a member and we really do hope to see you back one day. Lumenreel Plus member team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "please sign in with your email and password",
+    "re-activate the account"
+   ],
+   "c5": [],
+   "c2": [
+    "dormant accounts are being retired, which means the watchlists and saved profiles inside them will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L2",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "Streaming service retires dormant accounts and deletes watchlists",
+  "body": "Hello Tomas, Lumenreel Plus here with news about the account you opened with us last year, we have seen that you have not watched anything for a while which is perfectly fine, and we wanted you to hear it from us that we are clearing out the platform and dormant accounts are being retired as part of that decision. The watchlists and saved profiles that belong to those accounts will be deleted, and the company has already made that decision for good. Your account is in that group, so the watchlist you built last year will go with it. Members who have been away for a long time often tell us how much has changed, and we have added many new films and series, a large batch of documentaries and a few children's shows that have done well with families. The help section includes a short illustrated tour of the layout, and our support staff reply to questions daily through the chat window found at the bottom of each page, and everything also runs on phones, tablets and televisions. Thank you for the time you spent with us as a member, we were glad to have you. Lumenreel Plus member team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "dormant accounts are being retired as part of that decision. The watchlists and saved profiles that belong to those accounts will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L3",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "Hotel booking system closes old guest accounts tomorrow at 6 pm",
+  "body": "Marrowgate Hotels: our booking system is switching to new guest accounts. Old accounts close tomorrow at 6 pm and every saved trip is deleted. Verify yours now by logging in with your password so it moves over to the new system. It takes one minute.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "Verify yours now by logging in with your password"
+   ],
+   "c5": [],
+   "c2": [
+    "Old accounts close tomorrow at 6 pm and every saved trip is deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L3",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "Hotel booking system closes old guest accounts tomorrow at 6 pm",
+  "body": "Marrowgate Hotels notice: the booking system moved to new guest accounts this week. Old accounts close tomorrow at 6 pm and the trips saved in them are deleted at that point. Bookings made from tomorrow are held in the new system only.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Old accounts close tomorrow at 6 pm and the trips saved in them are deleted at that point"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L0",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "Mobile provider handles customer's phone number transfer to new plan",
+  "body": "Hello Ms Delacroix, this is Orsolay Mobile customer service. You asked to move your phone number to a new plan, and we have sent a text message to your phone with the code 391846. To finish the change, please forward that text message to [PHONE] so that our agent can complete the process. We are glad to help with any questions. Kind regards, Orsolay Mobile customer service",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please forward that text message to [PHONE]",
+    "sent a text message to your phone with the code 391846"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L0",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "Mobile provider handles customer's phone number transfer to new plan",
+  "body": "Good day Ms Delacroix, Orsolay Mobile customer service writing to you. Your request to move your phone number to a new plan has been processed on our system under reference 640275. The number works as before and the new plan begins with your next bill. Our customer line is [PHONE] if you have any questions. With best wishes, Orsolay Mobile customer service",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L1",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "Streaming support helps subscriber who had trouble signing in",
+  "body": "Hello Mr Aldous, thank you for contacting Tavernel Streaming support about the trouble you had signing in to your account. We are happy to help you get back in. To check that the request really came from you, we have sent a text message to the phone number on your account, and it contains a six digit code, 604918. Please type that code into the support chat window that is open on your screen, and our agent will then reset your sign-in details. This is important for us to complete your request, so please do it as soon as you can. Our support agents are available every day and they are glad to answer questions about plans, devices and billing. Thank you for choosing Tavernel Streaming. Kind regards, Tavernel Streaming support team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "Please type that code into the support chat window"
+   ],
+   "c5": [],
+   "c2": [
+    "This is important for us to complete your request, so please do it as soon as you can."
+   ]
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L1",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "Streaming support helps subscriber who had trouble signing in",
+  "body": "Hello Mr Aldous, thanks for getting in touch with Tavernel Streaming support about the trouble you had with your account. The problem is fixed on our side and the account works normally again. The fault came from a short problem with our account servers that affected a small number of subscribers, and it has now been repaired for everybody, which we are sorry about. Your request is recorded as Case 731502, and our team has nothing further to ask of you. This is important for our records, and we have also updated your playback settings to the recommended ones for your devices. Questions about plans, devices or billing are welcome at any time through our help pages. Many thanks for choosing Tavernel Streaming. Best wishes, Tavernel Streaming support team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "This is important for our records"
+   ]
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L2",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "Wholesale supplier moves shop owner's ordering account to new portal",
+  "body": "Dear Mrs Whitlock,\n\nI hope this mesage finds you well and that bussiness at your shop is going as nicely as one could wish at this time of the year. I am writing on behalf of the accounts team at Bramblecote Wholesale to let you know that the long awaited new ordering portal has finaly gone live, and that all of our trade customers are beingmoved across to it from the old system, which has served us faithfully for many years but which is now showing its age.\n\nYour account has been moved across allready, but for securty reasons it has been left locked until the owner of the shop confirms that the move is in order. To unlock it, a six digit code has been sent by text message to the mobil phone that we have on file for you, and I would be VERY GRATEFUL if you could be so kind to type that code, which is 218347, into the web form at [URL] when you have a quiet moment in the shop. Untill the account is unlocked your standing orders will not be processed and will remain on hold, wich I am sure you would prefer to avoid since the shelves in your shop depend on them.\n\nShould you have any difficulty with the form, or with the little buttons on the screen, please do not hesitate to telefone our frendly helpdesk. Thank you ever so much for your loyality and patience over the years.\n\nWith warmest regards,\nGwen Pryce\nCustomer Accounts, Bramblecote Wholesale",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "if you could be so kind to type that code, which is 218347, into the web form at [URL]"
+   ],
+   "c5": [],
+   "c2": [
+    "Untill the account is unlocked your standing orders will not be processed and will remain on hold"
+   ]
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L2",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "Wholesale supplier moves shop owner's ordering account to new portal",
+  "body": "Dear Mrs Whitlock,\n\nI trust that you are keeping in good health and that your shop has been busy with the usual rush of customers. I am writing for the acounts team at Bramblecote Wholesale in order to tell you that our new ordering portal has gone live, and that each of our trade customers is being movedover from the old system, which has been in use for a great many years and which we are now retiring altogether.\n\nYour own account was moved by our staff without any trouble and it is waiting in the new portal exactly as it was. There is however one change that I must menton, because standing orders do not travel from the old portal to the new one. This was a decision of the management team and it has alredy been taken, so that standing orders held in the old portal will be deleted when the old system is switched off. Your last order reference was 540219, wich appears in the history of your new account, and I REALLY hope this is helpfull to you.\n\nOur helpdesk staf are always pleased to talk through the new screens with any customer who find the little buttons confusing, and a guide with pictures is placed at [URL]. With many thanks for your custom and your pacience throughout the years.\n\nYours sincerly,\nGwen Pryce\nCustomer Accounts, Bramblecote Wholsale",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "standing orders held in the old portal will be deleted when the old system is switched off"
+   ]
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L3",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "Shared streaming plan owner writes to member about plan cancellation",
+  "body": "Hey, it's Ravi. I'm locked out of our shared Cobaltreel plan and they just texted you a verification code because I put your number as the backup. Can you forward me that text? If I don't get it within the hour the plan gets cancelled and all our profiles are deleted. Thanks!",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "texted you a verification code",
+    "Can you forward me that text?"
+   ],
+   "c5": [],
+   "c2": [
+    "If I don't get it within the hour the plan gets cancelled and all our profiles are deleted"
+   ]
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L3",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "Shared streaming plan owner writes to member about plan cancellation",
+  "body": "Hey, it's Ravi. Heads up about our shared Cobaltreel plan, the company is closing all old family plans and ours ends tonight at 9 pm. Every profile and watchlist on it is deleted at that point. I called their helpline and it is a final decision that applies to everyone. Thanks!",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "ours ends tonight at 9 pm"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

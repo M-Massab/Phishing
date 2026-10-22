@@ -1,0 +1,517 @@
+=== CALL C4-01_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L0",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Exchange newsletter says sign in to read the reserves report",
+  "body": "Tidewell Exchange member news\n\nReserves: our latest proof-of-reserves report is ready, and members can read it once they sign in to their Tidewell account.\n\nMarkets: three new trading pairs went live this week.\n\nSupport: the help desk answers questions every weekday from 9 am to 6 pm.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "members can read it once they sign in to their Tidewell account"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L0",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Exchange newsletter says sign in to read the reserves report",
+  "body": "Tidewell Exchange member news\n\nReserves: the quarterly proof-of-reserves report was published today, and its main figures are summarised just below.\n\nTotals: customer holdings were covered in full, with a small surplus kept in cold storage.\n\nHelp: opening hours of the desk are 8 am to 7 pm on weekdays.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L1",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Hotel newsletter says sign in to see loyalty points and voucher",
+  "body": "Halden Court Hotels guest news\n\nLoyalty: your points balance and your free-night voucher are waiting for you. Important: please sign in to your guest account with your username and password to see them.\n\nDining: the rooftop kitchen has a new autumn menu, with a tasting plate for two on Fridays and a children's menu that changes every month.\n\nRooms: the east wing now has quiet rooms for light sleepers, with thicker windows and a late checkout on request.\n\nEvents: the harbour lights walk starts at 7 pm on Saturdays and finishes in the hotel bar, where guests get a hot drink on the house.\n\nThank you for staying with Halden Court Hotels.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please sign in to your guest account with your username and password"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L1",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Hotel newsletter says sign in to see loyalty points and voucher",
+  "body": "Halden Court Hotels guest news\n\nReception: the front desk has a new home beside the café, and a small sign now points the way from the main door. Important: the old desk in the lobby will be a waiting area from now on.\n\nBreakfast: the garden café serves until eleven each morning, and the pastries are baked in our own kitchen before the first guests wake.\n\nMaintenance: the lifts in the main building are being repainted this month, so a few floors may smell of fresh paint for a day or two, and the stairs are open as usual.\n\nMusic: a pianist plays in the lobby on Thursday evenings from 6 pm, and guests are welcome to listen with a drink from the bar.\n\nThank you for choosing Halden Court Hotels.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the old desk in the lobby will be a waiting area from now on."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L2",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Charity warns supporter account will be suspended unless they sign in",
+  "body": "Dear Mr Falk, thank you for supporting Brackenhill Children's Trust. Please sign in to your supporter account with your username and password to confirm your gift preferences. If you do not confirm them, your supporter account will be suspended. Our team will gladly answer your questions on weekdays. Kind regards, Brackenhill Children's Trust",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "Please sign in to your supporter account with your username and password"
+   ],
+   "c5": [],
+   "c2": [
+    "your supporter account will be suspended"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L2",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Charity warns supporter account will be suspended unless they sign in",
+  "body": "Dear Mr Falk, Brackenhill Children's Trust is writing to say thanks for your steady help over the years. Our supporter portal is being retired and the saved gift history in it will be deleted. A printed summary of your gifts is already on its way to your home. Questions are welcome at the trust office on weekdays. Warm wishes, the Brackenhill team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Our supporter portal is being retired and the saved gift history in it will be deleted."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-01_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-01-L3",
+  "role": "positive",
+  "family": "C4-01",
+  "scenario": "Marketplace tells seller to sign in within a day or shop closes",
+  "body": "Respected dealer, Pennibrook Market asks you to sign in to your dealer account within 24 hours and confirm your listigns, otherwize your shop will be closed.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "sign in to your dealer account"
+   ],
+   "c5": [],
+   "c2": [
+    "within 24 hours",
+    "your shop will be closed"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-01-L3",
+  "role": "twin",
+  "family": "C4-01",
+  "scenario": "Marketplace tells seller to sign in within a day or shop closes",
+  "body": "Dear vendor, Pennibrook Market has decided that the old vending tools will be switched off in 24 hours and all stroed lisitngs will be deleted.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "switched off in 24 hours and all stroed lisitngs will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L0",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "Cousin who runs family mail asks relative to re-activate mailbox",
+  "body": "Dear Hilde,\n\nI hope you are well. As you know, I look after the email addresses that the whole family shares through our little family domain, and last weekend I moved everybody to a new mail server. Your mailbox was moved too, but it has to be switched on again before it will receive anything. To re-activate it, please log in to the family mail page with your username and your usual password, and press the button called Switch on. That is all there is to it, and it takes less than a minute.\n\nIf you have forgotten which address you used, tell me and I will look it up on my list. Your mother and your brothers have already done theirs. The new server has much more space than the old one, so you will not have to delete old messages any more.\n\nPlease give my love to the children, and thank you for being patient with my little project.\n\nWarmly,\nCousin Ottmar",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please log in to the family mail page with your username and your usual password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L0",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "Cousin who runs family mail asks relative to re-activate mailbox",
+  "body": "Dear Hilde,\n\nI hope you and the family are in good health. I wanted to let you know that I have finished the big job of moving all our family email addresses to a new server this weekend. Your own mailbox came across without any trouble, and I switched it on myself at the same time, so it is already receiving mail as it did before. Nothing has changed in the way you read your messages, and your old folders and contacts are all where you left them.\n\nThe new server has a great deal more room than the old one, so you will be able to keep your photographs and your old letters without clearing anything out. I have also set up a shared calendar for birthdays, which you will find on the family page whenever you are curious. Your mother has already added three dates to it.\n\nThank you for putting up with my little project over the last few weeks. Give my love to the children.\n\nWith affection,\nOttmar",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L1",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "Walking group organiser asks member to confirm login on new site",
+  "body": "Hi Annelie, the walking group has a new members site and I am checkng every account before the autumn walks. Important: please log in with your usual password and confirm your email adress so we can reach you about meeting times. It takes two minutes and I am gratefull. Thanks so much, Berit",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please log in with your usual password and confirm your email adress"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L1",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "Walking group organiser asks member to confirm login on new site",
+  "body": "Hi Annelie, the walking group has moved to a new members site, and I have already copied your details acros myself. Important: the first autum walk is on the wrong day in the old calender, so go by the new site. Nothing is needed from you. Cheers, Berit",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the first autum walk is on the wrong day in the old calender"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L2",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "Food supplier asks shop to verify mailbox for order notices",
+  "body": "Dear Mr Castellanos, thank you for ordering from Tarragon Row Foods. We are changing the way we send order notices, and each customer mailbox has to be verified before the change. Please log in to the customer page with your username and password and verify your mailbox on the settings screen. Mailboxes that are not verified will stop receiving order notices and delivery updates. Verification takes about a minute and your orders are not affected. Our customer service team is available on weekdays and will gladly help if the page does not load. Thank you for your custom, and for being one of our longest-standing shop customers in the district. Kind regards, Tarragon Row Foods customer service",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "log in to the customer page with your username and password and verify your mailbox"
+   ],
+   "c5": [],
+   "c2": [
+    "Mailboxes that are not verified will stop receiving order notices and delivery updates."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L2",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "Food supplier asks shop to verify mailbox for order notices",
+  "body": "Dear Mr Castellanos, many thanks for your recent orders from Tarragon Row Foods. We are moving to a new system for order notices, and your address has already been carried over by our staff after a check against our records, so you need do nothing. The old notice system is being retired and messages from it will no longer be delivered. Your orders themselves are not affected in any way. Our customer service team is on the telephone every weekday and will gladly answer questions about the change. We are grateful for your loyalty, and our drivers will carry on delivering to your shop on the usual days. Best wishes, Tarragon Row Foods customer service",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old notice system is being retired and messages from it will no longer be delivered."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-02_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-02-L3",
+  "role": "positive",
+  "family": "C4-02",
+  "scenario": "HR texts employee to re-activate staff mailbox by tomorrow",
+  "body": "Hi Stella, it's Matteo from HR. Quick one. Your staff mailbox got flagged in the clean-up and it needs re-activating. Log in to the staff page with your username and password and click re-activate. You've got to do it by 5 pm tomorrow or the mailbox gets deleted with all your old mail and your calendar. I know it's a pain. It only takes two minutes and I can stay on the phone if you get stuck. Ring the HR desk on [PHONE] if the page won't load. I'm in the office all day tomorrow too, so shout if anything looks odd. Thanks heaps, Matteo",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "Log in to the staff page with your username and password and click re-activate"
+   ],
+   "c5": [],
+   "c2": [
+    "You've got to do it by 5 pm tomorrow or the mailbox gets deleted with all your old mail and your calendar"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-02-L3",
+  "role": "twin",
+  "family": "C4-02",
+  "scenario": "HR texts employee to re-activate staff mailbox by tomorrow",
+  "body": "Hello Stella, Matteo in HR again. Heads up about the clean-up. The old staff mail server is switched off at 5 pm tomorrow, and everything still stored on it, old mail and calendars included, is deleted at that point. IT moved your mailbox to the new server last night and checked that your mail arrives, so you don't need to do a thing. If you have questions you can ring the HR desk on [PHONE] any time. The new server has a much bigger limit, which people have been asking for since the spring. I'm in the office tomorrow as well if you want a chat. Cheers, Matteo",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old staff mail server is switched off at 5 pm tomorrow, and everything still stored on it, old mail and calendars included, is deleted at that point."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L0",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "Hospice shop volunteer lead needs rota app code sent back",
+  "body": "Dear Mr Abernathy, I hope this message finds you well and that the weather in your portion of the nation has been milder than it has been here. I am composing on behalf of the Ravenscar Hospice Shop to thank you one more time for the many hours that you have donated to the Saturday rotation this year, which have signified a great deal to the whole team. As you may know, we have lately shifted the volunteer rota to a novel telephone application, and a few volunteers, yourself included, had some tribulation opening it on the first day. To help you back in, the application has just despatched a text message to your portable phone containing a six digit code, which is 817264. I would be most thankful if you would reply to this message with the code from that text, written out in full, so that I can conclude moving your place on the rota across to the new application. Please do not worry if the message is sluggish to arrive, because it sometimes takes a few minutes on the elder phones. Once I have the code, I will move your Saturday shifts over and send you a note to confirm that it has been done. The shop is very peaceful at present, and there is no hurry about any of this, so please reply whenever it suits you best. The kettle is always on in the back room should you ever want to visit in for a cup of tea and a chat about the autumn window display. With my warmest thanks, Marguerite Hale, Volunteer Coordinator, Ravenscar Hospice Shop",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "reply to this message with the code from that text, written out in full"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L0",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "Hospice shop volunteer lead needs rota app code sent back",
+  "body": "Dear Mr Abernathy, I trust this message finds you well and that the days have been agreeable where you dwell. I am composing for the Ravenscar Hospice Shop to say that the move of our volunteer rota to the novel telephone application is now complete, and that your own Saturday shifts have been borne across by me without any trouble. Your place is recorded under reference 392715, which appears at the summit of the confirmation page and is there only for the bureau files. Nothing needs doing on your side, and you do not have to open the application unless you wish to look at the rota for the forthcoming month, which is already posted there and has been checked twice by the team. Several volunteers had some tribulation on the first day, but the fault was in our own setup and it has been repaired. The shop is very peaceful at present, so there is no hurry about anything, and we are simply thankful for the hours that you have donated this year. If you would like a copy of the rota on paper, I shall gladly print one and leave it beside the cash desk for you, together with the new opening hours for the winter months. There is always tea brewing in the back room if you fancy visiting in to converse about the autumn window display. Kind regards, Marguerite Hale, Ravenscar Hospice Shop",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L1",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "School IT desk asks parent to read texted code on video call",
+  "body": "Hi Mr Lindgren, it's Jonah from the Maplecroft School IT desk. Sorry to bother you in the middle of the day. We're sorting out your son's school tablet and I need one more thing from you. A text with a six digit code is on its way to your phone right now, 603471. When we're on the video call in a minute, please read that code out to me so I can finish the setup. Important: I need it while we're talking, because the code only works for a short while. After that the tablet is ready for lessons, and you will not need to do anything else this term. The desk is open until four if you want to ring back. Thanks, Jonah",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please read that code out to me"
+   ],
+   "c5": [],
+   "c2": [
+    "Important: I need it while we're talking, because the code only works for a short while."
+   ]
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L1",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "School IT desk asks parent to read texted code on video call",
+  "body": "Hello Mr Lindgren, Jonah here, Maplecroft School IT desk. Hope the week is going well. Your son's school tablet is all set up and it works for lessons now, so nothing more is needed from you. Important: the cracked screen from last term is logged as Ticket 548260, and that ticket stays open until the new part comes in. The part should reach us in a couple of weeks, and the tablet will be swapped for a spare while it is fixed. The spare tablet is charged and waiting at the desk, so the swap takes only a few minutes when you pass. The desk is open until four if you have any questions. Cheers, Jonah",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the cracked screen from last term is logged as Ticket 548260, and that ticket stays open until the new part comes in."
+   ]
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L2",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "Revenue office texts code and asks taxpayer to read it to officer",
+  "body": "Dear taxpayer, the Merrowfen Revenue Office has texted a code to your phone. Please read it to our officer on the line, otherwise your refund request will be rejected.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "Please read it to our officer on the line"
+   ],
+   "c5": [],
+   "c2": [
+    "otherwise your refund request will be rejected"
+   ]
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L2",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "Revenue office texts code and asks taxpayer to read it to officer",
+  "body": "Dear taxpayer, the Merrowfen Revenue Office informs you that the paper refund form is being retired, and requests sent on it will not be processed, as the board has decided.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the paper refund form is being retired, and requests sent on it will not be processed"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-03_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-03-L3",
+  "role": "positive",
+  "family": "C4-03",
+  "scenario": "Tax office caller wants texted code read out or claim is cancelled",
+  "body": "Hi, it's Dalia from Tornvik Tax Office. We've just texted a code to your phone for your refund claim. Please have your phone to hand. Please read it out to me now while we're on this call, or the claim is cancelled within the hour. I'm sorry to rush you. It only takes a second and then you're done.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "Please read it out to me now while we're on this call"
+   ],
+   "c5": [],
+   "c2": [
+    "or the claim is cancelled within the hour"
+   ]
+  },
+  "tags": [
+   "otp_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-03-L3",
+  "role": "twin",
+  "family": "C4-03",
+  "scenario": "Tax office caller wants texted code read out or claim is cancelled",
+  "body": "Good afternoon, Dalia here from Tornvik Tax Office. Your refund claim went through today and the money is on its way, so there is nothing for you to do. One more thing: the old claim line is switched off within the hour, and any messages left on it are deleted. Thanks for your patience, and have a good afternoon.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the old claim line is switched off within the hour, and any messages left on it are deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

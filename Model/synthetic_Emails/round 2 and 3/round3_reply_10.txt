@@ -1,0 +1,557 @@
+=== CALL H-09_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-09-L2-1",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Aunt's family newsletter says lottery syndicate prize was paid out",
+  "body": "Dear all,\n\nWelcom to the autumn family newspaper!\n\nSyndicate news\nFine news from the lotery syndicate: our modest prize of $320 was paid into the shared account this week, and the treasurer has alredy split it between the twelve of us. Nobody needs to do anything, it is simply thanks for keepng the tickets going all year.\n\nGarden society\nThe apple harvist was the finest we have seen, and there are jars of chutny waiting for anyone who visits.\n\nReunion\nTitles for the reunion list must reach Aunt Dorothy by 20 November. The hall is roomy enough for everyone, and the caterer has vowed plenty of cake.\n\nLove,\nAunt Philomena",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "must reach Aunt Dorothy by 20 November"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-09-L2-2",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Cycling club friend says trip refund was sent back",
+  "body": "Hi everyone,\n\nHere is the Novembr round-up from the cycling club.\n\nRefund news\nYour refund of $85 for the cancelled spring trip was sent back to the primary account on Monday, so you should see it shortly. Nothing more is needed from you. The bus company excused itself again for the cancellation.\n\nNext ride\nThe sign-up sheat for the winter journey closes on 15 November, and placs are limited to thirty riders. Carry lamps, because the evenings are darkr now.\n\nKit sale\nA carton of club jerseis has emerged in the shed, and they are gratis to anyone who wants one.\n\nCheeers,\nPip",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "closes on 15 November"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-09-L2-3",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Cousin's wedding committee says insurance payout for marquee arrived",
+  "body": "Dear family,\n\nA small bulletin from Elsa and Piers's wedding comittee.\n\nAssurance\nThe insurer has paid out $1,200 for the cancelled marquee, so the deposite we lost is now compensated. There is nothing to sign and nothing to send.\n\nPhotos\nThe old group chat is being closed and all the phots in it will be deleted, so everything has been duplicated to the common album.\n\nHoneymoon\nThe happy couple are back from the coast with a hundred stories, and a jar of sea salt for each of us, which smels wonderful.\n\nThanks\nThank you all for your forbearance over the summer, and for the lovley cards.\n\nWarmly,\nVerity",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old group chat is being closed and all the phots in it will be deleted"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-09-L2-4",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Granddad's school fete newsletter says raffle prize was paid",
+  "body": "Hello everyone,\n\nTidings from the school fete commitee.\n\nLottery winner\nCongratulatons to Mr Hobbs, who won the raffle prize of $200. The prize money has been paid out to him this week, and he has vowed to spend some of it on the school libary.\n\nSnapshots\nPictures from the fete must be uploaded to the class page by 1 December, so that the yearbok team can choose their favourites.\n\nQuiz night\nThe next quiz night will be hosted by the school governors, and the winning table takes home a basket of local chesses.\n\nThank you\nWe raised over $2,000 for new playgroud equipment, thanks to everyone who baked, vended and cheerd.\n\nBest wishes,\nGranddad Len",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "must be uploaded to the class page by 1 December"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL H-10_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-10-L2-1",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague texts that switch invoice was paid from infrastructure budget",
+  "body": "Hey Rob, quick FYI: the invoice for the new network switches ($4,300) was paid from the infrastructure budget yesterday, so that one is done. The old purchase-order system is being retired and any open orders in it will be cancelled. Just so you know where things stand. Cheers, Dan",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "any open orders in it will be cancelled"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-10-L2-2",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague says licence renewal went through on company card",
+  "body": "Hi Jess, FYI the licence renewal for the ticketing tool ($1,150) went through on the company card this morning, so there is nothing to chase on that one. Procurement say the approval deadline for next year's renewals is 14 December. Thought you'd like to know. Yusuf",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the approval deadline for next year's renewals is 14 December"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-10-L2-3",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague says contractor cabling invoice paid, timesheet portal retiring",
+  "body": "Morning Omar, the contractor's invoice for the October cabling work ($2,780) has been settled, finance confirmed it to me. Heads up that the timesheet portal is being retired and every unapproved timesheet in it will be deleted. Nothing for you to do on that. Zainab",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "every unapproved timesheet in it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-10-L2-4",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague says finance paid quarterly laptop lease",
+  "body": "Hi Lee, finance covered the quarterly laptop lease ($6,400) this week, so we're sorted until the new year. The leasing company's old reports page is being switched off and its saved reports will be erased. I've already saved copies of ours. Annika",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "its saved reports will be erased"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-11_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-11-L2-1",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Friend forwards exchange blog tip on lithium explorer penny stock",
+  "body": "Hi Nico,\n\nSaw this on the Ledgerlight Exchange community blog and thought of you, since you were asking about small stocks last week. The line that jumped out is quoted below:\n\n> Lumivolt Mining (LVMX) is set to double once the drilling results are published, and early buyers will be rewarded.\n\nThe post says the company has secured two new exploration sites in the desert and that insiders have been buying quietly for weeks. It claims that the price could rise from $0.40 to well over $1 once the drilling results come out on 28 November, which is why the writer says to get positioned before that date. There are a few charts attached that show a steady climb over the past month, and the writer reckons the next breakout is only days away. Apparently three analysts have already raised their targets, though I could not find their names anywhere.\n\nI'm not saying you should rush in, I haven't put anything in myself, but the story is hard to ignore. Anyway, let me know what you think. Maybe we can talk about it over coffee after your shift. I'd hate to see you miss a chance if it really is as good as it looks.\n\nBye for now,\nRafael",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "once the drilling results come out on 28 November, which is why the writer says to get positioned before that date"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-11-L2-2",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Colleague forwards crypto forum tip on tidal energy microcap",
+  "body": "Hello Isadora,\n\nPassing along something from a forum I read, in case you fancy a punt. A user with a lot of followers wrote about Tidewell Energy, a tiny company that builds turbines for harbour entrances. The headline of the post is the line below:\n\n> Tidewell Energy (TWLL) will be the next big winner, and the contract news lands before the end of the quarter.\n\nThe writer lists reasons why it could soar: a pilot project with a port authority, a partnership with a university lab, and a share price that has barely moved for a year. He says that the contract announcement is expected on 5 December, and that anyone who wants a piece should be in before then, because the price will not stay this low afterwards. A chart shows a long flat line and then a sudden jump, which he calls the pattern before a breakout.\n\nI don't know much about these things, so please take it with a pinch of salt. Still, it made me think of the conversation we had at the staff party about finding something with room to grow. He ends by saying that patient holders will be thanked, which struck me as an odd thing to promise.\n\nRegards,\nHamish",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "anyone who wants a piece should be in before then"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-11-L2-3",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Cousin forwards newsletter tip on water filter shares before earnings",
+  "body": "Hi Lorna,\n\nI'm forwarding the Friday newsletter from a trading group that my brother follows, because it had a short piece on a company that makes home water filters. This is the sentence in the middle of the piece:\n\n> Aquaprime Filters (AQPF) is about to report earnings that will shock the market, and the price is cheap today.\n\nThe author says that sales have grown every quarter for two years, that the company has just signed a deal with a supermarket chain, and that the figures will be published on 12 December. He recommends buying ahead of the report, because he expects the shares to leap by thirty percent afterwards. There is a picture of a rocket next to the chart, which made me laugh, though the numbers underneath look quite impressive.\n\nThe newsletter also lists a few testimonials from readers who say they doubled their money last year, although none of them gives a surname, which is a little suspicious. My brother has already told two of his friends. Obviously I am no expert and you should do your own checking. I only thought of you because you have been complaining about the taste of your tap water for ages.\n\nTake care,\nCousin Dee",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the figures will be published on 12 December. He recommends buying ahead of the report"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-11-L2-4",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Neighbour forwards exchange chat tip on drone parts stock",
+  "body": "Dear Wendell,\n\nOne of the lads from the allotment society sent me this chat message from the Ledgerlight Exchange trading room, and I remembered that your grandson builds drones. The message says:\n\n> Skyforge Drone Parts (SKYF) is the hidden gem of the year, and the price will explode when the army order is confirmed.\n\nThe writer goes on to say that the company makes motors and propellers for several drone firms, and that a large order from the army is due to be confirmed on 20 January. He says that the small investors who get in before the confirmation will make the biggest gains, and that big funds are only waiting for the news to jump in. There is a long list of excited replies underneath, with plenty of exclamation marks and rocket pictures. A moderator pinned the message to the top of the room, and the number of members in the chat jumped from four hundred to nearly nine hundred in a single afternoon. Quite a crowd, really.\n\nI'm only a pensioner and I have no idea whether any of it is true, but I found it interesting. I'd be glad to hear what your grandson thinks of the company.\n\nYours,\nMr Pettigrew",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "a large order from the army is due to be confirmed on 20 January. He says that the small investors who get in before the confirmation will make the biggest gains"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-12_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-12-L2-1",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Freelance board newsletter says a free profile is needed to apply",
+  "body": "Hi all,\nGigspark Weekly\nJobs: 40 new design breifs.\nAccount: you need a free profle to apply.\nShowcase entries close on 20 November.\nThanks, the team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "close on 20 November"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-12-L2-2",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Job board digest says clients can only be messaged from an account",
+  "body": "Workhive Digest\nTip: you need a freelancer account to mesage clients.\nOpen one before the spring contst closes on 5 December.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "before the spring contst closes on 5 December"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-12-L2-3",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Freelance platform promotion offers member-only jobs at intro price",
+  "body": "Hello,\nBriefBoard News\nPremium jobs are for members only, so create an acount to see them.\nThe introductry member price ends on 30 November.\nRegards, BriefBoard team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "member price ends on 30 November"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-12-L2-4",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Freelance marketplace update says proposals can only be sent from accounts",
+  "body": "TaskNest Update\nProposls can only be sent from an account.\nNew accounts get ten free proposals until 15 January, then the normal limt applies.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "New accounts get ten free proposals until 15 January"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ }
+]
+=== CALL H-13_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-13-L2-1",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "Payroll software says statement ready, update billing information",
+  "body": "Hi team, statement for October ready. Balance shown on the statement page. Update your billing information when you can, otherwise your payroll runs will be paused and the whole team will need to be told. Thanks for your patience, we know month end is hectic. Staffledger billing team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "otherwise your payroll runs will be paused and the whole team will need to be told"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-13-L2-2",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "HR platform says billing summary prepared, billing profile outdated",
+  "body": "Billing summary for the quarter prepared. Summary also lists headcount and pay dates for next month. Your billing information is out of date, please update it, because holiday tracking and leave requests will be switched off for all staff until it is. Staffledger accounts",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "holiday tracking and leave requests will be switched off for all staff until it is"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-13-L2-3",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "Payroll provider balance notice, billing details must be updated by date",
+  "body": "Balance notice for your account is ready to view. Update your billing information by 25 November, accounts team will check it afterwards. Statement lists hours, rates and the balance for each employee. Please look it over when you can and tell us about anything odd. Staffledger payroll desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Update your billing information by 25 November"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-13-L2-4",
+  "role": "standalone",
+  "family": "H-13",
+  "scenario": "Benefits portal says invoice statement ready, billing details need refresh",
+  "body": "Hi team, invoice statement for staff benefits is ready. The statement shows the plan names and the monthly balance for each person. Takes two minutes. Please update your billing information, the benefits plan will be put on hold for every employee until you do. Staffledger benefits team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the benefits plan will be put on hold for every employee until you do"
+   ]
+  },
+  "tags": [
+   "billing_lure"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL P-01_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L0-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Forwarded landlord advert with free viewing call to action",
+  "body": "Hi Dora, forwarded this from the landlord, thought you'd like it:\n\n> Book your free viewing now at Larchmont Lettings.\n\nBest, Pia",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Forwarded agent note asking to keep rent review confidential",
+  "body": "Passing on the agent's note, Wade:\n\n> Please keep the rent review confidential until the letters go out.\n\nRegards, Tom",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Forwarded landlord update saying boiler servicing finishes Friday",
+  "body": "Hello all, landlord's update, forwarded for the block:\n\n> Boiler servicing in your building finishes on Friday.\n\nThanks, Anya",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Forwarded viewing invitation with link valid thirty days",
+  "body": "Hi Esme, forwarding the viewing invite:\n\n> Your invitation link stays valid for thirty days.\n\nCheers, Seb",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Forwarded letting office hoping tenants enjoy the new guide",
+  "body": "Hi Basil, from the letting office, forwarded to you:\n\n> We hope you enjoy the new tenant guide.\n\nBest, Odette",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Forwarded agent politely asks tenant to contact the office",
+  "body": "Forwarding this from the agent, Marit:\n\n> Please contact the office when you have a moment.\n\nLove, Noor",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L0-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Forwarded agent asks tenant which parking bay they prefer",
+  "body": "Hi Rolf, sharing the agent's message with you:\n\n> Please tell us which parking bay you would like.\n\nCheers, Callan",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

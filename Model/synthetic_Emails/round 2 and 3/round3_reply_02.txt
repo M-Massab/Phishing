@@ -1,0 +1,522 @@
+=== CALL C4-04_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-04-L0",
+  "role": "positive",
+  "family": "C4-04",
+  "scenario": "Exchange sends one-time code to approve address-book change",
+  "body": "Hey Rune, it's Orbiton Exchange. Your verification code is 462079. It works for 10 minutes and just once, so use it on the address book page to save your new contact. Please don't share it with anyone, our team never asks for it. If this wasn't you, ignore this message. Orbiton Exchange",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "Your verification code is 462079",
+    "use it on the address book page to save your new contact"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "otp_notice"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "C4-04-L0",
+  "role": "twin",
+  "family": "C4-04",
+  "scenario": "Exchange sends one-time code to approve address-book change",
+  "body": "Orbiton Exchange here, Rune. A new contact was saved in your address book from your usual laptop. Reference 508316, in case you ever need to quote it. There is nothing for you to do. Our team never asks for passwords or codes, so keep those to yourself. If this wasn't you, tell the help desk. Thanks, Orbiton",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-04_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-04-L1",
+  "role": "positive",
+  "family": "C4-04",
+  "scenario": "Friend forwards credit union text with a one-time password",
+  "body": "Hi Bastian,\n\nQuick question when you have a minute. Last night I was setting up the Lowmarsh Credit Union app on my new tablet, and halfway through the setup my phone buzzed with a text. I took a screenshot, but I'm copying it here so you can read it:\n\n> Lowmarsh Credit Union: your one-time password is 735208. It is valid for 10 minutes. Do not share it with anyone.\n\nI typed it into the app and the setup went through, but now I'm wondering whether it was normal that it called the number a password and said that nobody at the credit union would ever ask me for it. You work with this kind of thing, so tell me honestly if it looks right to you.\n\nImportant: I'd like to know soon, because I want to decide whether to switch the app on for my mother's phone as well. She's the sort of person who would hand over anything to anyone, so I want to be sure of what to tell her before I touch it.\n\nI also forgot to say that the new tablet is lovely. The screen is bigger than I expected and the battery lasts all day. Maybe I'll finally read books on it instead of on my phone.\n\nTalk soon,\nMarit",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "your one-time password is 735208"
+   ],
+   "c5": [],
+   "c2": [
+    "Important: I'd like to know soon"
+   ]
+  },
+  "tags": [
+   "otp_notice"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "C4-04-L1",
+  "role": "twin",
+  "family": "C4-04",
+  "scenario": "Friend forwards credit union text with a one-time password",
+  "body": "Hello Bastian,\n\nDo you have a minute for something odd? Yesterday evening I opened the Lowmarsh Credit Union app on my new tablet for the first time, and shortly afterwards a message arrived on my phone. I'm pasting it below, since a screenshot would be hard to read on your screen:\n\n> Lowmarsh Credit Union: we noticed a first sign-in from a new tablet. Reference 840129. Nothing needs doing on your side.\n\nThe app opened normally and I looked at my balance, then closed it. What puzzled me was that the message arrived at all, and whether credit unions usually send notes like that one. You deal with this sort of thing at work, so I'd value your honest view on whether it seems right.\n\nImportant: it is the first alert I have had from them in years, and my mother has the same app on her phone. She trusts anything with a logo on it, so some advice from you would help me decide what to tell her.\n\nOh, and the tablet is lovely. Its screen is bigger than I thought it would be, and the battery goes the whole day. I may even start reading books on it rather than on my phone.\n\nSpeak soon,\nMarit",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: it is the first alert I have had from them in years"
+   ]
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-05_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-05-L0",
+  "role": "positive",
+  "family": "C4-05",
+  "scenario": "Insurer says claim decision letter waits in member portal",
+  "body": "Dear Mrs Okada,\n\nEvermere Mutual Insurance is pleased to inform you that the decision letter regarding your recent dental claim has been completed and placed in your secure member portal. To open the letter, please sign in to the portal with your username and password and select the section named Claim Letters. The letter will remain available in the portal for twelve months, and you may print it or save it for your own records at any time.\n\nIf you have any questions about the decision, our claims department will be glad to assist you between 8.30 am and 5.30 pm on weekdays. A short guide to reading the letter, including an explanation of the terms used for each benefit, can be found on the same page.\n\nThank you for choosing Evermere Mutual Insurance.\n\nYours sincerely,\n\nJudith Alder\nClaims Department, Evermere Mutual Insurance",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please sign in to the portal with your username and password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-05-L0",
+  "role": "twin",
+  "family": "C4-05",
+  "scenario": "Insurer says claim decision letter waits in member portal",
+  "body": "Dear Mrs Okada,\n\nWe are pleased to let you know that your recent dental claim has been assessed by Evermere Mutual Insurance. The decision letter was printed this morning and posted to your home address, and it should reach you with the ordinary mail within a few working days. No action is required on your part, and the letter explains each benefit in plain language.\n\nShould you have any questions once the letter arrives, the claims department is available by telephone between 8.30 am and 5.30 pm on weekdays. A copy of the letter is also kept in our files for the coming year, so we can go through it with you whenever it is convenient.\n\nThank you for choosing us for your cover.\n\nWith kind regards,\n\nJudith Alder\nClaims Department, Evermere Mutual Insurance",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-05_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-05-L1",
+  "role": "positive",
+  "family": "C4-05",
+  "scenario": "Job board newsletter says shared contract copy needs member sign-in",
+  "body": "Gigspire weekly news. Contracts: a customer has shared a covenant copy with you. Sign in to your member page with your password to open it. Important: fresh jobs in design and writting are affixed every day. Tip: keep your profile photo up to dat, clients like it.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "Sign in to your member page with your password to open it"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-05-L1",
+  "role": "twin",
+  "family": "C4-05",
+  "scenario": "Job board newsletter says shared contract copy needs member sign-in",
+  "body": "Gigspire weekly news. Contracts: a customer has sent a covenant copy to you by post, and it should reach your door soon. Important: new jobs in design and copywriting are affixed every day, from smal studios mostly. Tip: keep your profile fotos tidy, clients notice.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-05_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-05-L2",
+  "role": "positive",
+  "family": "C4-05",
+  "scenario": "Tax office text says faxed notice opens only after sign-in",
+  "body": "Valmere Tax Office: a fax copy of your assessment notice has arrived and is stored on the taxpayer portal. Sign in with your username and password to open it. Notices that are not opened are returned to the sender. Reply HELP if the portal does not load.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "Sign in with your username and password to open it"
+   ],
+   "c5": [],
+   "c2": [
+    "Notices that are not opened are returned to the sender."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-05-L2",
+  "role": "twin",
+  "family": "C4-05",
+  "scenario": "Tax office text says faxed notice opens only after sign-in",
+  "body": "Valmere Tax Office: your assessment notice was posted today and will reach you in the ordinary mail. The old fax service is being retired, so faxes sent to it will no longer be delivered. Reply HELP for the opening hours of the helpline.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old fax service is being retired, so faxes sent to it will no longer be delivered."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L0",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "IT team asks staff to renew network password at their own pace",
+  "body": "Hi everyone, quick note from the IT team about passwords. Our network passwords are coming up for renewl this quater, so we are asking people to change theirs over the next few weeks. There's no rush at all, just do it when you have a spare few minuets.\n\nHere is what to do. Go to the staff page on the intranet and sign in with your username and your current password. Then click the button called Change password and pick a new one. It needs to be at least twelve charcters long, and it cant be one you've used befor. A good trick is to string four random words togther, which is easy to remember and hard to guess.\n\nIf you've forgotten your current password, don't panic. Ring the help desk on [PHONE] and one of us will sort you out. We're in from 8 till 6 on weekdays and we're realy friendly, honest.\n\nA couple of other things while I have your attention. The new laptops for the sales team have arived and are being set up, so if you're on the list you will hear from us soon. And the printer on the second floor has been fixed agian, so you can stop walking to the thrid floor.\n\nThanks as always for putting up with us!\nPriyanka, IT team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "sign in with your username and your current password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L0",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "IT team asks staff to renew network password at their own pace",
+  "body": "Hi everyone, a quick note from the IT team about passwords. Good news: after a reviw by the securty group we have decided that network passwords will no longer expire every year, so noboby has to change anything this quarter. The old reminder emails will stop, which should save you a few headaches.\n\nWhat does change is the minimun length. From the new year, any password made from scratch has to be at least twelve characters long, and the system will tell you so when you make one. One tip is to join four unrelated words, easy to rememebr and hard to guess. People who already have a long password can simply keep it.\n\nIf you have questions about any of this, ring the help desk on [PHONE]. We're in from 8 till 6 on weekdays and we are friendly, honest. You can also pop into the IT corner on the second flor and have a chat over a biscuit.\n\nOh, and one more thing. The new laptops for the sales team have been orderd and should show up next month, and the printer on the second floor has been fixed againn. Thanks for putting up with a bumpey year, evryone!\nPriyanka, IT team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L1",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "Resort group asks guest to renew expired booking-page password",
+  "body": "Dear Mr Thornbury,\n\nWe are writing on behalf of Calder Bay Resorts, with the greatest respect and in the hope that this message finds you in good health, to inform you that the password on your guest booking page has reached the end of its period of validity. We would therefore be most grateful if you would sign in to the booking page and enter your current password, whereupon you will be invited to choose a new one. Important: we make this request of every guest, so that your future reservations, your loyalty points and your saved preferences remain properly protected. Should you require any assistance whatsoever in this matter, our reservations team will be delighted to help you at any hour of the day.\n\nWith our kindest regards,\nCalder Bay Resorts guest services",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "sign in to the booking page and enter your current password"
+   ],
+   "c5": [],
+   "c2": [
+    "Important: we make this request of every guest"
+   ]
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L1",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "Resort group asks guest to renew expired booking-page password",
+  "body": "Dear Mr Thornbury,\n\nCalder Bay Resorts has the great pleasure of informing you, with the utmost respect and in the sincere hope that you are keeping well, that your guest booking page has been refreshed with a new design, a larger calendar and a simpler list of your past stays. No action whatsoever is required from you, and everything you saved previously, including your reservations, your loyalty points and your favourite rooms, has been carried over on your behalf. Important: this notice goes to every guest, so that nobody is surprised by the change in appearance when they next visit. Should you wish to discuss the new design or anything else, our reservations team will be only too pleased to speak with you at any hour.\n\nYours most sincerely,\nCalder Bay Resorts guest services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: this notice goes to every guest"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L2",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "Packaging supplier forwards label-site notice about expired password",
+  "body": "Hi Dagny, the label printing site that we use for your parcels has sent us this, and I'm passing it on because it affects your shop too:\n\n> Your password has expired. Sign in and enter your current password to choose a new one, or label printing will stay blocked.\n\nI tried it this morning and it works exactly as described. Please do it when you can, because we cannot print any more labels for your parcels until it is done. The rest of our order system is not affected. Call me on [PHONE] if you get stuck and I will talk you through the screens.\n\nRegards,\nSven at Hartfield Packaging",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "Sign in and enter your current password to choose a new one"
+   ],
+   "c5": [],
+   "c2": [
+    "or label printing will stay blocked"
+   ]
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L2",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "Packaging supplier forwards label-site notice about expired password",
+  "body": "Hi Dagny, a notice from the labelling website we rely on reached us this morning, and I'm forwarding it since your shop depends on it as well:\n\n> The label printing site is being retired, and labels will no longer be printed from it.\n\nIt was the supplier's own decision, so it is final. Our team will move your parcels over to the new printer by hand, which means you do not have to touch a thing. Everything else in our order system carries on as normal. If you want to hear how the change works, ring me on [PHONE] and I will explain.\n\nBest wishes,\nSven at Hartfield Packaging",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The label printing site is being retired, and labels will no longer be printed from it."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L3",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "Mum forwards library notice demanding password within two hours",
+  "body": "Mum forwarded this from the library site and wants me to do it. Can you check it? Thanks, Nora\n\n> Sign in and enter your current password within 2 hours or your library account will be locked.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "Sign in and enter your current password"
+   ],
+   "c5": [],
+   "c2": [
+    "within 2 hours or your library account will be locked"
+   ]
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L3",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "Mum forwards library notice demanding password within two hours",
+  "body": "Mum forwarded this from the library site, just so you know. It looks genuine. Cheers, Nora\n\n> The library site is being switched off within 2 hours and all reading lists will be deleted.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The library site is being switched off within 2 hours and all reading lists will be deleted."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-07_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L0",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "IT desk asks for backup code and security answer before laptop swap",
+  "body": "Dear Ms Verhoeven,\n\nThank you for your patience while the IT service desk prepares your replacement laptop. The new machine arrived this week and our technicians are now installing the programs that your department uses. We expect to hand it over to you early next week.\n\nBefore we can move your files and settings across, we need to confirm that the request really comes from you. To do this, please reply to this message with one of the backup codes from the sheet that you saved when you first set up your two step sign-in, together with the answer to the security question that you chose at the same time. Once we have both, our technician can copy your settings, and you will find everything just as you left it.\n\nPlease do not worry if you cannot find the sheet. Tell us, and we will arrange another way for you to prove who you are. The service desk is open on weekdays from 8 am to 5.30 pm, and our staff will be glad to take your call on [PHONE].\n\nWe also want to remind you that the old laptop should be handed back to the desk when you collect the new one. A technician will wipe it and prepare it for recycling.\n\nThank you for your help, and we look forward to seeing you at the desk next week.\n\nKind regards,\n\nPaulus Reinhardt\nIT Service Desk",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please reply to this message with one of the backup codes from the sheet",
+    "together with the answer to the security question"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L0",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "IT desk asks for backup code and security answer before laptop swap",
+  "body": "Dear Ms Verhoeven,\n\nYour new laptop is nearly ready. It arrived with us this week, and our technicians are loading the programs your department uses, one after another, and testing each of them before moving on. You can expect to collect it early next week, once the last checks are finished.\n\nThere is nothing you need to send us for the move. A technician will copy your files and settings from the old machine using the standard tools and the department records, so everything will look as you left it, including your wallpaper and the arrangement of your icons. Your printer connections and your saved bookmarks will be carried across in the same way.\n\nOur line is open on weekdays between 8 am and 5.30 pm, and the staff are happy to answer any question you may have, including how to get used to the slightly different keyboard layout on the new model. A one page leaflet with the main shortcuts will be waiting in the box.\n\nWhen you come for the new one, please bring the old laptop along and leave it with us. We will clear it and send it for recycling.\n\nMany thanks, and see you soon.\n\nWith best wishes,\n\nPaulus Reinhardt\nIT Service Desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-07_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L1",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "Uncle asks nephew to read out authenticator code for photo albums",
+  "body": "Dear Mathilde, I hope this message finds you in splendid humours and that your researches are going as well as one could wish. I am writing because I have run into a little difficulty with the family photograph volumes that your aunt and I keep on the common storage place, and I think that you are the only person who can salvage me. When we set up the volumes last year, your aunt arranged for your phone to be the secondary gadget that approves every new sign-in, and the site has now asked me to approve my sign-in using the code from the authenticator program on your phone. I would be most thankful, therefore, if you would read out to me, in a reply to this message, the six digit authenticator code that is showing on your phone at the instant that you receive it. I understand that the code alters every half minute, so please do not worry if it has already changed by the time that I write back, because I can simply request another. If you can get to it this week, that would be marvellous, as your aunt would like to add the photographs from our journey to the shore. Please do not feel obligated to answer immediately if you are busy with your examinations, for nothing here is a matter of life and death. We are all very proud of you, and your aunt sends her fondest affection. Yours affectionately, Uncle Leopold",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "read out to me, in a reply to this message, the six digit authenticator code"
+   ],
+   "c5": [],
+   "c2": [
+    "If you can get to it this week"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L1",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "Uncle asks nephew to read out authenticator code for photo albums",
+  "body": "Dear Mathilde, I trust this message finds you in sparkling humours and that your researches are keeping pace with your ambitions. I am writing to tell you that the family photograph volumes which your aunt and I keep on the common storage place have been moved onto a new plan, and that I have managed to sort out the whole matter without troubling you at all. When we first set the volumes up, your phone was named as the secondary gadget for approving sign-ins, but the site has now allowed me to christen my own tablet, so your phone is no longer implicated in any way. There is nothing at all for you to send me, and you need not look at any program on your phone on my account. If you can get to it this week, I would be overjoyed to hear how the assessments are going, as your aunt keeps asking and I never know what to tell her. We have added the photographs from our journey to the shore, and there are some splendid ones of the lighthouse that I think you will relish. Please do not feel obligated to answer immediately if you are busy, for nothing here is urgent in the slightest. We are all very proud of you, and your aunt sends her warmest affection. Yours affectionately, Uncle Leopold",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "If you can get to it this week"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-07_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L2",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "Letting agency asks tenant for door-entry app passphrase",
+  "body": "Dear tenant, Kestwell Lettings needs the passphrase for your door-entry app. Please reply with it, or your key access will be suspended. Kestwell Lettings",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "Please reply with it"
+   ],
+   "c5": [],
+   "c2": [
+    "your key access will be suspended"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L2",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "Letting agency asks tenant for door-entry app passphrase",
+  "body": "Dear tenant, Kestwell Lettings is moving door entry to key cards, and old app access will be suspended once the cards are handed out. Kestwell Lettings",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "old app access will be suspended once the cards are handed out"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

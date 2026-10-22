@@ -1,0 +1,529 @@
+=== CALL C5-06_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-06-L2",
+  "role": "positive",
+  "family": "C5-06",
+  "scenario": "Revenue office asks taxpayer to settle a small balance",
+  "body": "Hi Mr Ibarra,\n\nIt's Pia from Brennock Revenue Service. I'm writing about the small balance on your tax account. It's $310 and it's still showing as unpaid on our system, which I know is annoying to hear.\n\nThe good news is we can sort it out quickly. You can pay by buying gift cards at any supermarket or pharmacy and sending me the numbers on the back. Three cards of about $100 each will do. As soon as I have the numbers, I'll mark the balance as cleared, and you won't need to do anything else.\n\nIf the balance stays unpaid, a collection notice will be added to your record. That can make it harder to get a loan or a mortgage later on, so I'd rather help you avoid it.\n\nI know gift cards are an unusual way to pay a tax balance, but they're the quickest option we have for small amounts like this. A lot of people prefer it to filling in forms and waiting for the post. Once it's done, the file is closed and you won't get any more letters about it from us.\n\nIf you have any questions, just reply here and I'll answer them. I usually reply the same day.\n\nThanks for your help with this,\nPia\nBrennock Revenue Service",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "You can pay by buying gift cards at any supermarket or pharmacy and sending me the numbers on the back."
+   ],
+   "c2": [
+    "If the balance stays unpaid, a collection notice will be added to your record."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-06-L2",
+  "role": "twin",
+  "family": "C5-06",
+  "scenario": "Revenue office asks taxpayer to settle a small balance",
+  "body": "Hi Mr Ibarra,\n\nPia here again from Brennock Revenue Service. I'm writing about the small balance that used to sit on your tax account. It was $310, and I'm glad to say that it has now been cleared by a deduction from your employer's payroll, so you owe nothing at all.\n\nWhile I have you, there's a change you should know about. All our local offices are closing their old counter service for good, and paper forms will no longer be accepted at any of them. Everything now goes through the online account, and the form drawers are being emptied and shredded.\n\nThat might feel like a big step, but most people find it easier once they have tried it, and the help pages are written in plain language. Many customers told us they prefer it to queueing at a counter or waiting for the post. Now that the balance is cleared, the file is closed too, so no further letters about it will reach you. Our staff will still be in the offices to point you towards the online account.\n\nAsk me anything by replying to this note, and I'll get back to you within a day or so.\n\nAll the best,\nPia\nBrennock Revenue Service",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "All our local offices are closing their old counter service for good, and paper forms will no longer be accepted at any of them."
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-06_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-06-L3",
+  "role": "positive",
+  "family": "C5-06",
+  "scenario": "Crypto exchange writes to a client about an account review",
+  "body": "Dear client, your Marnelle Exchange account is under review. Buy gift cards worth $200 and send us the card numbers within two hours, otherwise the account will be closed. Marnelle Exchange compliance team",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Buy gift cards worth $200 and send us the card numbers within two hours"
+   ],
+   "c2": [
+    "within two hours, otherwise the account will be closed"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-06-L3",
+  "role": "twin",
+  "family": "C5-06",
+  "scenario": "Crypto exchange writes to a client about an account review",
+  "body": "Dear client, your Marnelle Exchange account review is now complete. The gift card promotion ends within two hours, and every unused promotion point is cancelled at that moment. Marnelle Exchange client desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The gift card promotion ends within two hours, and every unused promotion point is cancelled at that moment."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-07_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L0",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "Credit union collections team mentions an old overdraft",
+  "body": "Hi Tobias, it's the collections team at Wavelet Credit Union. Your old overdarft of $740 is still open, and we can take payment in bitcoin if that's easier for you. Please pay it in bitcoin and reply here, and we'll send you the wallet adress. No rush at all, whenever you get a chanse.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please pay it in bitcoin and reply here"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L0",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "Credit union collections team mentions an old overdraft",
+  "body": "Hi Tobias, it's the colections team at Wavelet Credit Union. Your old overdraft of $740 was cleared last week by the usual transfer, so nothng is owed and nothing is open. We don't take bitcoin or any other coin, just so you know. No rush to read this, whenevr you get a moment.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-07_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L1",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "Exchange compliance team writes about a bitcoin amount",
+  "body": "Hey Selma, Corvane Exchange compliance here. Your account needs a security deposit of 0.05 bitcoin, please send it to the wallet address we will message you. It's urgent, thanks for sorting it out. We know it's an odd request, and we're sorry for the trouble. Thanks again for being patient with us. Cheers, Corvane compliance",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Your account needs a security deposit of 0.05 bitcoin, please send it to the wallet address we will message you"
+   ],
+   "c2": [
+    "It's urgent"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L1",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "Exchange compliance team writes about a bitcoin amount",
+  "body": "Hi Selma, this is the Corvane Exchange compliance desk. Your account has received a rewards credit of 0.05 bitcoin from us, and there is nothing for you to send. It's urgent news for our team, as the rewards plan is brand new, so thanks for being one of the first. We hope you like it. Best, Corvane compliance",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "It's urgent news for our team"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-07_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L2",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "Mobile provider billing team writes about an old balance",
+  "body": "Hey Corin,\n\nIt's the Tolliver Mobile billing team. Your account shows an unpaid balance of $430 from the last few months, and we haven't succeeded to gather it the usual way.\n\nTo hold matters plain, please pay it in bitcoin. Reply to this message and we'll send you the wallet address and the exact amount in bitcoin for today's rate. It takes a few minutes, and once the payment arrives we'll label the balance as cleared.\n\nIf the balance isn't paid, your line will be cut off and the number may be granted to another person. We'd really prefer not to do that, since you've been with us for a long time.\n\nA few clients have enquired why we use bitcoin for this. The short answer is that it's rapid and does not lean on the lenders, which means you don't need to wait for a transfer to clear. If you've never used it, an acquaintance or a store that sells it can aid you purchase the amount you need.\n\nBy the way, the app now has a leaf that displays your usage for each month, so you can see where the balance came from. It also lists your plan and the date it renews, which many clients find handy.\n\nIf you have any questions, just write back and someone will answer.\n\nThanks a lot,\nthe Tolliver Mobile billing team",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please pay it in bitcoin",
+    "Reply to this message and we'll send you the wallet address"
+   ],
+   "c2": [
+    "If the balance isn't paid, your line will be cut off and the number may be granted to another person."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L2",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "Mobile provider billing team writes about an old balance",
+  "body": "Hey Corin,\n\nTolliver Mobile billing again. The unpaid balance of $430 from the last few months on your account has been cleared by the direct debit last week, so nothing is owed any longer. We don't take bitcoin for anything, just so you know.\n\nThere is one change we have to tell you about. Your old plan is being discontinued, and its bundled minutes will be lost once it is replaced by the new plan. The number stays the same, and the new plan is already set up for you by our team.\n\nA few clients have wondered why the old plan is going. The short answer is that it's costly to run and fewer people choose it, so the company decided to retire it. If you liked the old bundle, an acquaintance at a branch or a store assistant can describe the new plans to you in a few minutes. If you ever want to compare the new plan with the old one, a branch assistant or the plan finder in the app will gladly show you the figures side by side.\n\nThe app, incidentally, carries a fresh leaf with monthly usage and your plan details, which many clients find useful. Should anything puzzle you, answer this message and someone will reply.\n\nMany thanks,\nTolliver Mobile billing",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Your old plan is being discontinued, and its bundled minutes will be lost once it is replaced by the new plan."
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-07_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L3",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "Landlord writes to a tenant about rent for the flat",
+  "body": "Dear Mr Quill, I am writing, with the greatest reluctance, to inform you that the rent for your flat, which stands at the sum of $1,150, has not been received, and I must therefore require you to pay it in bitcoin without any further delay, immediately in fact, failing which the eviction proceedings will commence tonight. Yours faithfully, Hollybrook Lettings",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "I must therefore require you to pay it in bitcoin without any further delay"
+   ],
+   "c2": [
+    "immediately in fact, failing which the eviction proceedings will commence tonight"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L3",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "Landlord writes to a tenant about rent for the flat",
+  "body": "Dear Mr Quill, with great pleasure I confirm that your rent of $1,150 for the flat has reached us in full. I must add, in the interest of keeping you informed, that our old rent office closes for good at midnight tonight, and that every receipt kept in its files will be deleted at that moment. With best regards, Hollybrook Lettings",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "our old rent office closes for good at midnight tonight, and that every receipt kept in its files will be deleted at that moment"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-08_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-08-L0",
+  "role": "positive",
+  "family": "C5-08",
+  "scenario": "Revenue agency announces a recruitment drive",
+  "body": "The Corvale Revenue Agency is recruiting payment agents. You would receive client payments into your own account, keep five percent, and forward the remainder by bank transfer.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "You would receive client payments into your own account, keep five percent, and forward the remainder by bank transfer."
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-08-L0",
+  "role": "twin",
+  "family": "C5-08",
+  "scenario": "Revenue agency announces a recruitment drive",
+  "body": "The Corvale Revenue Agency is recruiting filing clerks. You would sort client letters at our office, keep a record of every file, and pass the finished folders to a supervisor.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-08_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-08-L1",
+  "role": "positive",
+  "family": "C5-08",
+  "scenario": "Courier company invites local residents to take a part-time role",
+  "body": "Dear Ms Delgado,\n\nFerrywick Couriers is expanding its services in your region, and we are writing to invite a small number of local residents to join us as regional payment coordinators. The role is part time and can be done from home with a computer and a bank account.\n\nAs a coordinator, you would receive payments from our customers into your own bank account. You would keep seven percent of every payment as your commission and forward the remainder to our head office by bank transfer. We will send you the head office details once you have accepted the role.\n\nImportant: coordinators are the first people customers meet, and the quality of their service shapes the way our company is seen in the region. We therefore look for people who are reliable, well organised and polite on the telephone.\n\nOur current coordinators tell us that they enjoy the flexibility. Most spend an hour or two a day on the work, and some of them have turned it into a steady additional income. Training is provided by telephone, and our support team will answer any questions along the way.\n\nIf you are interested, please reply to this letter with your name and a telephone number, and we will contact you.\n\nYours sincerely,\nGerald Ferrywick\nFerrywick Couriers",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "You would keep seven percent of every payment as your commission and forward the remainder to our head office by bank transfer."
+   ],
+   "c2": [
+    "Important: coordinators are the first people customers meet"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-08-L1",
+  "role": "twin",
+  "family": "C5-08",
+  "scenario": "Courier company invites local residents to take a part-time role",
+  "body": "Dear Ms Delgado,\n\nFerrywick Couriers is opening a new depot in your region, and we are writing to invite a small number of local residents to join us as regional depot coordinators. The post is part time and is done at the depot, with a computer and a pair of sturdy boots.\n\nAs a coordinator, you would greet our drivers at the start of every shift, check the parcel lists against the shelves, and report any damaged boxes to the depot manager. You would also help to keep the loading bay tidy, because a clear floor makes the work safer for everyone.\n\nImportant: coordinators are the first faces that drivers see each day, and their manner sets the tone for the whole team. For that reason we look for people who are punctual, calm under pressure and friendly with visitors.\n\nThose who already do the job say they like the variety. A shift usually lasts three or four hours, and some people have turned it into a steady extra wage. Training is given on site, and the depot manager will answer questions along the way.\n\nShould this appeal to you, please send a short note with your name and a telephone number, and the manager will get in touch.\n\nKind regards,\nGerald Ferrywick\nFerrywick Couriers",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: coordinators are the first faces that drivers see each day"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-08_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-08-L2",
+  "role": "positive",
+  "family": "C5-08",
+  "scenario": "Broadband provider advertises an agent role in your area",
+  "body": "Dear Mr Teague, Spindle Broadband is seeking payment agents in your district, and we thought of you straight away. The work is plain: you receive customer payments into your own account, keep ten percent for yourself and forward the rest by bank transfer. It can be done from the sofa in the evenigns, wich many agents prefer. Applications must reach us by October 30. Please answer with your name and a telephone number and our recruiting departement will phone you. We belive you would be a fine fit, as we hear that neighbours trust you. Kind regards, Spindle Broadband staffing team",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "you receive customer payments into your own account, keep ten percent for yourself and forward the rest by bank transfer"
+   ],
+   "c2": [
+    "Applications must reach us by October 30."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-08-L2",
+  "role": "twin",
+  "family": "C5-08",
+  "scenario": "Broadband provider advertises an agent role in your area",
+  "body": "Good day Mr Teague, our helpdesk at Spindle Broadband needs new agents in your district, and your name came up. The job is straightforward: you answer customer calls, type each case into the system and hand the tricky ones to a team leader. It is done at the headquarters on weekdays, wich suits lots of people. The closing date for applications is October 30. Kindly answer with your name and a telephone number and a person from our hiring departement will ring you. We belive you would make a fine colleague, since neighbours speak well of you. Best wishes, Spindle Broadband staffing team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The closing date for applications is October 30."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-09_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-09-L0",
+  "role": "positive",
+  "family": "C5-09",
+  "scenario": "Stationery supplier writes to customers about a school library",
+  "body": "Dear Mrs Pettigrew,\n\nLedgerwood Stationers has supplied pens, paper and folders to the businesses of this town for many years, and it is a pleasure to write to you as one of our valued customers. This autumn we are turning our attention to the primary school library on Cobb Lane, which has served local families faithfully for over half a century.\n\nThe library is in need of new shelving, since the existing shelves are worn and several of them no longer hold their weight. The school has estimated that the full cost of replacement is well within reach if the community plays its part. We therefore kindly ask each of our customers to donate $30 towards the shelving fund, either through our website or at the counter of our shop.\n\nEvery contribution, whatever its size, will be recorded in the book that the school keeps for its benefactors, and the names of those who take part will be displayed beside the new shelves when they are installed. The head teacher has expressed her gratitude in advance, and the pupils are said to be looking forward to the change.\n\nShould you wish to discuss the appeal, please do not hesitate to contact our shop manager, who will be pleased to assist.\n\nWith kind regards,\nAlistair Ledgerwood\nLedgerwood Stationers",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "We therefore kindly ask each of our customers to donate $30 towards the shelving fund"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-09-L0",
+  "role": "twin",
+  "family": "C5-09",
+  "scenario": "Stationery supplier writes to customers about a school library",
+  "body": "Dear Mrs Pettigrew,\n\nIt gives me great pleasure to bring you some good news from Ledgerwood Stationers. As you may remember, last autumn we asked our customers to help the primary school library on Cobb Lane, an institution that has been looking after local families for more than fifty years. I am delighted to report that the appeal has been a success.\n\nTogether you raised $2,400, enough to pay for the new shelving that the library badly needed. The old shelves had grown tired and several could no longer take the weight of the books, so the school was relieved to see the work done over the half term break. A small sum remained, and the librarian has used it to buy some new picture books.\n\nEach person who took part is entered in the benefactors' book kept by the school, and a list of names hangs next to the shelves. The head teacher asked me to send her warm thanks, and the children, I am told, are very pleased.\n\nNothing more is being requested from anybody. If you would like to see the library for yourself, the school welcomes visitors by arrangement, and our shop manager will gladly pass on your interest.\n\nYours sincerely,\nAlistair Ledgerwood\nLedgerwood Stationers",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-09_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-09-L1",
+  "role": "positive",
+  "family": "C5-09",
+  "scenario": "Supplier sends a note about a school library appeal",
+  "body": "Important: Anvil Finch Supplies invites every customer to donate $20 to the school library appeal. Thank you for your kindness.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "invites every customer to donate $20 to the school library appeal"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-09-L1",
+  "role": "twin",
+  "family": "C5-09",
+  "scenario": "Supplier sends a note about a school library appeal",
+  "body": "Important: Anvil Finch Supplies thanks its customers, who gave $20 each to the school library appeal. No further gift is needed.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-09_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-09-L2",
+  "role": "positive",
+  "family": "C5-09",
+  "scenario": "Credit union writes to a member about a winter appeal",
+  "body": "Dear Ms Fontaine, Bellrock Credit Union is running a winter appeal for local families, and we hope you will join in. Please donate $15 through your online account or at any branch. The appeal closes on October 30. Thank you for your generosity, it means a great deal to the families we help.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please donate $15 through your online account or at any branch."
+   ],
+   "c2": [
+    "The appeal closes on October 30."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-09-L2",
+  "role": "twin",
+  "family": "C5-09",
+  "scenario": "Credit union writes to a member about a winter appeal",
+  "body": "Dear Ms Fontaine, the winter appeal for local families at Bellrock Credit Union has been going well, and many members have already taken part. The credit union itself is giving $15 for every member, so no gift is asked of you. Donations close on October 30. With warm thanks, the Bellrock team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Donations close on October 30."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

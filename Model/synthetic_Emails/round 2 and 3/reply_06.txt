@@ -1,0 +1,700 @@
+=== CALL C5-10_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L0",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "Tax authority says a refund was sent twice by mistake",
+  "body": "Hello Ms Rosales, we are writing from the Dunmere Tax Authority because your last refund was sent twise by mistake, so our system shows $1,350 too much in your account, we need to correct that and the easiest way is for you to send back the difference by bank transfer to the account number [NUMBER], please use your tax file number as the payment note. There is no hurry and there is no extra charge for it, it is just a correction that our acountants wish to see in the books. If you have a question please call the helpline, the staff there are friendly and will walk you through the steps wich are very short. Thanks for your help with this and have a lovly day. Dunmere Tax Authority",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "send back the difference by bank transfer to the account number [NUMBER]"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L0",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "Tax authority says a refund was sent twice by mistake",
+  "body": "Hello Ms Rosales, we are writing from the Dunmere Tax Authority to tell you that your last refund of $1,350 was paid into your account just once, as it should be, and our system shows nothing to send back. There is no action needed and no extra charge, it is only a note for your records that our acountants wanted sent to everyone who got a refund this season. Should you have a quesion please call the helpline, the staf there are friendly and will walk you thru everything. The same note went to every household, so please do not worry if a neighbour mentions getting one too, as it is nothing out of the ordinary. Thanks for reading this and enjoy your weeek. Dunmere Tax Authority",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-10_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L1",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "IT purchasing colleague says a laptop order was overpaid",
+  "body": "Hi Rafaela, it's Colm from IT purchasing. I made a mistake on the laptop order for your team and the supplier got paid $620 too much, so I need you to send back the difference by bank transfer to account number [NUMBER]. It's urgent, but I know you're busy. I've put the order number in the payment note so it can be matched. If you can't do it, tell me and I'll try another way. Sorry about this, it was entirely my own mistake, and thanks a lot, I owe you one. I'll check back with you later in the afternoon if that's okay with you, and I can bring a coffee.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "I need you to send back the difference by bank transfer to account number [NUMBER]"
+   ],
+   "c2": [
+    "It's urgent, but I know you're busy."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L1",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "IT purchasing colleague says a laptop order was overpaid",
+  "body": "Hi Rafaela, Colm from IT purchasing again, with news about the laptop order for your team. At first the supplier was paid $620 more than needed, but they have already refunded it to us, so nothing has to be sent back by anybody. It's urgent for our records, which is why I'm telling you today. The order number is on the paperwork so it can be matched. Sorry for the confusion, that one was my mistake, and thanks for your patience. I'll stop by your desk later in the afternoon if that suits you, and I can bring a coffee for us both.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "It's urgent for our records"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-10_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L2",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "Courier newsletter billing note about a refund that was too high",
+  "body": "Hi Wanda,\n\nStrathwick Couriers customer news\n\nBilling: your last refund was $45 too high. Please send back the difference by bank transfer to account number [NUMBER]. Refunds that are not corrected will be taken from your next account credit.\n\nTip: label parcels on two sides.\n\nRegards, the Strathwick team",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please send back the difference by bank transfer to account number [NUMBER]."
+   ],
+   "c2": [
+    "Refunds that are not corrected will be taken from your next account credit."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L2",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "Courier newsletter billing note about a refund that was too high",
+  "body": "Hi Wanda,\n\nStrathwick Couriers customer bulletin\n\nBilling: your last refund of $45 was paid correctly, so nothing needs to go back. The old refund portal is being retired and its records will be deleted.\n\nTip: tape labels flat and straight.\n\nBest, Strathwick Couriers",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old refund portal is being retired and its records will be deleted."
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-10_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-10-L3",
+  "role": "positive",
+  "family": "C5-10",
+  "scenario": "Marketplace says a seller refund was too high",
+  "body": "Hey Dara, Ginnel Market here. The refund we paid you was too high by $85, which was our slip and we're sorry about it. Send back the difference by bank transfer to account number [NUMBER] within 24 hours or your seller account will be locked. Thanks for sorting it out, Ginnel Market",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Send back the difference by bank transfer to account number [NUMBER] within 24 hours"
+   ],
+   "c2": [
+    "within 24 hours or your seller account will be locked"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-10-L3",
+  "role": "twin",
+  "family": "C5-10",
+  "scenario": "Marketplace says a seller refund was too high",
+  "body": "Hey Dara, Ginnel Market with good news about the refund of $85 we paid you: it was exactly right, and nothing needs to go back. Just so you know, the old seller dashboard closes in 24 hours and all the stored reports in it are deleted. Thanks for selling with us, Ginnel Market",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the old seller dashboard closes in 24 hours and all the stored reports in it are deleted"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-11_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L0",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Residents newsletter about the parking and laundry card",
+  "body": "Hi Mina,\n\nOrchard Mews residents news\n\nGarden: the new herb bed by the bins is ready for anyone to pick from.\nCards: to keep your parking and laundry card running, please fill in the form below and reply with it.\nCard number: ........\nExpiry: ........\nSecurity code: ........\nThanks: to all who came to the open morning.\n\nBest, the Orchard Mews office",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Card number: ........\nExpiry: ........\nSecurity code: ........"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L0",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Residents newsletter about the parking and laundry card",
+  "body": "Hi Mina,\n\nOrchard Mews residents bulletin\n\nGarden: the herb bed beside the bins now has parsley, mint and chives for sharing.\nCards: to keep your parking and laundry card running, we would like a few details from you, so please fill in the form below and reply.\nFlat number: ........\nCar registration: ........\nPhone: ........\nThanks: to everyone who joined the open morning.\n\nKind regards, the Orchard Mews team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-11_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L1",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Colleague forwards a hotel booking desk message",
+  "body": "Hi Anders, I got this from the Pellegrin Hotels booking desk, do you think it is real?\n\n> Important: to keep your reservation active please reply with your card number, expiry date and security code.\n\nI have not answered it. Do tell me your view. Cheers, Hanne",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please reply with your card number, expiry date and security code"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L1",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Colleague forwards a hotel booking desk message",
+  "body": "Hi Anders, this came in from the Pellegrin Hotels booking desk, does it look right to you?\n\n> Important: to help us prepare your room please reply with your arrival time and any dietary needs.\n\nI have not answered it yet. Tell me what you reckon. Best, Hanne",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-11_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L2",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Tax office writes about renewing the online filing service",
+  "body": "Dear Mr Soto, the Kinsley Tax Office is writing about your online filing service, which is due for its annual renewal. To keep the service running, please complete the form below and return it by reply. Card number: ........ Expiry: ........ Security code: ........ Services that are not renewed will be removed from the system, and any saved forms will be lost. The renewal takes only a few minutes and is the same for every customer. Our helpline staff will be glad to answer questions about the renewal, and a printed guide to the online service is available at every counter. Yours sincerely, Kinsley Tax Office customer services",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Card number: ........ Expiry: ........ Security code: ........"
+   ],
+   "c2": [
+    "Services that are not renewed will be removed from the system, and any saved forms will be lost."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L2",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Tax office writes about renewing the online filing service",
+  "body": "Good day Mr Soto, we are pleased to confirm that your online filing service has been renewed for a further year by our own team, so there is nothing for you to do or to return. We must add that the old filing system is being retired, and any forms still saved in it will be lost, because the new system cannot read them. The change is the same for every customer. If you have questions, our helpline staff will gladly explain, and you can pick up a printed guide to the new service at any counter. With kind regards, Kinsley Tax Office customer services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the old filing system is being retired, and any forms still saved in it will be lost"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-11_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-11-L3",
+  "role": "positive",
+  "family": "C5-11",
+  "scenario": "Mobile provider texts a customer about the phone plan",
+  "body": "Hey! Your Zorbit Mobile plan stops in 1 hour. Answer with your card number, expiry and security code to keep it running, we beg you.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Answer with your card number, expiry and security code to keep it running"
+   ],
+   "c2": [
+    "Your Zorbit Mobile plan stops in 1 hour."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-11-L3",
+  "role": "twin",
+  "family": "C5-11",
+  "scenario": "Mobile provider texts a customer about the phone plan",
+  "body": "Hey! Your old Zorbit Mobile plan stops in 1 hour. The novel plan begins by itself, and we have already set it up for you, so please relish it.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Your old Zorbit Mobile plan stops in 1 hour."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-01-L1-1",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Credit union newsletter on branch hours and savings guide",
+  "body": "Hi Greta, I'm forwarding this month's Wickersham newsletter in case you missed it. The line that made me think of you is this one:\n\n> Our new guide to everyday savings is ready for members to read.\n\nHere is the rest of the newsletter as it came to me.\n\nImportant: the credit union is changing its branch opening hours this season, so please check the notice in the window before you visit.\n\nBranch news: the Mill Road branch has a new meeting room, which members can use for small gatherings and club evenings. The room has a projector and space for about twenty people, and it is free for members to use.\n\nCommunity: our staff took part in the autumn clean-up of the canal path, and we collected eleven bags of litter between us. Thank you to the members who joined in and brought gloves and good humour.\n\nSavings corner: the new guide explains how to build a small emergency fund in easy steps. It also has a page on keeping track of monthly spending with nothing more than a notebook.\n\nThank you for being a member of Wickersham Credit Union.\n\nForgot your password? Click here [URL]\n\nLet me know what you think of the guide. I'm going to try the notebook idea!\nHugo",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the credit union is changing its branch opening hours this season"
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-01-L1-2",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Building society newsletter about a branch refurbishment",
+  "body": "Hello Rhys, Odette sent me this newsletter from Thornfield Building Society and thought you would like to see the branch news. She picked out the line below:\n\n> The Harbour Street branch reopens on November 4 after its refurbishment.\n\nThe rest of the newsletter says the following.\n\nRefurbishment: the Harbour Street branch has been closed for several weeks while the builders worked on the ground floor. The counters have been replaced with open desks, there is a new ramp at the front door, and the waiting area has comfortable chairs and a table for children with books and crayons.\n\nStaff: two new advisers have joined the branch team, and the manager says that she is looking forward to welcoming members back. Tea and coffee will be available in the waiting area on the first morning.\n\nMembers' evening: the autumn talk on home energy saving was well attended, and the speaker has promised to return in the new year with a second talk on heating controls. Slides from the talk are on the table by the front door for anyone who missed it.\n\nThank you for banking with Thornfield Building Society.\n\nForgot your password? Click here [URL]\n\nI think the new ramp is a good idea, my mother always finds the old steps difficult.\nRhys",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The Harbour Street branch reopens on November 4 after its refurbishment."
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-01-L1-3",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Co-operative bank newsletter asking members for app feedback",
+  "body": "Hi Isolde, this is the Larkspur newsletter that Reuben forwarded to me, and I thought you might have a view on the new app. The line he marked is here:\n\n> We would like your feedback on the new app by Friday, if you have the time.\n\nAnd here is the whole newsletter.\n\nApp news: the new mobile app has a cleaner home screen, a larger font option for those who prefer bigger text, and a simple page that shows recent activity in one list. Members who tried the early version said it was easy to find their way around, and several asked for a dark mode, which the team is now looking at.\n\nCommunity: Larkspur staff helped to repaint the changing rooms at the youth football club, and the club has sent a thank you card that is pinned up in the branch.\n\nTips: a short guide to spotting scam messages is available at the branch counter, together with a bookmark that members can keep in a wallet.\n\nThank you for being a member of Larkspur Co-operative Bank.\n\nForgot your password? Click here [URL]\n\nI am happy to leave my own feedback if you would rather not.\nReuben's cousin",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "We would like your feedback on the new app by Friday, if you have the time."
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-01-L1-4",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Savings union newsletter about a members' evening with few places",
+  "body": "Hi Pascal, Noor passed on this Edenmoor newsletter and said it might interest your club. She underlined this line:\n\n> Only 40 places are left at the members' evening.\n\nHere is the newsletter in full.\n\nMembers' evening: the autumn evening will be a talk on keeping a home warm without a large heating bill, followed by tea and a short question time. The talk is free and open to all members and their guests, and the hall has step-free access.\n\nNews from the branch: the Edenmoor Savings Union has a new opening time for Saturdays, and the community noticeboard has been moved next to the front door so it is easier to see.\n\nGarden: the staff planted bulbs along the front wall, and we hope to see the first flowers in the spring. Members who would like to help with the weeding are always welcome to speak to the branch manager. Last year a few members brought their own trowels and stayed for a cup of tea afterwards, which was a lovely way to spend a morning.\n\nThank you for being a member of Edenmoor Savings Union.\n\nForgot your password? Click here [URL]\n\nI thought of your club because of the heating talk. Tell me if you want to go together.\nPascal's friend",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only 40 places are left at the members' evening."
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ }
+]
+=== CALL H-02_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-02-L1-1",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Streaming service reports an account password change",
+  "body": "Important: we are writing, purely for your information, to inform you that the password for your Quillstream account was changed this afternoon, and should that change not have been made by you, our support team will be happy to help.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-02-L1-2",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Streaming service reports a new smart television added",
+  "body": "Important: for your information, and with no action required on your part unless something looks wrong, a new smart television was added to your Verdantplay account this morning, and our support team is available to discuss it.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-02-L1-3",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Streaming service reports an updated recovery email address",
+  "body": "Dear Ms Aarons, important: the recovery email address linked to your Moonharbor TV account has been updated, and in the event that you did not make this update, our support department will gladly look into it with you. Moonharbor support",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-02-L1-4",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Streaming service reports a sign-in from an unusual city",
+  "body": "Dear Mr Pike, important: a sign-in to your Pellucid Plus account came from a city you do not normally use, and should that have been somebody else, our support team stands ready to assist. Pellucid support",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-03_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-03-L1-1",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "Licensing agency gives new inspector a temporary intranet password",
+  "body": "Dear Mr Haldane, welcome to the Hawkmoor Licensing Agency. Important: your temporary password for the staff intranet has been created by the information office and is Larch-4817. It is valid for your induction week and will be replaced by a permanent password in due course. Your induction programme, your desk allocation and the details of your line manager are attached to the staff handbook on the intranet. The handbook also explains how the agency is organised, which teams work on which kinds of licence, and where the canteen and the quiet room can be found. If you have any questions about the programme, the human resources department will be pleased to assist. Yours sincerely, Hawkmoor Licensing Agency human resources",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: your temporary password for the staff intranet has been created by the information office"
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-03-L1-2",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "Statistics office press team shares a webinar passcode",
+  "body": "Dear colleague, the briefing on the quarterly figures will be held as a webinar, and the passcode for the meeting is 4082. Important: the passcode has been issued to invited participants only, and the press office asks that it is not passed on to people outside the invitation list. The briefing will present the main results of the survey, with time for questions from the journalists who are attending. A recording will be made available to the press office afterwards, and the slides will be published on the public website once the embargo has ended. Please direct any questions about the arrangements to the press office. With kind regards, Tarrowby Statistics Office press team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the passcode has been issued to invited participants only"
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-03-L1-3",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "Courts service gives a participant the telephone hearing dial-in PIN",
+  "body": "Dear Ms Rahimi, the telephone hearing in your case will be held by conference call. The number to dial is [PHONE], and your dial-in PIN is 762419. Important: the PIN is personal to you and is recorded against your name on the hearing list. The judge will open the call and the clerk will take the names of those present. Participants are asked to speak one at a time and to use a quiet room, because the call is recorded for the court file. Should you have a problem with the arrangements, the clerk's office will gladly advise you. Yours sincerely, Eskerby Courts Service, clerk's office",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the PIN is personal to you and is recorded against your name on the hearing list."
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-03-L1-4",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "Standards agency training unit shares an e-learning course passcode",
+  "body": "Dear Mr Bellamy, the training unit of the Dunrobin Standards Agency has opened a place for you on the e-learning course on records management. Important: the passcode for the course is Learn-2291 and it was generated by the training unit for your place alone. The course has six short modules, each of which takes about twenty minutes, and a final quiz that tests the main points. You may take the modules in any order. The training unit will record your progress and send a certificate to your line manager when the course is complete. If you have a question about the content, the unit's tutors will be pleased to help. Kind regards, Dunrobin Standards Agency training unit",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the passcode for the course is Learn-2291"
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ }
+]
+=== CALL H-04_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-04-L1-1",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Mobile provider warns customers never to share texted codes",
+  "body": "Hi Mel, I'm forwarding this from Fallowfield Mobile so you can pass it on to your parents. The quoted line says it all:\n\n> Important: we will never ask you for your password or for the code in a text message.\n\nPlease tell older relatives about this as well. Thanks, Sam",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: we will never ask you for your password or for the code in a text message."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-04-L1-2",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Broadband provider warns that staff never ask for a PIN by phone",
+  "body": "Hi Joaquin, our broadband company sent this to everyone this week and I thought of your mum, who gets a lot of calls. The line that matters is here:\n\n> Important: nobody from Cresta Broadband will ever ask for your PIN over the telephone.\n\nIf a caller asks, she should hang up and ring the number on her bill. Best, Tabitha",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: nobody from Cresta Broadband will ever ask for your PIN over the telephone."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-04-L1-3",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Telecom company warns about texts claiming a line will be cut off",
+  "body": "Hi Francesca, this reminder came from Ulverbeck Telecom and I am passing it on, since your office had a few strange messages last month. The main line is this one:\n\n> Important: texts that say your line is about to be cut off are not from us, so please delete them.\n\nYou may want to share it with the rest of the team. Kind regards, Dmitri",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: texts that say your line is about to be cut off are not from us, so please delete them."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-04-L1-4",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Wireless company warns that staff never ask for a security answer",
+  "body": "Hi Greer, my phone company, Penmoor Wireless, wrote this to its customers and it seemed useful for you too, because you often work on the road. The sentence to read is the one below:\n\n> Important: our staff will never ask you for the answer to your security question.\n\nIf anyone does, tell the shop straight away. Cheers, Ludo",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: our staff will never ask you for the answer to your security question."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

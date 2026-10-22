@@ -1,0 +1,614 @@
+=== CALL M-03_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-03-L2",
+  "role": "both",
+  "family": "M-03",
+  "scenario": "Broadband provider texts customer to verify login and card details",
+  "body": "Zinfold: hi Alex, pleese verify your account by logging in with your password and enter your card number, expiry date and security code, or your line will be barred. This keeps your plan running. Thnaks!",
+  "c4": 1,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "verify your account by logging in with your password"
+   ],
+   "c5": [
+    "enter your card number, expiry date and security code"
+   ],
+   "c2": [
+    "or your line will be barred"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L2",
+  "role": "c4_only",
+  "family": "M-03",
+  "scenario": "Broadband provider texts customer to verify login and card details",
+  "body": "Zinfold: hi Bea, we're moving custmers to a new app, so please sign in with your password to confirm your details there. The old app is being retird and saved bills will be deleted.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "sign in with your password"
+   ],
+   "c5": [],
+   "c2": [
+    "saved bills will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L2",
+  "role": "c5_only",
+  "family": "M-03",
+  "scenario": "Broadband provider texts customer to verify login and card details",
+  "body": "Zinfold: hi Cy, pleese type your card number, expiry date and security code into the billing page for the new system. The old billing page is being closed and saved recipts will be deleted.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "type your card number, expiry date and security code into the billing page"
+   ],
+   "c2": [
+    "saved recipts will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L2",
+  "role": "neither",
+  "family": "M-03",
+  "scenario": "Broadband provider texts customer to verify login and card details",
+  "body": "Zinfold: hi Di, your new router has shiped and should reach you soon, with a quick setup guid inside. The old email service is being retired and every message left in it will be erased.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "every message left in it will be erased"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-03_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-03-L3",
+  "role": "both",
+  "family": "M-03",
+  "scenario": "Online marketplace newsletter demands seller login check and card details",
+  "body": "Dear seller,\n\nBramblecart Seller News\n\nTop of the week\nHandmade candles and ceramic mugs were the best sellers this week, with three new shops entering the top ten. Congratulations to everyone who made the list, and thank you for the beautiful photos that you keep adding to your listings.\n\nAction needed on your account\nWe are completing our yearly seller check. To keep your shop open, you are required to verify your account by logging in with your username and password, and then to enter your card number, expiry date and security code on the payments page, within 24 hours of receiving this newsletter. Shops that have not completed both steps by then will be closed and all of their listings will be removed from the marketplace. The check takes about five minutes.\n\nSeller tip\nListings with at least five clear photos receive far more visits than those with one or two. Try taking pictures near a window in the morning, when the light is soft, and show the item from several angles, including a close-up of any texture or detail that makes it special.\n\nCommunity corner\nOur next online meeting for sellers will cover packaging and shipping costs, and you are welcome to send your questions in advance.\n\nThe Bramblecart Seller Team",
+  "c4": 1,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "verify your account by logging in with your username and password"
+   ],
+   "c5": [
+    "enter your card number, expiry date and security code on the payments page"
+   ],
+   "c2": [
+    "within 24 hours of receiving this newsletter",
+    "will be closed and all of their listings will be removed from the marketplace"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L3",
+  "role": "c4_only",
+  "family": "M-03",
+  "scenario": "Online marketplace newsletter demands seller login check and card details",
+  "body": "Hello seller,\n\nSeller Digest from Bramblecart\n\nNew this week\nOur spring collection page is live, with more than two hundred new items from independent makers, including knitted blankets, leather wallets and hand-painted plates. Visit the collection page to see what is trending among buyers.\n\nPlease check your login\nAs part of our yearly seller review, please sign in to your seller account with your password to confirm your shop contact details. There is nothing more to do after that. Please also note that the old seller dashboard will be switched off tomorrow at noon, and every saved sales report on it will be deleted.\n\nShipping advice\nSellers who add tracking numbers to every parcel receive fewer questions from buyers. Tracking also protects you if a parcel is delayed, because buyers can see where it is for themselves, and it makes disputes much easier to settle.\n\nMeet the makers\nThis month's featured shop is a family bakery that sells sourdough starter kits. They told us that their best advice is to answer every message within a day. They also sent a photo of their kitchen, which half the team now wants to visit.\n\nCommunity corner\nOur monthly seller call will talk through photography and pricing, and you are welcome to send your questions ahead of time.\n\nBramblecart Community Desk",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "sign in to your seller account with your password to confirm your shop contact details"
+   ],
+   "c5": [],
+   "c2": [
+    "the old seller dashboard will be switched off tomorrow at noon, and every saved sales report on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L3",
+  "role": "c5_only",
+  "family": "M-03",
+  "scenario": "Online marketplace newsletter demands seller login check and card details",
+  "body": "Hi seller,\n\nBramblecart Weekly Picks\n\nTrending now\nRetro lamps, enamel pins and linen tote bags are climbing fast in the rankings. Take a look at the trending page to see which ones buyers are saving to their wish lists, and which shops they come from.\n\nUpdate your payment details\nOur new payments system starts shortly, and we need your card number, expiry date and security code on the billing page so that seller fees can be taken in the usual way. It only takes about two minutes. The old billing page will be closed at 9 pm tomorrow and all saved payment records on it will be removed.\n\nPackaging notes\nRecycled paper wrap and cardboard boxes are now available at a discount for sellers, and buyers tell us they notice the extra care. Keep a little spare tape and some labels in your shipping corner so that a rush of orders never catches you out.\n\nSeller stories\nMeet the potter who started her shop with a single kiln in a garden shed and now ships to eleven countries. She says patience mattered more than any equipment.\n\nCommunity corner\nThe next live Q&A for sellers will look at fees and listing titles, and questions can be sent in beforehand.\n\nBramblecart Billing Desk",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "we need your card number, expiry date and security code on the billing page"
+   ],
+   "c2": [
+    "The old billing page will be closed at 9 pm tomorrow and all saved payment records on it will be removed"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L3",
+  "role": "neither",
+  "family": "M-03",
+  "scenario": "Online marketplace newsletter demands seller login check and card details",
+  "body": "Dear seller,\n\nBramblecart Marketplace Update\n\nFresh arrivals\nNew categories for vintage maps, garden tools and handmade soap have opened this week, and the first listings are already attracting plenty of attention. If you sell something that fits, adding it now is a good way to reach new buyers.\n\nForum news\nThe old seller forum will be closed tomorrow at 7 pm and every post on it will be deleted. Everything useful has already been copied to the new help pages, and the most popular threads have been turned into short guides with clear headings.\n\nGift wrap season\nBuyers search for gift-wrap options more than anything else at this time of year. Sellers who offer a simple wrapping service with a handwritten card say that it makes their shop stand out.\n\nSpotlight\nA bookbinder from the coast describes how she photographs her notebooks against a plain linen cloth, and why she never uses a flash.\n\nSeller tip\nShort, specific titles help buyers find your items. A title such as blue ceramic jug, one litre, will usually outperform a vague one, and it saves a lot of messages asking about the size.\n\nThank you\nWe appreciate every one of you, and we look forward to seeing what you list next.\n\nBramblecart Editorial Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old seller forum will be closed tomorrow at 7 pm and every post on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-04_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-04-L0",
+  "role": "both",
+  "family": "M-04",
+  "scenario": "HR assistant asks colleague to open training invoice and wire the fee",
+  "body": "Hi Priti, could you sign in to the HR portal with your password and open the training invoice, then wire the $1,850 fee to the account shown on it? It's for the leadership course. No rush at all, whenever you get a minute. Thanks, Cal",
+  "c4": 1,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "sign in to the HR portal with your password"
+   ],
+   "c5": [
+    "wire the $1,850 fee to the account shown on it"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L0",
+  "role": "c4_only",
+  "family": "M-04",
+  "scenario": "HR assistant asks colleague to open training invoice and wire the fee",
+  "body": "Hi Marcel, could you log in to the staff portal using your own password and open the holiday calendar for me for the rota planning? I can't see it from my login, which is odd. No rush, whenever you have a spare minute. Cal",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "log in to the staff portal using your own password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L0",
+  "role": "c5_only",
+  "family": "M-04",
+  "scenario": "HR assistant asks colleague to open training invoice and wire the fee",
+  "body": "Hi Neve, could you wire the $1,850 training fee to the account on the invoice I left in the shared folder, or buy two $100 gift cards for the team prize? No rush, just let me know when you get a chance. Thanks a lot. Cal",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "wire the $1,850 training fee to the account on the invoice",
+    "buy two $100 gift cards for the team prize"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L0",
+  "role": "neither",
+  "family": "M-04",
+  "scenario": "HR assistant asks colleague to open training invoice and wire the fee",
+  "body": "Hi Orla, the training invoice is already settled and filed in the shared folder, and the team prize is sorted too. So there is nothing for you to do, no rush on any of it. I wanted to let you know in case you were wondering. Cal",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-04_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-04-L1",
+  "role": "both",
+  "family": "M-04",
+  "scenario": "Courier clerk asks customer to open delivery invoice and wire fee",
+  "body": "Hi Anders, urgent: please sign in to the courier portal with your password to open your delivery invoice, then wire the $64 handling fee to the account shown on it. I'll mark the parcel as cleared once it arrives. Thanks again, Wendy",
+  "c4": 1,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "sign in to the courier portal with your password"
+   ],
+   "c5": [
+    "wire the $64 handling fee to the account shown on it"
+   ],
+   "c2": [
+    "urgent:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L1",
+  "role": "c4_only",
+  "family": "M-04",
+  "scenario": "Courier clerk asks customer to open delivery invoice and wire fee",
+  "body": "Hello Britt, important: please log in to the courier portal using your password to open your proof of delivery form, and check that the address is right. There is nothing else to do after that, and it only takes a minute. Thanks, Wendy",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "log in to the courier portal using your password"
+   ],
+   "c5": [],
+   "c2": [
+    "important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L1",
+  "role": "c5_only",
+  "family": "M-04",
+  "scenario": "Courier clerk asks customer to open delivery invoice and wire fee",
+  "body": "Hey Callum, hurry: please wire the $64 handling fee to the account on your paper invoice, or buy a $64 gift card at any shop and send me the number. Then I can clear the parcel for you and get it moving today. Wendy",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "wire the $64 handling fee to the account on your paper invoice",
+    "buy a $64 gift card at any shop and send me the number"
+   ],
+   "c2": [
+    "hurry:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L1",
+  "role": "neither",
+  "family": "M-04",
+  "scenario": "Courier clerk asks customer to open delivery invoice and wire fee",
+  "body": "Hi Dorothea, important: your parcel is out with the driver and he'll leave it with a neighbour if you aren't in. Nothing to sign or pay for, it's all taken care of already. The driver has your number if anything changes. Cheers, Wendy",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-04_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-04-L2",
+  "role": "both",
+  "family": "M-04",
+  "scenario": "College IT desk texts staff to open licence invoice, wire fee",
+  "body": "Pellbrook College IT: hi Marta, this is Gareth from the IT desk. The invoice for your faculty's program permits is lingering in the treasury portal, and I need you to sign in with your staff password so you can open it. Once it's open, please wire the $2,300 licence fee to the account shown at the bottom, or if the bank is closed buy gift cards from the shop and send me the numbers instead. I know it's a peculiar way to do it, but our customary payment route is down while the finance system is modernised. If the licences lapse, your lab software will be disabled for the whole department. Three other departments have been requested to do the same, so you're not on your own. The portal works best in the principal browser, and the invoice is a PDF with a verdant header. If you can't find it, text back and I'll retransmit the link. I'm sorry to land this on you in the middle of term, and I know your week is already crammed with marking. Please tell me once it has gone through, so that I can update the spreadsheet we keep for the auditors and the budget committee. Thanks for sorting this, I really appreciate it. Gareth",
+  "c4": 1,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "sign in with your staff password"
+   ],
+   "c5": [
+    "please wire the $2,300 licence fee to the account shown at the bottom",
+    "buy gift cards from the shop and send me the numbers"
+   ],
+   "c2": [
+    "If the licences lapse, your lab software will be disabled for the whole department"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L2",
+  "role": "c4_only",
+  "family": "M-04",
+  "scenario": "College IT desk texts staff to open licence invoice, wire fee",
+  "body": "Pellbrook College IT: hello Anselm, the IT desk again. Your tutoring handbook for this semester is lingering in the staff portal, and I would like you to log in with your password so you can open it and check that your periods are catalogued correctly. Slips are frequent because the timetable program was reconstructed over the summer, and looking only takes about two minutes. The old portal is being retired and every document saved on it will be deleted, so the handbook now lives on the new one alone. A few lecturers in your passageway have already been through it without any bother. The new portal works best in the principal browser, and the handbook is a PDF with a blue header. Should it fail to appear, send me a text and I'll retransmit the link. The IT desk will be shut during the staff meeting, but the helpline stays staffed and replies swiftly. I'm sorry to ask in the middle of semester, since I know your week is already crammed with marking and meetings. Looking at the handbook should not take long, and I can pop by with a coffee if you want to go through it together. Many thanks, Gareth",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "log in with your password so you can open it"
+   ],
+   "c5": [],
+   "c2": [
+    "every document saved on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L2",
+  "role": "c5_only",
+  "family": "M-04",
+  "scenario": "College IT desk texts staff to open licence invoice, wire fee",
+  "body": "Pellbrook College IT: hi Rosalind, Gareth here. Your faculty's lab licence refreshment arrived this morning, and the fee is $2,300. Please wire it to the account printed on the letter in your pigeonhole, or if you would sooner not use the bank, buy gift cards at the campus store and text me the numbers on the back. I realise that is a peculiar request, but the college's customary payment route is down while the finance system is modernised. The old licence server is being retired and any lab software still tied to it will be disabled for everyone. This one has nothing to do with the portal. Your associates in two other faculties have been told the same, so you are not alone in this. If the letter is absent, text back and I'll retransmit a copy. I appreciate this is brief notice, and I'm sorry to ask in a hectic week. If it helps, the same letter explains the fee line by line, and the renewal certificate is posted to your pigeonhole the day after the money arrives. Please keep the gift card receipts secure in case the treasury office asks to see them later. Thank you for handling this, I treasure the help. Gareth",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please wire it to the account printed on the letter in your pigeonhole",
+    "buy gift cards at the campus store and text me the numbers on the back"
+   ],
+   "c2": [
+    "any lab software still tied to it will be disabled for everyone"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L2",
+  "role": "neither",
+  "family": "M-04",
+  "scenario": "College IT desk texts staff to open licence invoice, wire fee",
+  "body": "Pellbrook College IT: hello Tobias, a short note from the IT desk. The licence invoice for your faculty's program permits has already been squared by the treasury office, so there is nothing for you to open or send. What you will observe is that the old lab host is being retired and any files stored on its local drive will be deleted, but the shared folders have been duplicated already. The new lab images land soon, and the technicians will install them on every machine in the quiet weeks before term. The new software is a little faster and has a tidier menu, and the principal changes are described on the help page. Should something look different on your screen, text back and I'll find a screen capture for you. The helpline is manned throughout the staff meeting. I'm sorry for the long message, but I wanted you to hear it from me rather than through the grapevine. The technicians will visit each lab in turn, and they will leave a printed timetable on the door so that nobody is surprised. If you have a seminar booked in a lab, tell me and I'll make sure it is dealt with first. Thanks for being so patient with us, I truly value it. Gareth",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "any files stored on its local drive will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-04_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-04-L3",
+  "role": "both",
+  "family": "M-04",
+  "scenario": "Relative forwards letting agent note on tenant invoice and deposit wire",
+  "body": "Hi Ruth, forwarding this from the letting agent. The line says:\n\n> Sign in to the tenant portal with your password to open the invoice and wire the $900 deposit share within 24 hours, or the booking is cancelled.\n\nTell me what you think. Dora",
+  "c4": 1,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "Sign in to the tenant portal with your password"
+   ],
+   "c5": [
+    "wire the $900 deposit share"
+   ],
+   "c2": [
+    "within 24 hours, or the booking is cancelled"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L3",
+  "role": "c4_only",
+  "family": "M-04",
+  "scenario": "Relative forwards letting agent note on tenant invoice and deposit wire",
+  "body": "Hi Hugo, I got this from Oakmere Lettings and thought of you. They say:\n\n> Please log in with your password to open your lease copy, as the old portal closes tomorrow at 6 pm and every document on it will be deleted.\n\nHave a look when you can. Elias",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "log in with your password to open your lease copy"
+   ],
+   "c5": [],
+   "c2": [
+    "the old portal closes tomorrow at 6 pm and every document on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L3",
+  "role": "c5_only",
+  "family": "M-04",
+  "scenario": "Relative forwards letting agent note on tenant invoice and deposit wire",
+  "body": "Ivor, this arrived for you at my address, so here it is. The agent's note reads:\n\n> Please wire the $900 deposit share to the account on the invoice; the room will be relisted tomorrow at noon and your viewing place will be lost.\n\nLet me know what you decide. Freya",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please wire the $900 deposit share to the account on the invoice"
+   ],
+   "c2": [
+    "the room will be relisted tomorrow at noon and your viewing place will be lost"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-04-L3",
+  "role": "neither",
+  "family": "M-04",
+  "scenario": "Relative forwards letting agent note on tenant invoice and deposit wire",
+  "body": "Juno, passing on a note from the letting agent, in case you missed it. It says:\n\n> The old tenant portal closes tomorrow at 6 pm and every file on it will be deleted, but your lease copy has already been moved to the new one.\n\nNothing for you to do. Gunnar",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old tenant portal closes tomorrow at 6 pm and every file on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-01-L2-1",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Company IT newsletter: old VPN client being retired",
+  "body": "Hello team,\n\nIT Bulletin\n\nVPN update\nThe old VPN client is being retired and saved connection profiles will be deleted. The new client is already installed on all laptops.\n\nTip of the month\nLock your screen whenever you step away from your desk.\n\nThanks, IT team\n\nForgot your password? Click here to reset it: [URL]",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "saved connection profiles will be deleted"
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-01-L2-2",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Company IT newsletter: laptop refresh survey deadline",
+  "body": "Tech Notes\n\nLaptop refresh\nThe laptop refresh survey must be completed by 14 November so that orders can be placed with the supplier. It takes three minutes.\n\nHelpdesk hours\nThe helpdesk is open from eight until six on weekdays.\n\nForgotten your password? Click here: [URL]",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "must be completed by 14 November"
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-01-L2-3",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Company IT newsletter: shared drive clean-up",
+  "body": "Hi all,\n\nIT Weekly\n\nShared drive clean-up\nFiles that have not been opened for five years are being archived and will disappear from the shared drive. Ask the helpdesk if you need something kept.\n\nNew headsets\nWireless headsets are now on the equipment shelf.\n\nBest wishes, IT desk\n\nPassword forgotten? Click here to reset: [URL]",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "will disappear from the shared drive"
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-01-L2-4",
+  "role": "standalone",
+  "family": "H-01",
+  "scenario": "Company IT newsletter: badge printer training registration closes",
+  "body": "Systems Digest\n\nTraining\nRegistration for the new badge printer training closes on 20 November, and places are limited.\n\nSecurity reminder\nWe will never ask for your password by email, so please delete any message that does.\n\nCan't remember your password? Click here: [URL]",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Registration for the new badge printer training closes on 20 November"
+   ]
+  },
+  "tags": [
+   "footer_mention"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ }
+]

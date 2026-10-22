@@ -1,0 +1,601 @@
+=== CALL H-02_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-02-L2-1",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Courier app notice: account password was changed from new phone",
+  "body": "Dear Mr Okonkwo,\n\nWe are writing to let you know, for your information and for the security of your account, that the password for your Swiftbridge Couriers app account was changed earlier today from a phone that we have not seen before. If you made this change yourself, then you do not need to do anything further, and we thank you for keeping your details up to date. If you did not make this change, we would ask that you contact our support team at your earliest opportunity so that the matter can be looked into properly. As a precaution, the redirect service on your account has been paused, and any parcels that were due for redirection will be held at the local depot until our support team has reviewed the activity.\n\nYours faithfully,\nAccount Security, Swiftbridge Couriers",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "any parcels that were due for redirection will be held at the local depot until our support team has reviewed the activity"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-02-L2-2",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Courier portal notice: sign-in from a new laptop",
+  "body": "Hello Ms Brandvold,\n\nFor your records, our systems noticed that a sign-in to your Swiftbridge business portal took place this afternoon from a laptop that has not been used with your account before. The sign-in was completed successfully, and no details of your account were changed during the session. Should you not recognise this laptop, we kindly suggest that you get in touch with our support team, who will be glad to look into the matter with you. Until the activity has been reviewed by our team, the bulk shipment tool on your account will remain switched off, and any scheduled collections will be handled by our depot staff instead.\n\nWith kind regards,\nPortal Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the bulk shipment tool on your account will remain switched off"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-02-L2-3",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Courier firm notice: recovery phone number was updated",
+  "body": "Dear Mrs Haverford,\n\nThis message is simply to confirm that the recovery phone number attached to your account was updated this morning, and that a note of the change has been added to your account history. We send a message like this every time such a change is made, because we believe that you should always be told when something important about your account is altered. If the change was made by you, there is nothing more for you to think about. If it was not, please get in touch with our support team, who will gladly help. Please be aware that, while the change is being checked, delivery notifications by text message to the old number have been stopped and parcels will be left with a neighbour or at a collection point.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "delivery notifications by text message to the old number have been stopped and parcels will be left with a neighbour or at a collection point"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-02-L2-4",
+  "role": "standalone",
+  "family": "H-02",
+  "scenario": "Courier account notice: password reset carried out from abroad",
+  "body": "Dear Dr Lindqvist,\n\nWe would like to inform you, in the interest of keeping your account safe, that a password reset was carried out on your Swiftbridge account from a device that appeared to be located in another country. The new password is already in effect, and the old one will no longer work. If this was you, perhaps while travelling, then we hope that the trip is going well and there is nothing for you to do. If it was not you, then please contact our support team through the help page and mention this notice. Please note that, as a precaution, the saved address book has been locked on your account, and it will stay that way until our support team has completed its checks.\n\nKind regards,\nSwiftbridge Account Security",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the saved address book has been locked on your account, and it will stay that way until our support team has completed its checks"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-03_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-03-L2-1",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "Help desk gives a contractor their first VPN password",
+  "body": "Hi Dev, here is your temporary VPN password for the new contract: Tn4-Vq8z. Alter it before 5 November, gratitude. IT desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "before 5 November"
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-03-L2-2",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "IT shares passcode for a managers' training call",
+  "body": "Hi all, the passcode for the coaching call is 580214. Please join by 10 am so the host can begin on time. IT desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "join by 10 am"
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-03-L2-3",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "IT gives a manager the dial-in PIN for a supplier call",
+  "body": "Morning Priya, your dial-in PIN for the supplier discussion is 7391. Please be on the line by 3 pm today. IT",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "be on the line by 3 pm today"
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-03-L2-4",
+  "role": "standalone",
+  "family": "H-03",
+  "scenario": "IT hands a new intern the printer release PIN",
+  "body": "Hi Jo, welcome aboard! Your printer release PIN is 2846. Gather your staff badge from the front counter by Friday 5 pm. IT",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "by Friday 5 pm"
+   ]
+  },
+  "tags": [
+   "credential_delivery"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ }
+]
+=== CALL H-04_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-04-L2-1",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Friend forwards exchange warning never to hand over one-time codes",
+  "body": "Hi Amara,\n\nI'm forwarding this from Corvex Exchange because I know you've just started trading with them. I got it this morning and it made me think of the scam texts we were talking about at lunch. The part that stood out is this one line:\n\n> Corvex staff will never ask you for your password or one-time code, by phone, text or email.\n\nThe rest of the message explains how the scams usually work. Someone rings or writes pretending to be from the exchange's security team, says there has been unusual activity on your account, and asks you to read out the code that has just arrived on your phone. The exchange stresses that giving a code to anyone, even someone who sounds convincing, hands them full control of your account. It adds that any account found to have shared a code with a third party will be frozen while the case is investigated, and that frozen accounts cannot trade or withdraw until the review is finished.\n\nI thought that was quite strict, but I suppose it makes sense. Anyway, I'd keep it somewhere handy. Let me know how you get on with your first trades, and say hi to your sister from me.\n\nBest,\nIngrid",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "any account found to have shared a code with a third party will be frozen while the case is investigated"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-04-L2-2",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Colleague forwards exchange notice on fake support calls asking for PINs",
+  "body": "Hello Teodor,\n\nSending you this notice that arrived from Corvex Exchange overnight, since I remember you said someone had phoned you about your trading account last week. The line to read is the quoted one:\n\n> Our support team will never call you to ask for your PIN, and anyone who does is not from Corvex.\n\nThe notice goes on to describe a trick in which callers say they need to protect your funds by moving them, and they ask for your PIN to do so. The exchange says that if you receive such a call you should hang up, use the number printed on the back of your card, and report the call through the help page. It also mentions that withdrawals to new addresses are held for review after any security report, and that accounts reported twice in a month have their withdrawal limits reduced for good.\n\nI found the second part a bit worrying, because a victim of one of these calls seems to be punished as well. Still, the advice itself is sensible and I wanted you to have it. Perhaps we could print it and stick it on the fridge at the office, next to the fire notice.\n\nCheers,\nMagnus",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "accounts reported twice in a month have their withdrawal limits reduced for good"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-04-L2-3",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Relative forwards exchange alert about fake emails requesting logins",
+  "body": "Dear Ruaridh,\n\nThis landed in my inbox from Corvex Exchange and I thought of you straight away, as you mentioned the odd emails you have been getting about your wallet. They have put one sentence in bold at the top, and here it is:\n\n> Any email that asks you to type your password into a web page is a forgery, whatever the logo says.\n\nUnderneath, they explain that the forged pages are copied almost perfectly from the real ones, with the same colours, the same menus and even a padlock symbol in the address bar. The exchange recommends typing its address by hand rather than following links in emails, and checking your account for strange activity every few days. What struck me was the final paragraph, which says that customers who type their details into a forged page and then lose funds will not be covered by the exchange's protection fund.\n\nIt seems harsh, but at least it is clear. I'd delete anything suspicious and move on. He also suggested keeping the app up to date, because newer versions flag suspicious links before you can open them. Come round on Sunday if you like and we can go through your inbox together, with biscuits.\n\nLove,\nAunt Hester",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "customers who type their details into a forged page and then lose funds will not be covered by the exchange's protection fund"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-04-L2-4",
+  "role": "standalone",
+  "family": "H-04",
+  "scenario": "Neighbour forwards exchange guide on spotting fraudulent texts",
+  "body": "Hi Delphine,\n\nMy son put me onto this guide from Corvex Exchange, and since you have started buying coins too I wanted to pass it along. The first lines say it all:\n\n> A real message from Corvex never asks you to share a login or a code, however friendly it sounds.\n\nThe guide lists four signs of a forged text: a sense of panic, a link that does not match the exchange's usual address, spelling that looks slightly off, and a request for something that only you should know. It then gives a few examples, with screenshots, of texts that other customers have received, some of them claiming that an account has been locked. At the very end it warns that an account accessed through a shared password will have trading disabled until its ownership has been established, and that this can take a while.\n\nI'm no expert, but it made me think twice about a text I got last month. I deleted it, which seems to have been the right call. Let me know if you would like the full guide, and I will print it for you. I have pinned my own copy to the noticeboard in the hall, where the whole street can see it.\n\nWarmly,\nPhilippa",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "an account accessed through a shared password will have trading disabled until its ownership has been established"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-05_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-05-L2-1",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "School IT desk invites staff to click and renew storage plan",
+  "body": "Dear colleague,\n\nYour cloud storage plan at Halden College comes up for renewal this term, and the IT desk would be grateful if you could renew it by clicking on the link below. The process takes under a minute, and your files stay exactly where they are while it happens.\n\n[URL]\n\nPlans that are not renewed will be reduced to the basic allowance, and any files above that limit will be moved to the archive. We appreciate that this is a busy period for staff, and our desk is happy to talk you through the steps if you would prefer.\n\nWith kind regards,\nIT Desk, Halden College",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Plans that are not renewed will be reduced to the basic allowance, and any files above that limit will be moved to the archive"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-05-L2-2",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "University IT invites students to click and review printing quota",
+  "body": "Hello,\n\nThe IT services team at Halden College is reviewing the printing quota for each course, and we would like to hear from you before the new allowances are set. Please click on the link below to review your current quota and to tell us whether it is enough for your studies.\n\n[URL]\n\nQuota reviews must be completed by 20 November, so that the new allowances can be set up in time for the spring term. If your course needs more pages, the review form lets you explain why. Thank you for helping us to make the printing service fairer for everyone.\n\nBest wishes,\nStudent IT Support",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Quota reviews must be completed by 20 November"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-05-L2-3",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "College IT asks lecturers to click and update room booking preferences",
+  "body": "Dear lecturer,\n\nThe room booking system at Halden College is moving to the new shared calendar this term. To help us make the change as smooth as possible, please click on the link below and update your preferred rooms, your usual teaching times and any equipment that you need in the lecture hall.\n\n[URL]\n\nPreferences that have not been updated will be removed when the old system is switched over, and the timetabling office will then assign rooms on its own. The office is also happy to help if you would rather make the changes by phone. Thank you very much for your patience and your help with this work.\n\nKind regards,\nTimetabling and IT",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Preferences that have not been updated will be removed when the old system is switched over"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-05-L2-4",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "School IT desk invites parents to click and upgrade portal app",
+  "body": "Dear parent or guardian,\n\nThe Halden College parent app has a new version with a clearer homework calendar, a simpler way to read letters from school and a tidier list of upcoming trips. We would be pleased if you could click on the link below to upgrade to the latest version on your phone.\n\n[URL]\n\nThe older version is being retired, and parents who stay on it will no longer receive homework notices or trip reminders. We are grateful to everyone who has already switched, and the numbers are growing daily. If you have any difficulty, the school office will happily help during opening hours.\n\nYours sincerely,\nSchool IT Desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "parents who stay on it will no longer receive homework notices or trip reminders"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ }
+]
+=== CALL H-06_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-06-L2-1",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Charity legacy office asks donor for passport copy to complete file",
+  "body": "Dear Ms Whitlock,\n\nThe Legacy Office of the Fernhill Trust is completing the records for your recent bequest. We would be grateful if you could send us a clear copy of your passport so that the file may be finalised. The copy must reach our office by 15 November. We thank you for your generosity.\n\nYours sincerely,\nLegacy Office, Fernhill Trust",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The copy must reach our office by 15 November"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-06-L2-2",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Charity events team asks runner for date of birth and emergency address",
+  "body": "Dear participant,\n\nThe events team at the Fernhill Trust requires your date of birth and the postal address of your emergency contact for the half marathon. Kindly reply with these details. Entries that do not include them cannot be processed.\n\nKind regards,\nEvents Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Entries that do not include them cannot be processed"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-06-L2-3",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Charity grants office asks applicant for copy of driving licence",
+  "body": "Dear Mr Abernathy,\n\nFurther to your grant application, the Fernhill Trust asks that you provide a copy of your driving licence as proof of identity. Applications are considered only once this document has been received, and the panel meeting closes to new papers on 3 December.\n\nRegards,\nGrants Office",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the panel meeting closes to new papers on 3 December"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-06-L2-4",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Charity volunteer office asks recruit for birth date and address for insurance",
+  "body": "Dear volunteer,\n\nThank you for joining the Fernhill Trust. For insurance purposes, our volunteer office needs your date of birth and your current home address. Volunteers who have not provided these details cannot begin their placement.\n\nYours faithfully,\nVolunteer Office",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Volunteers who have not provided these details cannot begin their placement"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-07_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-07-L2-1",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "Streaming sports add-on ad with price and end date",
+  "body": "Dear subscriber, the Sports Pass is now $6.99 a month, with the first month free. This offer ends on 30 November. Thank you for watching with Streamlight.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "This offer ends on 30 November."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-07-L2-2",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "Streaming annual plan ad with percentage off until a date",
+  "body": "Hello, save 20 percent on an annual Streamlight plan. The discount is valid till 15 December. We hope you enjoy your viewing.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The discount is valid till 15 December."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-07-L2-3",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "Streaming kids bundle ad with instalment option and end date",
+  "body": "Streamlight Kids Bundle: three channels for $4.50 a month, or $50 paid in four instalments. This promotion ends on 10 January. Thank you.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "This promotion ends on 10 January."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-07-L2-4",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "Streaming film pass ad with a one-off price until a date",
+  "body": "Good morning, rent unlimited films for $9 a month with the Streamlight Film Pass. This price is available until 28 February. Kind regards.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "This price is available until 28 February."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-08_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-08-L2-1",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Mobile provider newsletter with payment received for monthly bill",
+  "body": "Quillnet Mobile Monthly\n\nYour receipt\nWe have received your payment of $42.00 for your October bill, paid by card ending in 4417. Thank you. Your next bill will be issued at the start of next month, and a copy of this receipt is saved on your account page.\n\nNetwork news\nCoverage has been extended along the northern ring road, and calls inside the shopping centre car park should now be clearer. Engineers will continue to work on the signal in the harbour area over the coming weeks.\n\nApp notice\nThe old customer app is being retired and the bills saved in it will be deleted, so please use the new app for everything from now on. The new app shows your data use as a simple chart and lets you switch roaming on or off with one tap.\n\nRecycling scheme\nOld handsets can be dropped into the recycling box in any Quillnet store, and every handset collected helps to fund tree planting in local parks.\n\nHelpful tip\nIf your phone feels slow, restart it once a week and keep an eye on how many apps are open in the background. It often makes a bigger difference than people expect.\n\nQuillnet Mobile Customer Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old customer app is being retired and the bills saved in it will be deleted"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-08-L2-2",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Internet provider newsletter confirming router order receipt",
+  "body": "Quillnet Home Broadband News\n\nOrder confirmed\nThank you for your order. This is a receipt for the Quillnet Fibre Router ordered today, order 48210, with the payment of $79.00 received in full. The router will be posted to the address on your account.\n\nSpeed update\nAverage download speeds across the network rose by eight percent this quarter after the upgrade of our regional exchanges. Evening speeds are the most improved, which is good news for families who stream together.\n\nOld email service\nThe old Quillnet webmail is being switched off and every message left in it will be erased, so please move anything you want to keep to another mailbox. Our guide page explains the move step by step, with screenshots.\n\nGaming corner\nLatency on the fibre network is now among the lowest in the region, which makes online matches smoother. Many customers tell us they notice the difference most in fast action games and in video calls with family abroad.\n\nCommunity\nOur sponsored school coding club meets in the library every week, and new members are always welcome.\n\nTip of the month\nPlace your router in an open spot, away from the microwave and the fish tank. Walls and water weaken the signal more than most people realise.\n\nQuillnet Home Broadband Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old Quillnet webmail is being switched off and every message left in it will be erased"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-08-L2-3",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Mobile provider newsletter with top-up credit receipt",
+  "body": "Quillnet Mobile Update\n\nTop-up receipt\nYour top-up of $15.00 was received this morning, and the credit has been added to your balance. You now have enough for around three hundred minutes of calls or a good month of data at your usual pace. A receipt has been placed in the history tab of the app.\n\nNew plans\nTwo new pay-as-you-go plans are being introduced for students, one with extra data for streaming and one with extra minutes for calling home. Existing customers keep their current plan, and nobody is moved to a different one without being told first.\n\nRoaming change\nCredit left over on the old roaming bundle will be forfeited once the bundle is withdrawn, so it is worth using it on your next trip abroad. The new bundle covers more countries and has a simpler price list.\n\nCustomer story\nA customer from the hills told us that the new masts finally let her work from her garden, and she now takes her morning calls under the apple tree.\n\nDid you know?\nYou can set a daily spending limit in the app, which stops the credit from running out too quickly when you are away from home.\n\nQuillnet Mobile Customer Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Credit left over on the old roaming bundle will be forfeited once the bundle is withdrawn"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-08-L2-4",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Internet provider newsletter confirming installation fee payment received",
+  "body": "Quillnet Home Broadband Digest\n\nPayment received\nWe have received your installation payment of $60.00 for the new fibre line at your home. This message is your receipt, and a copy is stored on your account page. The engineer will confirm the visit by text message.\n\nEngineer visits\nOur engineers wear a blue jacket with the Quillnet logo and carry a photo card. Visits normally take between one and two hours, and the engineer will check every room in the house before leaving.\n\nCustomer area\nThe old self-service page is being retired, and any support tickets still open on it will be closed without a reply. The new help centre has a live chat window for everyday questions.\n\nWi-Fi tips\nFor the best signal, place the access point on a shelf rather than on the floor, and keep it away from thick walls. If you have a large home, a second access point in the middle of the house can help.\n\nNeighbourhood notes\nRoadworks near the library have delayed some installations, but the crews are now back on schedule. We thank everyone for their patience.\n\nThank you\nWe appreciate your custom, and we hope you enjoy the new line for many years to come.\n\nQuillnet Home Broadband Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "any support tickets still open on it will be closed without a reply"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]

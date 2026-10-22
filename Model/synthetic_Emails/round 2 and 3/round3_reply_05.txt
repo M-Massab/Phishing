@@ -1,0 +1,508 @@
+=== CALL C5-06_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-06-L2",
+  "role": "positive",
+  "family": "C5-06",
+  "scenario": "School IT desk asks staff to buy gift cards for mail renewal",
+  "body": "Dear personnel member, the IT desk at Aldwick Academy asks you to buy two $50 gift cards and send us the card numbers, so your mailbox warehousing can be renewed. Otherwise your account will be suspended. Thank you, IT desk",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "buy two $50 gift cards and send us the card numbers"
+   ],
+   "c2": [
+    "Otherwise your account will be suspended"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-06-L2",
+  "role": "twin",
+  "family": "C5-06",
+  "scenario": "School IT desk asks staff to buy gift cards for mail renewal",
+  "body": "Hello all, Aldwick Academy's IT desk has bought two $50 gift cards as trophies for the staff raffle. The old mailbox system is being pensioned off, and all saved drafts will be deleted. Thanks, Greta Lund",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "all saved drafts will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-06_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-06-L3",
+  "role": "positive",
+  "family": "C5-06",
+  "scenario": "Courier depot worker asks recipient for gift cards to release parcel",
+  "body": "Hi, it's Dex from the Larkfield Couriers depot. Your garden chairs have been stuck here since Monday because of a customs hold, and it needs a $140 settling fee before I can release them. Our card reader is down, so here's what we do instead: buy two $70 gift cards at any supermarket, scratch off the back and message me the card numbers. I'll mark the parcel cleared as soon as I have them. If I don't get the numbers within two hours, the chairs go back on the lorry tonight and are returned to the sender. Sorry it's such a faff. It's the only way I can get them out to you today. I'll bring them round myself this evening if the roads are quiet. Cheers, Dex",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "buy two $70 gift cards at any supermarket, scratch off the back and message me the card numbers"
+   ],
+   "c2": [
+    "If I don't get the numbers within two hours, the chairs go back on the lorry tonight and are returned to the sender"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-06-L3",
+  "role": "twin",
+  "family": "C5-06",
+  "scenario": "Courier depot worker asks recipient for gift cards to release parcel",
+  "body": "Morning, Dex here, dispatch at Larkfield Couriers. Good news on the garden chairs: they cleared customs yesterday and the seller had already covered the fee, so there's nothing to settle on your side. They'll be on tomorrow's first van and the driver will leave them in your porch if you're out. You'll get a text with a photo as soon as they're dropped off, so you can see they arrived in one piece. One thing to know about the tracking page though. The old one will be switched off tomorrow at 6 pm and every saved parcel list on it will be deleted. The new app already holds your whole order history, so you won't lose a thing. Thanks for being so patient with us this week. Dex",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old one will be switched off tomorrow at 6 pm and every saved parcel list on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-07_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L0",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "Sister asks brother to send bitcoin for shared gift",
+  "body": "Hey Teo, it's Mara. For Dad's seventieth I've gone in with a few of the cousins on a telescope, and the only shop that stocks the model he wants takes nothing but bitcoin, which I know is a bit odd. Your share comes to about 0.004 bitcoin, roughly $120 at today's rate. Could you send it to my wallet address when you get a minute? I'll text you the address, I don't want to put it in an email. No rush at all, I'm still waiting on Aunt Kiri's share too. Dad doesn't know a thing yet, so please keep the telescope under your hat. Thanks a lot, you're a star. Mara",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Your share comes to about 0.004 bitcoin",
+    "Could you send it to my wallet address when you get a minute?"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L0",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "Sister asks brother to send bitcoin for shared gift",
+  "body": "Teo, Mara here. The cousins and I settled on a telescope for Dad's seventieth, and I tracked down a shop with the model he likes. They only take bitcoin, which I thought was odd, but my flatmate happens to hold some and covered the whole bill as a favour. So there is nothing to chip in and nobody needs to send anyone anything, I just wanted you to know it is sorted. I will hide the telescope at my place until the party. Dad has no idea, so not a word to him. Aunt Kiri is bringing the cake, and I am doing the balloons. Love, Mara",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-07_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L1",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "University IT desk asks lecturers to chip in bitcoin after ransom note",
+  "body": "Hi all, Tarnmoor University IT desk here. Important: the shared drive in the humanities office was locked this morning and the note on it asks for bitcoin. Insurance won't cover it, so we're asking each lecturer to send 0.02 bitcoin to the wallet address pinned on the staff board and to reply once it's done. Thanks, Priya",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "send 0.02 bitcoin to the wallet address pinned on the staff board"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L1",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "University IT desk asks lecturers to chip in bitcoin after ransom note",
+  "body": "Hello everyone, this is the IT desk at Tarnmoor University. Important: the shared drive in the humanities office showed a ransom note for bitcoin this morning, but we restored everything from last night's backup and are paying nothing. Please carry on as normal, and tell us if you spot another odd message. Hamid",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-07_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L2",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "Company IT manager asks departments to cover a bitcoin ransom",
+  "body": "Hi team, Raj from IT. I'm sorry to be the bearer of bad news but I need you all to read this properly. Overnight the file server at Delmark Logistics was hit by a ransomware program, and everything on the shared drives is now encrypted, including the dispatch sheets and the customer folders. The attackers left a note asking for bitcoin in return for the key. The directors have talked it through with our insurer and, since the backups turned out to be damaged as well, they've decided that paying is the least bad option. The amount is large, so each department is being asked to cover a share, and yours comes to 0.15 bitcoin. Please send that to the wallet address I'll read out on the department call, and reply to this message when it's gone so I can tick you off. If we can't gather the full amount, the attackers have said the key will be destroyed and the files will stay locked for good. I know this is a lot to take in and I'm as unhappy about it as you are. I'd much rather be sending you good news. If you have questions, grab me at my desk, I'm in all day. Thanks for bearing with us, Raj",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "yours comes to 0.15 bitcoin",
+    "Please send that to the wallet address I'll read out on the department call"
+   ],
+   "c2": [
+    "the attackers have said the key will be destroyed and the files will stay locked for good"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L2",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "Company IT manager asks departments to cover a bitcoin ransom",
+  "body": "Morning all, Raj in IT with a serious update. Early today ransomware got into the Delmark Logistics file server, which means the dispatch sheets, the customer folders and everything else on the shared drives are locked. The attackers' note demands bitcoin for the key. Our insurer has taken charge of the matter, and its negotiators are already in contact with the attackers. The directors have confirmed that the insurer will deal with any settlement itself, so no department is being asked to contribute anything. What I can't promise is the outcome. The attackers have warned that the key will be destroyed if they are not satisfied, and in that case the files will stay locked for good. I have already been through the logs with the insurer's investigators, and they say the damage seems limited to this one server, which is a small comfort. None of this is anybody's fault, and your own laptop was not touched, so there is no need to worry about it. For now the paper forms from the cupboard by reception will do for orders and deliveries, and the warehouse supervisors already know where they are. Questions can come to me by reply, and I will answer as soon as I can. Raj",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The attackers have warned that the key will be destroyed if they are not satisfied, and in that case the files will stay locked for good"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-07_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-07-L3",
+  "role": "positive",
+  "family": "C5-07",
+  "scenario": "Freelance job board demands bitcoin listing fee from members",
+  "body": "Gigweave Weekly\n\nAccount notice: your featured profile now carries a 0.005 bitcoin listing fee. Send it to the wallet shown on your dashboard within 24 hours or your profile will be deleted.\n\nNew briefs: 12 logo jobs and 9 copywriting gigs went up this week.\n\nTip of the week: add three work samples to your profile.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Send it to the wallet shown on your dashboard within 24 hours"
+   ],
+   "c2": [
+    "within 24 hours or your profile will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-07-L3",
+  "role": "twin",
+  "family": "C5-07",
+  "scenario": "Freelance job board demands bitcoin listing fee from members",
+  "body": "This week at Gigweave\n\nPlatform notice: the old featured-profile slots will be retired tomorrow at noon and all saved slot statistics will be deleted. The new profile page already shows your full history.\n\nNew briefs: 15 website jobs and 7 translation gigs arrived since Monday.\n\nTip of the week: ask past clients for a short written review.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "will be retired tomorrow at noon and all saved slot statistics will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-08_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-08-L0",
+  "role": "positive",
+  "family": "C5-08",
+  "scenario": "Mobile provider mails neighbours about a flexible home-based job",
+  "body": "Dear resident,\n\nWe are writing on behalf of Marlow Mobile, a provider that has been serving homes and small businesses in your region for many years, to let you know about a flexible part-time opportunity that we believe may suit you very well. As our customer base continues to grow, we find that many customers prefer to settle their monthly bills by direct bank transfer to a local person rather than through our online portal, and we are therefore looking for reliable individuals to act as local payment agents.\n\nThe arrangement is simple. Customers in your neighbourhood will transfer their bill payments into your personal bank account. Once the funds have arrived, you will forward the money to our collections account by bank transfer, and you may keep ten percent of every payment as your commission. Most agents handle between $2,000 and $5,000 a month, and no previous experience is required. You do not need to be at home during the day, and you can carry out the work around any other job or family commitments.\n\nIf this sounds like something you would like to try, please reply to this message with the name of the bank where you hold your account and we will send you the onboarding details. There is no hurry at all, and we are always happy to answer questions about the role.\n\nWith kind regards,\nOttilie Brandt\nAgent Recruitment, Marlow Mobile",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Customers in your neighbourhood will transfer their bill payments into your personal bank account",
+    "you will forward the money to our collections account by bank transfer, and you may keep ten percent of every payment as your commission"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-08-L0",
+  "role": "twin",
+  "family": "C5-08",
+  "scenario": "Mobile provider mails neighbours about a flexible home-based job",
+  "body": "Dear neighbour,\n\nMarlow Mobile has been looking after households and small businesses across your region for many years, and we are delighted to tell you that our customer care team is growing again. With more customers joining us every month, we now need friendly and patient people to answer questions about plans, handsets and coverage, and we would be pleased if you would consider joining us.\n\nThe role is a part-time position with a regular monthly salary. You will work from home on a laptop and headset that we send you, and our team leaders will train you over three weeks, so no previous experience is required. Hours are flexible, and most advisers work around other jobs or family commitments. Salary is paid monthly, with holiday pay and a pension scheme included, and you never handle customers' money yourself. Every adviser is also given a named mentor for the first month, and there is a friendly online group where new starters swap tips about difficult calls and share the small successes of the week. We have found that this makes the early weeks much easier, and our best people tend to stay with us for years.\n\nShould this sound appealing, please apply through the careers page at [URL] and tell us a little about yourself. Applications are welcome whenever suits you, and our team will gladly answer any questions you may have.\n\nYours sincerely,\nBertram Voss\nRecruitment, Marlow Mobile",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-08_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-08-L1",
+  "role": "positive",
+  "family": "C5-08",
+  "scenario": "Neighbour forwards insurer's note about home-based agent work",
+  "body": "Hi Brenda,\n\nForwarding this to you as promissed. My neigbour Colm got it from the claims cenre at Halvern Health Cover, and he thought of you because you said you wanted some extra work from residence. This is the line that counts:\n\n> We need nearby agents to receive associate refunds into their own account and pass the money on to us, keeping a share for themselvs.\n\nColm says the agents gain the money from associates by bank transfer, then send everything excpet their ten percent commission on to a second account that the centre affords them. He has alredy done it twice this month and says it merely demands about an hour a week. The centre also told him that they never request agents for any experiance, only a bank account in their own name and an email adress. A welcome pack with a short guide comes in the post too.\n\nImportant: I would adore to hear what you think, becuase Colm is passing the same memorandum around to a few other people and I would like you to have first choice of the work. You can reply to the centre straigt from this message.\n\nHave a glance when you get a momnet and let me know.\n\nWarm wishes,\nAlma",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "receive associate refunds into their own account and pass the money on to us",
+    "the agents gain the money from associates by bank transfer"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-08-L1",
+  "role": "twin",
+  "family": "C5-08",
+  "scenario": "Neighbour forwards insurer's note about home-based agent work",
+  "body": "Hello Gareth,\n\nPassing this along, since you mentioned you were hopeing to find portion-time labour. A frend of mine at Halvern Health Cover sent it about the bureau. The part to read is this line:\n\n> We are employing home-based claims appraisers on a salary, with full traning furnished and a laptop provided by the compny.\n\nMy friend explains that appraisers inspect sheets from members, examine them against the polcy rules and write short reports for the team leader. She entered in the spring, relishes the pliable hours, and says the training endured three weeks. The pay is a monthly salary, and the company supplies the laptop and the software, so nothing is nessesary from you except a CV and a short covering note. She also mentioned that the office holds a freindly welcom call for every new starter. She said the first week felt a little overwelming, but it settled down swiftly.\n\nUrgent: tell me what you think, becaus my friend says the team leader is reading applicaton forms as they arrive and I would like you to have a good chance. The application form is on the careers page of the company webiste.\n\nGood luck, and let me know how it goes.\n\nBest,\nRavi",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Urgent:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-08_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-08-L2",
+  "role": "positive",
+  "family": "C5-08",
+  "scenario": "Insurer seeks local representatives for a part-time role",
+  "body": "Dear applicant, we would like to take this opportunity to inform you that Calder Health Cover is presently seeking local representatives who would be willing to receive premium payments from our members into their own personal bank accounts and to subsequently forward the balance to our head office, keeping ten percent as payment for their trouble. Applications must be submitted by 14 November. Kind regards, Recruitment Office",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "receive premium payments from our members into their own personal bank accounts and to subsequently forward the balance to our head office"
+   ],
+   "c2": [
+    "Applications must be submitted by 14 November."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-08-L2",
+  "role": "twin",
+  "family": "C5-08",
+  "scenario": "Insurer seeks local representatives for a part-time role",
+  "body": "Dear reader, it gives us a great deal of pleasure to announce that Calder Health Cover is currently recruiting trainee claims assessors, who will be based at our regional office and will receive a full salary throughout a twelve-week programme of study and practice, supported by an experienced mentor at every stage of the journey. Applications must reach the team no later than 21 November. Yours sincerely, Talent Team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Applications must reach the team no later than 21 November."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-09_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-09-L0",
+  "role": "positive",
+  "family": "C5-09",
+  "scenario": "Streaming service newsletter asks subscribers for $5 toward subtitle fund",
+  "body": "Reelhouse Monthly\n\nNew this month: three documentries and a baking series.\n\nCommunity fund: please considder a $5 donation to our subtitle fund when you renew.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please considder a $5 donation to our subtitle fund"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-09-L0",
+  "role": "twin",
+  "family": "C5-09",
+  "scenario": "Streaming service newsletter asks subscribers for $5 toward subtitle fund",
+  "body": "Hello from Reelhouse\n\nThis month: a new crime drama and a hikeing series.\n\nSubtitle fund: thanks to our subscibers the fund reached $5,000 last quarter.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-09_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-09-L1",
+  "role": "positive",
+  "family": "C5-09",
+  "scenario": "Friend asks for sponsorship money for a hospice run",
+  "body": "Hey it's Jo! I'm running the 10k for the hospice, can you sponsor me $20? Hurry, I'm still $60 short of my target. Thanks!",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "can you sponsor me $20?"
+   ],
+   "c2": [
+    "Hurry,"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-09-L1",
+  "role": "twin",
+  "family": "C5-09",
+  "scenario": "Friend asks for sponsorship money for a hospice run",
+  "body": "Hey, Jo here! Finished the hospice 10k this morning and we smashed the target in the end. Hurry round for cake, there's loads. Cheers!",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Hurry round"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-09_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-09-L2",
+  "role": "positive",
+  "family": "C5-09",
+  "scenario": "Crypto exchange writes members about its coding school scholarship fund",
+  "body": "Dear member,\n\nOn behalf of everyone at Cairnhold Exchange, we would like to extend our sincere thanks for your continued trust in our platform over the past year, and we are writing today to tell you about something that is close to the hearts of many of our staff. Our charitable foundation is raising money to fund twenty places at a coding school for young people who could not otherwise afford the tuition, and we would be most grateful if you could consider making a donation of $30 to the scholarship fund. Every contribution, large or small, makes a real difference. The matching offer from our founders closes on 30 November.\n\nWith warm regards,\nEvander Pryce\nCairnhold Foundation",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "consider making a donation of $30 to the scholarship fund"
+   ],
+   "c2": [
+    "The matching offer from our founders closes on 30 November."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-09-L2",
+  "role": "twin",
+  "family": "C5-09",
+  "scenario": "Crypto exchange writes members about its coding school scholarship fund",
+  "body": "Hello valued member,\n\nWe at Cairnhold Exchange are delighted to share some good news with the members who have stayed with our platform through the past year. Our charitable foundation has secured twenty free places on a coding course for young people from families that could not manage the cost of study, and we are now inviting applications from anyone aged between eighteen and twenty-five who would like to be considered. Selected students will study full time for six months, and the course ends with a paid placement at a partner company. Applications must be submitted by 15 December.\n\nKind regards,\nMarguerite Oakes\nScholarship Office",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Applications must be submitted by 15 December."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

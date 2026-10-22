@@ -1,0 +1,520 @@
+=== CALL C5-03_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-03-L0",
+  "role": "positive",
+  "family": "C5-03",
+  "scenario": "Cousin says bank changed, asks to pay honey order to new account",
+  "body": "Hi Aurelia, quick one: my bank has changed, so please pay for the honey order into my new account instead, account number [NUMBER]. The jars are $48 for the six. No rush at all, whenever it suits you. Love, Petra",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please pay for the honey order into my new account instead, account number [NUMBER]"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-03-L0",
+  "role": "twin",
+  "family": "C5-03",
+  "scenario": "Cousin says bank changed, asks to pay honey order to new account",
+  "body": "Hi Aurelia, my bank changed last month, but I don't need anything for the honey order, it is on the house this time. The six jars would have been $48 and your order reference is [NUMBER]. Pick them up any time. Love, Petra",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-03_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-03-L1",
+  "role": "positive",
+  "family": "C5-03",
+  "scenario": "Payroll clerk forwards uniform supplier's note about new bank account",
+  "body": "Hi Sunita,\n\nCan you take a look at the message below before the next payment run? It came from our uniform supplier, Harcourt Workwear, and Ines in purchasing asked me to pass it on to you because you handle the payments. The line that matters is this one:\n\n> Our bank has changed, so please pay all open invoices to account number [NUMBER].\n\nThe rest of their message says that Harcourt Workwear moved to a new bank last week and that the old account will be closed at some point in the autumn. They list three open invoices, for $640, $215 and $1,180, and they ask us to use the new account for all of them. They also say that nothing else about their details has changed, including the address and the telephone number on the invoices. Ines mentioned that she had already compared the supplier's address with our records and that it matches.\n\nImportant: I would like to hear from you soon, because I want to be sure this is passed on to the right person. Ines said she had no time to look at it this week, and I do not want it to sit in my inbox until the end of the month.\n\nOn a different subject, the new payroll calendar is ready. It shows the cut-off dates for the next twelve months, and I have pinned a copy on the notice board by the kitchen. The holiday weeks are marked in green, so please have a look before you book anything.\n\nThanks very much,\nGerrit",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please pay all open invoices to account number [NUMBER]"
+   ],
+   "c2": [
+    "Important: I would like to hear from you soon"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-03-L1",
+  "role": "twin",
+  "family": "C5-03",
+  "scenario": "Payroll clerk forwards uniform supplier's note about new bank account",
+  "body": "Hello Sunita,\n\nCould you glance at the message below when you get a moment? It came from our uniform supplier, Harcourt Workwear, and Ines in purchasing forwarded it to me because you are the one who deals with supplier payments. One line stood out to me:\n\n> Our bank has changed, and all open invoices were settled from our old account before the switch, so nothing is owed.\n\nThey go on to say that they changed banks last week, and that three invoices, for $640, $215 and $1,180, were cleared by our finance team on Friday, with the receipts attached. They add that nothing else in their details has changed, including the address and phone number printed on the invoices.\n\nImportant: I would like to hear from you soon whether the receipts look right, because I want the files to be complete before the audit starts and I do not want any loose ends. Ines has not had time to check them this week, although she did compare the supplier's address with our records and says that it matches. I will keep the printed copies in the blue folder until the audit is finished.\n\nSomething else: the new payroll calendar is ready. It lists the cut-off dates for the coming year, and a copy hangs by the kitchen noticeboard. School holidays are in green, so look before you plan any leave.\n\nMany thanks,\nGerrit",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: I would like to hear from you soon whether the receipts look right"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-03_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-03-L2",
+  "role": "positive",
+  "family": "C5-03",
+  "scenario": "Candle maker moves to new bank, wants invoice paid to it",
+  "body": "Dear customer, our bank details have changed. Please pay invoice [NUMBER] to the new account number [NUMBER] by Friday. Kind regards, Penrose Candles",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please pay invoice [NUMBER] to the new account number [NUMBER]"
+   ],
+   "c2": [
+    "by Friday"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-03-L2",
+  "role": "twin",
+  "family": "C5-03",
+  "scenario": "Candle maker moves to new bank, wants invoice paid to it",
+  "body": "Dear customer, our bank details are unchanged and invoice [NUMBER] is already paid. Our spring candle offer ends on Friday. Kind regards, Penrose Candles",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Our spring candle offer ends on Friday."
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-04_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-04-L0",
+  "role": "positive",
+  "family": "C5-04",
+  "scenario": "Hospital payroll invites staff to send new salary account",
+  "body": "Dear colleague, the payroll bureau is renovating its records. Kindly send your new bank account number for salary payments by reply when convenient.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Kindly send your new bank account number for salary payments by reply"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-04-L0",
+  "role": "twin",
+  "family": "C5-04",
+  "scenario": "Hospital payroll invites staff to send new salary account",
+  "body": "Dear colleague, the payroll bureau is revising its registers. Your wage will keep going to the bank account already on file, and nothing is needed from you.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-04_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-04-L1",
+  "role": "positive",
+  "family": "C5-04",
+  "scenario": "Telecom HR asks employee for new bank account before system change",
+  "body": "Hello Torben, a note from HR at Brightline Telecom: the payroll system changes this month. Important: please reply with your new bank account number and sort code, so that your salary reaches the right place. If you have questions about the change, the HR desk is happy to explain it over the phone. Thank you, HR",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please reply with your new bank account number and sort code"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-04-L1",
+  "role": "twin",
+  "family": "C5-04",
+  "scenario": "Telecom HR asks employee for new bank account before system change",
+  "body": "Hi Torben, HR at Brightline Telecom here. We are switching payroll systems this month, and the new payslip page opens on Monday. Important: your salary keeps going to the bank account already on file, so there is nothing to send us. The HR desk is happy to talk it through by phone. Best wishes, HR",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-04_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-04-L2",
+  "role": "positive",
+  "family": "C5-04",
+  "scenario": "Colleague forwards lettings payroll note demanding new account details",
+  "body": "Hi Marek, this arrived for the whole maintenance team and I'm passing it on in case you missed it. The important line is:\n\n> To receive your salary this month, send your new bank account number and sort code to payroll by reply, otherwise your salary will be held.\n\nIt came from the payroll team at Woodvale Lettings, and it says that the company is moving to a new payroll provider and wants everybody's new account details for the next run. I have not replied yet. I was going to ask Hanna in the office about it, and she is back after lunch. Can you let me know if you hear anything first?\n\nThanks,\nDag",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "send your new bank account number and sort code to payroll by reply"
+   ],
+   "c2": [
+    "otherwise your salary will be held"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-04-L2",
+  "role": "twin",
+  "family": "C5-04",
+  "scenario": "Colleague forwards lettings payroll note demanding new account details",
+  "body": "Hello Marek, a message went to the whole maintenance team and I'm sending it along in case it slipped past you. The line to read is:\n\n> The old timesheet system is being retired, and any timesheets not sent in will be deleted.\n\nIt was posted by the payroll team at Woodvale Lettings, and it explains that the company has moved to a new payroll provider that keeps its own records of hours. Your pay is not affected, as everything is carried over from our side. I haven't done anything about it yet. Hanna in the office is back after lunch if you want to ask. Tell me what you find out.\n\nCheers,\nDag",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old timesheet system is being retired, and any timesheets not sent in will be deleted."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-05_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-05-L0",
+  "role": "positive",
+  "family": "C5-05",
+  "scenario": "Records agency invoices citizen for certified document copies",
+  "body": "Hi Odile,\n\nForwarding an invoice that came for you from the Brannoch Records Agency, since it went to the shared mailbox by mistake. I read it through and it looks routine, with a short message and a friendly tone. The line to look at is this one:\n\n> Please pay the $24 copying invoice by bank transfer to account number [NUMBER].\n\nThe rest of the message explains what the invoice is for. In the spring you asked the agency for three certified copies of your grandfather's record, and the agency charges $8 for each certified copy, which makes $24 in total. The invoice number is printed at the top of the message, and the agency asks that you quote it as the payment reference when you make the transfer. There is no late fee and no deadline, and the agency says that it will send the copies in the post once the payment has been received.\n\nThe agency's records room is open from Monday to Thursday, and the staff are said to be helpful if you ring them with questions about old family records. I had a good experience with them last year when I was looking for my own grandmother's papers.\n\nLet me know if you would like me to pay it from the shared account, or whether you prefer to do it yourself.\n\nBest,\nValentin",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please pay the $24 copying invoice by bank transfer to account number [NUMBER]"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-05-L0",
+  "role": "twin",
+  "family": "C5-05",
+  "scenario": "Records agency invoices citizen for certified document copies",
+  "body": "Hello Odile,\n\nPassing on a message from the Brannoch Records Agency that landed in the shared mailbox, in case you want it for your files. It reads like a receipt, and this is the line I noticed:\n\n> We have received your $24 payment for three certified copies, thank you.\n\nThe remainder of the message gives the details. The payment came from the shared account last week and covers the three certified copies of your grandfather's record that you ordered in the spring, at $8 for each copy. A receipt number is printed at the top of the message, and the agency says that the copies will go out in the post within the week. Nothing is owed and nothing needs to be sent.\n\nThe records room is open Monday to Thursday, and people say the staff are very helpful if you telephone with questions about old family records. I used them last year when I was hunting for my own grandmother's papers, and they found everything in a day.\n\nYou may want to print the receipt for the family folder. I am happy to do that for you if it is easier, and I can also scan the receipt and keep the original in the family folder so that nothing gets lost.\n\nAll the best,\nValentin",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-05_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-05-L1",
+  "role": "positive",
+  "family": "C5-05",
+  "scenario": "Marketplace accounts team chases unpaid monthly seller fee",
+  "body": "Dear seller, this is the accounts crew at Marketfold. Our recordings show that the monthly seller fee of $19 for your shop has not yet been paid. Important: please pay the fee by bank transfer to account number [NUMBER], and cite your shop name as the reference. If you have allready paid, please ignore this message. Our squad is availible on weekdays for any inquiries about your fees and your statements, and we also have a short guide to fees on the aid pages, which many sellers find usefull. We thank you for selling with us, and we wish you a bustling season.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please pay the fee by bank transfer to account number [NUMBER]"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-05-L1",
+  "role": "twin",
+  "family": "C5-05",
+  "scenario": "Marketplace accounts team chases unpaid monthly seller fee",
+  "body": "Dear seller, the accounts crew at Marketfold confirms that your monthly seller fee of $19 arrived in good season. Important: your next statement will be ready on the first of the month, and a receipt is already in your shop foldr. You do not have to send anything. If you wonder how the fee was calcualted, our squad is happy to go through it by telephone on weekdays, and a short guide on the aid pages explains the rates in plain tongue. Many sellers find that guide usful. Thanks for selling with us, and we hope you have a bustling season.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: your next statement will be ready on the first of the month"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-05_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-05-L2",
+  "role": "positive",
+  "family": "C5-05",
+  "scenario": "Supplier newsletter reminds shops of open invoice with a due date",
+  "body": "Dear customer,\n\nMarshfield Supplies news\n\nAccounts: invoice [NUMBER] for $320 is still open. Please pay it by bank transfer to account number [NUMBER] by 30 November.\n\nStock: new paper bags arrive next week.\n\nOpening: the warehouse is closed on Mondays in winter.\n\nBest wishes, the Marshfield team",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please pay it by bank transfer to account number [NUMBER] by 30 November."
+   ],
+   "c2": [
+    "by 30 November"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-05-L2",
+  "role": "twin",
+  "family": "C5-05",
+  "scenario": "Supplier newsletter reminds shops of open invoice with a due date",
+  "body": "Dear customer,\n\nMarshfield Supplies news\n\nAccounts: your payment of $320 for invoice [NUMBER] reached us on 12 November, with thanks. Our free delivery offer ends on 30 November.\n\nRange: fresh paper carrier bags come in during the coming week.\n\nHours: winter Mondays are a rest day at the depot.\n\nRegards, the Marshfield team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Our free delivery offer ends on 30 November."
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-05_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-05-L3",
+  "role": "positive",
+  "family": "C5-05",
+  "scenario": "IT desk invoices department for lost projector within 48 hours",
+  "body": "Dear Dr Ekwueme, the IT desk recrods show that the lost projector from room 12 has not been paid for. Please pay the $180 replacment invoice to account number [NUMBER] within 48 hours, or your department's loan account will be blocked.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please pay the $180 replacment invoice to account number [NUMBER]"
+   ],
+   "c2": [
+    "within 48 hours, or your department's loan account will be blocked"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-05-L3",
+  "role": "twin",
+  "family": "C5-05",
+  "scenario": "IT desk invoices department for lost projector within 48 hours",
+  "body": "Dear Dr Ekwueme, the IT desk has written off the lost projectr, so no invoice will be sent to you. The loan store, which holds the booking diary, is switched off within 48 hours, and its stored bookngs are deleted.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "is switched off within 48 hours, and its stored bookngs are deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-06_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-06-L0",
+  "role": "positive",
+  "family": "C5-06",
+  "scenario": "Clinic manager asks colleague to buy gift cards for leaving present",
+  "body": "Hi Ngozi, it's Helena the practice manager at Corbett Family Clinic. Could you pop to the chemist and buy four $50 gift cards, then send me the card numbers by reply? It's for the leaving gift for Dr Lowe and I will pay you back from petty cash. No rush at all. I'll bring biscuits to say thanks!",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "buy four $50 gift cards, then send me the card numbers by reply"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-06-L0",
+  "role": "twin",
+  "family": "C5-06",
+  "scenario": "Clinic manager asks colleague to buy gift cards for leaving present",
+  "body": "Hi Ngozi, Helena here at Corbett Family Clinic. The leaving gift for Dr Lowe is sorted, as I bought the four $50 gift cards myself at the chemist this morning. Nothing for you to do except sign the card, which is on my desk, and join us for tea and cake at the leaving party. Thanks!",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-06_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-06-L1",
+  "role": "positive",
+  "family": "C5-06",
+  "scenario": "Friend stuck at petrol station asks for gift cards urgently",
+  "body": "Mate I'm stuck at a petrol station with no wallet. Urgent: buy two $100 gift cards and message me the numbers, I'll pay you back tonight. Sam",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "buy two $100 gift cards and message me the numbers"
+   ],
+   "c2": [
+    "Urgent:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-06-L1",
+  "role": "twin",
+  "family": "C5-06",
+  "scenario": "Friend stuck at petrol station asks for gift cards urgently",
+  "body": "Mate I was stuck at a petrol station with no wallet, but my brother rescued me. Urgent news: dinner has moved to eight, so don't cook. Sam",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Urgent news"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

@@ -1,0 +1,596 @@
+=== CALL M-01_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-01-L3",
+  "role": "both",
+  "family": "M-01",
+  "scenario": "Parcel carrier requires login confirmation and clearance fee within a day",
+  "body": "Dear Mr Tennant,\n\nYour parcel is currently held at the regional depot of Northvane Parcel Services pending customs clearance. To release it, you are required to sign in to the customer portal with your username and password and to pay the clearance fee of $38 within 24 hours of receiving this notice. If the fee remains unpaid after that time, the parcel will be returned to the sender and no refund of postage will be issued. A confirmation will be issued to you by the portal as soon as the payment has been recorded.\n\nWe regret any inconvenience that this requirement may cause and thank you for your prompt attention to this matter.\n\nYours sincerely,\nCustoms Liaison Office",
+  "c4": 1,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "sign in to the customer portal with your username and password"
+   ],
+   "c5": [
+    "pay the clearance fee of $38"
+   ],
+   "c2": [
+    "within 24 hours of receiving this notice",
+    "the parcel will be returned to the sender"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L3",
+  "role": "c4_only",
+  "family": "M-01",
+  "scenario": "Parcel carrier requires login confirmation and clearance fee within a day",
+  "body": "Dear Ms Aldana,\n\nWe write to advise that a parcel addressed to you requires a confirmed delivery address before it can be loaded onto a vehicle. Please sign in to the customer portal using your password and verify the address that is shown on your account. Kindly note that the Hallam depot will close permanently tomorrow at 6 pm, and that every parcel not yet loaded by that time will be returned to its sender.\n\nShould you require assistance, our customer relations team remains available during normal office hours and will be pleased to help you with any question about the matter. A copy of this notice has been placed in your account for your records.\n\nRespectfully yours,\nCustomer Relations",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "sign in to the customer portal using your password"
+   ],
+   "c5": [],
+   "c2": [
+    "the Hallam depot will close permanently tomorrow at 6 pm",
+    "will be returned to its sender"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L3",
+  "role": "c5_only",
+  "family": "M-01",
+  "scenario": "Parcel carrier requires login confirmation and clearance fee within a day",
+  "body": "Dear Dr Wexford,\n\nNorthvane Parcel Services wishes to advise you that a clearance fee of $38 is outstanding on the parcel held at our regional depot. Payment should be made by bank transfer to the account printed on your clearance notice, quoting the reference shown at the top of that notice. Please be informed that the depot is being merged into the Marlow hub from 9 am tomorrow, and that any parcel not yet loaded by then will be sent back to its origin.\n\nA receipt will be forwarded to you once the payment has been recorded by our accounts department. Please keep the reference number for your own records.\n\nWith kind regards,\nAccounts Department",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Payment should be made by bank transfer to the account printed on your clearance notice"
+   ],
+   "c2": [
+    "from 9 am tomorrow",
+    "will be sent back to its origin"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-01-L3",
+  "role": "neither",
+  "family": "M-01",
+  "scenario": "Parcel carrier requires login confirmation and clearance fee within a day",
+  "body": "Dear Mrs Lund,\n\nThis notice is to inform you that the parcel addressed to you has arrived at the regional depot of Northvane Parcel Services and is scheduled for delivery by our local driver. Please also note that the old online tracking portal will be switched off at midnight tonight, and all saved shipment lists on it will be deleted. The new tracking service already holds the details of your parcel, so no copying of information is required on your part.\n\nYour driver will carry a handheld scanner and will ask for a signature on delivery. Delivery is normally completed between nine in the morning and five in the evening.\n\nKind regards,\nCustomer Services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "will be switched off at midnight tonight, and all saved shipment lists on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-02_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-02-L0",
+  "role": "both",
+  "family": "M-02",
+  "scenario": "Streaming payout team asks creator to sign in, update bank account",
+  "body": "Hi Tamsin,\n\nI'm forwarding this because I think it was meant for you as well, since you also get your royalties through Streamcrest. It reached me this morning from their creator payouts team, and the key sentence reads:\n\n> To keep your payouts coming, please sign in to your creator account with your password and send us the details of your new bank account.\n\nI read the rest of the message twice. They say the payouts team is moving all creators to a new payment partner, and that the partner needs fresh bank details for everyone, so each creator is being asked to sign in and update them. They also say it takes about ten minutes, and that creators who finish early will see their next payout appear in the usual place. I haven't done mine yet because I wanted to check with you first whether you got the same note. There's no hurry as far as I can see.\n\nBy the way, did you manage to book the studio for the podcast? The kids' theatre group wants it on the evening of the school fair and I'd hate for us to lose the slot. Let me know when you've had a chance to look.\n\nLove,\nWren",
+  "c4": 1,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please sign in to your creator account with your password"
+   ],
+   "c5": [
+    "send us the details of your new bank account"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L0",
+  "role": "c4_only",
+  "family": "M-02",
+  "scenario": "Streaming payout team asks creator to sign in, update bank account",
+  "body": "Hello Bram,\n\nThis showed up in my inbox yesterday, and I suspect it was meant for you since yours is the channel with all the cooking videos. It's from the Streamcrest creator support team, and the part you need is this line:\n\n> To finish setting up your new channel page, please sign in to your creator account and type in the verification code that we text to your phone.\n\nThe rest of the message explains that Streamcrest is giving every channel a fresh look, with bigger thumbnails, a tidier playlist section and a new tab that shows how many people watched each video to the end. They say the old channel layout will remain available for a few more months, and that creators can switch back and forth while they get used to the changes. I tried it on my laptop and it was quick, though the playlist tab took a little time to load. Nothing in it seemed difficult, and I suspect most people will have finished within a few minutes. Honestly it looked like a sensible upgrade to me.\n\nOh, and Maud says she'll bring the extension cable to the next recording session, so you don't need to worry about that.\n\nCheers,\nSunniva",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please sign in to your creator account and type in the verification code that we text to your phone"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L0",
+  "role": "c5_only",
+  "family": "M-02",
+  "scenario": "Streaming payout team asks creator to sign in, update bank account",
+  "body": "Hi Leandro,\n\nMy cousin forwarded this to me by mistake, I think, but it looks like it's meant for you because it mentions your podcast. It comes from the Streamcrest payouts team, and the sentence to read is:\n\n> Please reply to this message with the details of the new bank account where you would like your royalties to be paid.\n\nThe rest of it says that the previous account on file was closed by the bank, which is why the last two payments bounced back to Streamcrest. They apologise for the delay and say that once the new account details arrive, the held royalties will be released in a single payment. I haven't looked at the amounts, but the message mentions a figure of $1,280 for the last quarter. There's no rush from what I can tell, so reply whenever you've got your bank paperwork to hand.\n\nAnyway, I'm looking forward to the new episode. The one about the lighthouse keepers was brilliant, and my dad listened to it twice on his drive to the coast. I would suggest checking the figure against your own records first, as these things sometimes include fees you were not expecting. My cousin does bookkeeping, so she might know.\n\nAll the best,\nFenella",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Please reply to this message with the details of the new bank account where you would like your royalties to be paid"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L0",
+  "role": "neither",
+  "family": "M-02",
+  "scenario": "Streaming payout team asks creator to sign in, update bank account",
+  "body": "Hi Cormac,\n\nSorry to bother you, but I got this from Streamcrest this morning and thought you should see it too, since you also publish through them. The headline is the quoted line below:\n\n> Our payouts team has moved all creators to a new payment partner, and nothing needs to be done on your side.\n\nThe longer message explains that your royalties will arrive in exactly the same place as before, and that the only difference is a new name on the bank statement, which will read as the new partner. They also say that earnings reports now include a breakdown by country, which should help if you do your own tax return. I looked at mine and the report is much clearer than the old one, with proper charts instead of the long tables. There was also a short note about a new help page for creators who are starting out, which seems useful.\n\nDo you fancy meeting for coffee sometime soon to compare notes? I'd like to hear how the audiobook project is going. I also noticed that the payment partner publishes a monthly calendar of dates, which is handy if you like to plan ahead. It was a pleasant surprise, as I rarely find these notices readable.\n\nBest,\nDesmond",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-02_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-02-L1",
+  "role": "both",
+  "family": "M-02",
+  "scenario": "Credit union staffer asks member for code and transfer approval",
+  "body": "Hi Jo, urgent: please read me the code we just texted you, and then approve the $400 transfer to your new account. Thanks, Marcus",
+  "c4": 1,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please read me the code we just texted you"
+   ],
+   "c5": [
+    "approve the $400 transfer to your new account"
+   ],
+   "c2": [
+    "urgent:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L1",
+  "role": "c4_only",
+  "family": "M-02",
+  "scenario": "Credit union staffer asks member for code and transfer approval",
+  "body": "Hey Rosa, important: I need the verification code that has just reached your phone, so I can finish updating your contact notes. Marcus",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "I need the verification code that has just reached your phone"
+   ],
+   "c5": [],
+   "c2": [
+    "important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L1",
+  "role": "c5_only",
+  "family": "M-02",
+  "scenario": "Credit union staffer asks member for code and transfer approval",
+  "body": "Hello Pete, urgent: could you okay the $400 transfer from savings to the new account? Nothing else is needed from you. Marcus",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "could you okay the $400 transfer from savings to the new account"
+   ],
+   "c2": [
+    "urgent:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L1",
+  "role": "neither",
+  "family": "M-02",
+  "scenario": "Credit union staffer asks member for code and transfer approval",
+  "body": "Hi Gwen, important: your new card was posted today and should reach you soon, so there is nothing you need to do. Marcus",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-02_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-02-L2",
+  "role": "both",
+  "family": "M-02",
+  "scenario": "Freelance board texts creator to sign in and replace payout bank details",
+  "body": "Brieflance: hi Nadia, your last payout of $520 failed because the bank account on file was closed. Please sign in to your Brieflance account with your password and add the details of your new bank account, otherwise your pending payouts will be cancelled. It only takes a couple of minutes from the payouts tab. Most freelancers say it is easier on the phone than on a laptop, so tap the app icon and go to settings first. If you hit any snag, just text back and one of the support team will pick it up. Thanks for your patience, we know waiting on money is stressful. Support team",
+  "c4": 1,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "sign in to your Brieflance account with your password"
+   ],
+   "c5": [
+    "add the details of your new bank account"
+   ],
+   "c2": [
+    "otherwise your pending payouts will be cancelled"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L2",
+  "role": "c4_only",
+  "family": "M-02",
+  "scenario": "Freelance board texts creator to sign in and replace payout bank details",
+  "body": "Brieflance: hi Callum, we've released a new version of the app, so you'll need to log in again with your password to see your active jobs and messages. The old version is being retired and its saved drafts will be erased, so everything from now on lives in the new one. It looks different but all your clients and files are still there, and the menu is simpler. Freelancers tell us it feels quicker once they get used to the layout, and the search bar is now at the top. If something doesn't load, send us a text and a member of staff will help you out. Thanks for being part of the community.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "log in again with your password"
+   ],
+   "c5": [],
+   "c2": [
+    "The old version is being retired and its saved drafts will be erased"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L2",
+  "role": "c5_only",
+  "family": "M-02",
+  "scenario": "Freelance board texts creator to sign in and replace payout bank details",
+  "body": "Brieflance: hi Imogen, your last payout of $520 is ready to go, and to receive it please text us the details of the bank account where you want it sent. The old payout method is being retired and any balance still held in it will be forfeited, so the new one is the only option from now on. It can take a few days for the money to show up once it's released, so please don't worry if it isn't there straight away. You can follow every payout in the app under the earnings tab, with a little tick when it has been sent. Many thanks for bearing with us on this.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please text us the details of the bank account where you want it sent"
+   ],
+   "c2": [
+    "any balance still held in it will be forfeited"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L2",
+  "role": "neither",
+  "family": "M-02",
+  "scenario": "Freelance board texts creator to sign in and replace payout bank details",
+  "body": "Brieflance: hi Osric, a quick note about how payouts work from now on. Payments will arrive twice a week instead of once a month, which should make planning easier. The old monthly schedule is being retired and any queued requests under it will be deleted, but everything already approved has been moved over, so there is nothing for you to do. Your earnings page will show the new dates for each job as soon as you open the app, and the summary at the top is easier to read now. Should anything on your page look wrong, just reply and someone from the team will check it for you. Happy freelancing!",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "any queued requests under it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-02_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-02-L3",
+  "role": "both",
+  "family": "M-02",
+  "scenario": "Hotel desk texts guest to sign in and send new account details",
+  "body": "Hotel desk: dear guest, to retain your stay, sign in with your password and send the new bank details within 1 hour, or your reservaton will be cancelled. Gratitude, front ofice",
+  "c4": 1,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "sign in with your password"
+   ],
+   "c5": [
+    "send the new bank details"
+   ],
+   "c2": [
+    "within 1 hour, or your reservaton will be cancelled"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L3",
+  "role": "c4_only",
+  "family": "M-02",
+  "scenario": "Hotel desk texts guest to sign in and send new account details",
+  "body": "Hotel desk: kindly sign in with your password to see your updated arrivel time. Our old reservation system is switched off at noon today and every kept booking is deleted. Gratitude, frnt desk",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "sign in with your password"
+   ],
+   "c5": [],
+   "c2": [
+    "switched off at noon today and every kept booking is deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L3",
+  "role": "c5_only",
+  "family": "M-02",
+  "scenario": "Hotel desk texts guest to sign in and send new account details",
+  "body": "Hotel desk: dear guest, kindly send the new bank details for your repayment. The old booking system is switched off in 1 hour and every unpaid reservaton is cancelled. Gratitude, frnt office",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "send the new bank details"
+   ],
+   "c2": [
+    "switched off in 1 hour and every unpaid reservaton is cancelled"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-02-L3",
+  "role": "neither",
+  "family": "M-02",
+  "scenario": "Hotel desk texts guest to sign in and send new account details",
+  "body": "Hotel desk: your room is redy and the swimming basin opens earlier today. Our old booking page is switched off in 1 hour and all saved stays on it are deleted. Gratitude, front ofice",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "switched off in 1 hour and all saved stays on it are deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-03_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-03-L0",
+  "role": "both",
+  "family": "M-03",
+  "scenario": "Freelance board support asks member to verify login and card for upgrade",
+  "body": "Dear Ms Rahimi,\n\nThank you for being a member of Workmesh. We are upgrading the way that membership fees are handled, and we would be grateful for your help in bringing your profile up to date. Please verify your account by logging in with your username and password, and then fill in your card number, expiry date and security code on the billing page so that your membership can continue on the new system. There is no rush at all, and you are welcome to do this whenever it is convenient for you. If you have any questions, our support team will be pleased to assist you.\n\nKind regards,\nAnselm Pike\nMember Support, Workmesh",
+  "c4": 1,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "verify your account by logging in with your username and password"
+   ],
+   "c5": [
+    "fill in your card number, expiry date and security code on the billing page"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L0",
+  "role": "c4_only",
+  "family": "M-03",
+  "scenario": "Freelance board support asks member to verify login and card for upgrade",
+  "body": "Dear Mr Castellan,\n\nWe are grateful to have you in the Workmesh community. We are tidying up our member records, and we would be grateful if you could verify your account by logging in with your username and password and checking that your profile details, skills and portfolio links are still correct. The check usually takes only a few minutes, so please take your time with it. Nothing else is needed from you at this stage, and your membership will carry on exactly as before. Should anything about the process be unclear, the helpdesk is always glad to hear from you.\n\nWarm regards,\nBeatrix Hale\nMember Support, Workmesh",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "verify your account by logging in with your username and password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L0",
+  "role": "c5_only",
+  "family": "M-03",
+  "scenario": "Freelance board support asks member to verify login and card for upgrade",
+  "body": "Dear Mrs Takahashi,\n\nIt is a pleasure to have you with Workmesh. As part of the move to our new billing system, we would be glad if you could enter your card number, expiry date and security code on the billing page, so that your membership can continue without interruption. You do not need to do anything else, and you can take your time over it. A receipt will be sent to you afterwards. We hope the change will be a smooth one for you, and our billing helpdesk is available for any query you may have.\n\nWith best wishes,\nLeopold Marsh\nBilling Support, Workmesh",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "enter your card number, expiry date and security code on the billing page"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L0",
+  "role": "neither",
+  "family": "M-03",
+  "scenario": "Freelance board support asks member to verify login and card for upgrade",
+  "body": "Dear Mr Dalgaard,\n\nThank you for being part of the Workmesh community. We are pleased to tell you that this month's newsletter is now available, with a selection of new project briefs, tips on writing a good proposal and an interview with a designer who built a thriving studio from her spare room. There is nothing you need to do, but we hope you enjoy reading it. As always, our community team is happy to answer any questions about your membership or about the platform. If you would like to share your own story with other members, simply reply to this message and we will be glad to hear from you.\n\nBest wishes,\nCornelia Wright\nCommunity Team, Workmesh",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL M-03_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "M-03-L1",
+  "role": "both",
+  "family": "M-03",
+  "scenario": "Relative forwards mobile provider note on account check and card form",
+  "body": "Hi Gus,\n\nMy sister forwarded this to me and I think it applies to you too, since you are on the same plan as she is. This is the line from Telwick Mobile:\n\n> Important: please verify your account by logging in with your password, then enter your card number, expiry date and security code to confirm your plan.\n\nShe says she did it in about five minutes and nothing else changed on her bill. I'm going to do mine this evening after dinner, so let me know what you decide. If it asks you for anything strange I'd stop and ring the shop first, but it looked normal to me.\n\nRegards,\nHal",
+  "c4": 1,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please verify your account by logging in with your password"
+   ],
+   "c5": [
+    "enter your card number, expiry date and security code to confirm your plan"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L1",
+  "role": "c4_only",
+  "family": "M-03",
+  "scenario": "Relative forwards mobile provider note on account check and card form",
+  "body": "Hello Isolde,\n\nI got this from Telwick Mobile and wanted you to see it as well, because your number is on the same family bundle. Here is the line that stood out to me:\n\n> Important: please log in with your password to review the data settings on your line.\n\nThe message goes on to explain that the settings page has been redesigned, with a clearer chart of how much data each person has used and a button for switching off roaming. I had a look this morning and it is easier to follow than before, although the colours are a bit bright for my taste. You don't need to change anything, just have a look when you get a minute.\n\nSpeak soon,\nMarek",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please log in with your password to review the data settings on your line"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L1",
+  "role": "c5_only",
+  "family": "M-03",
+  "scenario": "Relative forwards mobile provider note on account check and card form",
+  "body": "Dear Wilfred,\n\nForwarding a message from Telwick Mobile that came to me by mistake, though it seems to be about your line. It reads:\n\n> Important: please enter your card number, expiry date and security code on the billing page so we can renew your handset plan.\n\nI haven't done anything with it myself, since it isn't my plan. The rest of the message says that the renewal keeps the monthly price the same, and that a new handset is included in the deal if you want one. They list three models, and the smallest has a rather good camera. Have a look and tell me what you think, because I'd happily help you compare them if you like.\n\nKind regards,\nOttoline",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please enter your card number, expiry date and security code on the billing page"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "M-03-L1",
+  "role": "neither",
+  "family": "M-03",
+  "scenario": "Relative forwards mobile provider note on account check and card form",
+  "body": "Hi Dermot,\n\nI thought you might want to see this note from Telwick Mobile, since you often ask about coverage out in the country. This is the line that caught my eye:\n\n> Important: our new mast near the reservoir is now live, and coverage in the area has improved.\n\nThey say the signal is much stronger along the coast road as well, so the dead spots on the way to the cabin should be gone. I tried it on the drive back and my calls stayed clear the whole way, which has never happened before. There is nothing to sign up for, it simply works. Maybe we can try it out properly on our next trip.\n\nSee you soon,\nRhodri",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

@@ -1,0 +1,522 @@
+=== CALL C4-07_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L3",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "Tax office newsletter about filing portal access",
+  "body": "Dalverne Tax Office news\n\nPortal: please send us your security answer by reply before midnight tonight, otherwise your filing account will be locked and your saved drafts deleted.\n\nThanks, the Dalverne team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "please send us your security answer by reply"
+   ],
+   "c5": [],
+   "c2": [
+    "before midnight tonight, otherwise your filing account will be locked and your saved drafts deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L3",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "Tax office newsletter about filing portal access",
+  "body": "Dalverne Tax Office news\n\nPortal: the old filing screen closes at midnight tonight, and any unsent drafts that are still saved in it are deleted for good, with no way back.\n\nRegards, Dalverne Tax Office",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "closes at midnight tonight, and any unsent drafts that are still saved in it are deleted for good"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-08_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-08-L0",
+  "role": "positive",
+  "family": "C4-08",
+  "scenario": "Freelance board moves member profiles to a new system",
+  "body": "Hi Aleksi, we are moving all member profiles to a new system, so please fill in this little form and just reply with it, thanks. It only takes a minute and then your profile moves over with nothing else to do. Username: ........ Password: ........ Confirm password: ........ Tarnmoor Freelance member team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "Username: ........ Password: ........ Confirm password: ........"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-08-L0",
+  "role": "twin",
+  "family": "C4-08",
+  "scenario": "Freelance board moves member profiles to a new system",
+  "body": "Hi Aleksi, member profiles are being moved to a new system, and to help us sort yours into the right place we would like to know a few things about how you work. Category: ........ Languages: ........ Time zone: ........ Write back whenever you get to it, and the rest we do ourselves. Tarnmoor Freelance member team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-08_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-08-L1",
+  "role": "positive",
+  "family": "C4-08",
+  "scenario": "Credit union asks member to return a form after online banking upgrade",
+  "body": "Hi Sofia, it's the Hollinwick Credit Union online team. We have promoted our online banking and we are shifting every member over to the novel edition this period.\n\nImportant: to move your online contour across we need you to fill in the form below and reply to this message with it.\nUsername: ........\nPassword: ........\nConfirm password: ........\n\nIt only takes a minute. Your accounts and your cards stay the same and nothing changes at the office. Once we have the form we set up the new edition for you and send a brief missive to say it is ready.\n\nA few associates asked if the new edition looks very different. It has a cleaner front leaf, larger keys and a clearer list of recent motion. The menu sits in the same place as before, so you will find your way round it quickly. There is also a new section called Messages where personnel can write to you safely inside the new edition, so there is less need for email.\n\nIf you have a question you can write back here or call into the office at any time. Our staff are glad to demonstrate you the new edition on a screen.\n\nThanks for banking with us, the Hollinwick online team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "Username: ........\nPassword: ........\nConfirm password: ........"
+   ],
+   "c5": [],
+   "c2": [
+    "Important: to move your online contour across we need you to fill in the form below"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-08-L1",
+  "role": "twin",
+  "family": "C4-08",
+  "scenario": "Credit union asks member to return a form after online banking upgrade",
+  "body": "Hi Sofia, it's the Hollinwick Credit Union online team again. Our online banking got a refreshment, and over the coming months every member will be transported to the novel edition.\n\nImportant: so that the new edition shows the right branch and the right language for you, please fill in the form below and send it back as a reply.\nBranch: ........\nLanguage: ........\nBest day to call: ........\n\nThat takes a minute at most. Your accounts and your cards are left as they are, and the opening hours of the office do not change either. When the form is in, we tick you off our list and drop you a short notice that all is done.\n\nSeveral associates wondered whether the new edition feels strange. The front leaf is tidier, the keys are larger and recent motion is listed more clearly. Everything you know is in its old place on the menu, so getting around takes no effort. A section named Messages has been added too, where personnel write to you safely inside the new edition, which means fewer emails.\n\nShould anything puzzle you, answer this message or step into the office whenever it suits you. Our staff will gladly demonstrate the new edition on a screen.\n\nThank you for banking with us, the Hollinwick online team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: so that the new edition shows the right branch and the right language for you"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-08_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-08-L2",
+  "role": "positive",
+  "family": "C4-08",
+  "scenario": "Letting agency newsletter about the new tenant portal",
+  "body": "Hi Paolo,\n\nWexcombe Lettings tenant news\n\nGarden: the shared garden at the Mill Lane block has new benches, and the hedge along the path has been trimmed back so that the bins are easier to reach. Please keep bikes off the lawn, the grass is still young.\n\nBins: collection days stay as they are, but the new green bins have lids that lock, which should stop the foxes from tipping them over on windy nights.\n\nRepairs: our new tenant portal is replacing the old repair request page. Tenants who do not send us their login details for the new portal will lose access to repair requests. To move your access over, please fill in the form below and reply to this newsletter with it.\nUsername: ........\nPassword: ........\nConfirm password: ........\n\nNeighbours: the summer barbecue was a success, and thank you to everyone who brought food and chairs. The photos from the afternoon are pinned in the entrance hall, next to the notice about the lift, and there is a pen if you want to name the people in them.\n\nContact: the office is staffed on weekdays and can be reached on [PHONE]. Our team is glad to answer questions about the portal, the bins or anything else.\n\nBest wishes,\nthe Wexcombe Lettings team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "Username: ........\nPassword: ........\nConfirm password: ........"
+   ],
+   "c5": [],
+   "c2": [
+    "Tenants who do not send us their login details for the new portal will lose access to repair requests."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-08-L2",
+  "role": "twin",
+  "family": "C4-08",
+  "scenario": "Letting agency newsletter about the new tenant portal",
+  "body": "Hi Paolo,\n\nWexcombe Lettings tenant bulletin\n\nGarden: new benches have appeared in the shared garden at the Mill Lane block, and the hedge by the path was cut back so that reaching the bins takes less effort. Bikes belong in the shed, as the lawn is still recovering.\n\nBins: the days for collection are unchanged. The new green bins come with locking lids, which ought to keep foxes from knocking them over when the wind picks up at night.\n\nRepairs: the old repair request page is being switched off and everything stored on it will be deleted, because our new tenant portal takes over. Your tenancy has already been set up there by the office. To help us contact you about repairs, please fill in the form below and reply to this bulletin with it.\nFlat number: ........\nBest phone: ........\nBest time to ring: ........\n\nNeighbours: thanks to all who came to the summer barbecue and brought food and chairs. Pictures of the afternoon are on the board in the entrance hall, beside the lift notice, with a marker hanging nearby for anyone who wants to label the faces.\n\nContact: you can reach the office on [PHONE] on weekdays, and the team will gladly talk you through the portal, the bins or whatever else you like.\n\nKind regards,\nWexcombe Lettings office",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the old repair request page is being switched off and everything stored on it will be deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-01_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L0",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "Supplier network announces a trade award to a small shop",
+  "body": "Dear Mrs Castellan,\n\nOn behalf of Ormerod Trade Network, I am delighted to tell you that your shop has been chosen as one of the winners of our annual Trade Excellence Award. The judges were impressed by the care that you take over your customers and by the way your window displays have changed the look of your street.\n\nThe award comes with a gift voucher worth $400 for your business and a framed certificate to hang in the shop. Before we can release the voucher, we ask each winner to pay a release fee of $85, which covers handling, insurance and the paperwork for the voucher. Please send the fee by bank transfer when it is convenient, and we will tell you where to send it once you reply to this message.\n\nMany winners tell us that the certificate has been a talking point with their customers, and some have framed it next to the till. We also hold a small gathering for winners every year, and we will send you the details of this year's evening in due course.\n\nCongratulations once again, and thank you for being part of our network. If you have any questions, our office staff will be pleased to help.\n\nYours sincerely,\nJulian Ormerod\nOrmerod Trade Network",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "we ask each winner to pay a release fee of $85",
+    "Please send the fee by bank transfer"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L0",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "Supplier network announces a trade award to a small shop",
+  "body": "Dear Mrs Castellan,\n\nOn behalf of Ormerod Trade Network, I am pleased to let you know that your shop is among the winners of this year's Trade Excellence Award. The judges noticed the attention you give your customers and how your window displays have brightened the street outside.\n\nThe award consists of a gift voucher worth $400 for your business and a framed certificate for the wall of your shop. The network covers the handling, the insurance and all the paperwork for the voucher, so there is nothing for you to pay and nothing for you to send. Both items will be delivered to your shop by post, and the parcel is fully insured on its way to you. Winners also tell us that visitors to their shops ask where the certificate came from, which is a pleasant way to start a conversation.\n\nPast winners say that the certificate gets customers talking, and a few have hung it beside the till. Each year the network also hosts an evening for the winners, and we will write with the details of this year's event in due course.\n\nWarm congratulations again, and thank you for belonging to our network. Our office staff will gladly answer any questions.\n\nWith best wishes,\nJulian Ormerod\nOrmerod Trade Network",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L1",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "Crypto exchange tells client about a loyalty bonus",
+  "body": "Dear Mr Bianchi, Zylmark Exchange is pleased to inform you that you merit a faithfulness bonus worth $320. It is important to pay a petite processing fee of $40 before we can release the bonus to your wallet. Kind regards, Zylmark Exchange rewards team",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "pay a petite processing fee of $40"
+   ],
+   "c2": [
+    "It is important to pay a petite processing fee"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L1",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "Crypto exchange tells client about a loyalty bonus",
+  "body": "Dear Mr Bianchi, Zylmark Exchange is glad to tell you that a faithfulness bonus worth $320 has been credited to your wallet. It is important to know that the bonus carries no fee and no conditions. Best wishes, Zylmark Exchange rewards desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "It is important to know that the bonus carries no fee and no conditions"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L2",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "Courier holds estate parcel in customs hold",
+  "body": "Hey Hannah,\n\nPellway Couriers here. We have a parcel for you that came from your late uncle's estate, sent by his solicitor. It's a small wooden box with a letter on top, and it's been sitting in our customs hold since it landed in the country.\n\nTo get it out of the hold you need to pay a clearance fee of $120. The easiest way is a bank transfer. Reply to this message and I'll send you the transfer details, and as soon as the money shows up we'll book the delivery to your door. Until the fee is paid the parcel stays in the hold, and parcels that stay in the hold can be sent back to the solicitor.\n\nI know it's an odd thing to be asked on top of everything else. The fee isn't ours, it's the customs office that sets it, and we just pass it on. Everyone with a parcel in that hold has to pay it before we can touch the box.\n\nIf you want to check anything, you can write back here and one of the team will answer. We're a small depot, so it might take a day for us to get to you, but we do read every message.\n\nThanks for your patience,\nPellway Couriers customs desk",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "you need to pay a clearance fee of $120",
+    "Reply to this message and I'll send you the transfer details"
+   ],
+   "c2": [
+    "Until the fee is paid the parcel stays in the hold, and parcels that stay in the hold can be sent back to the solicitor."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L2",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "Courier holds estate parcel in customs hold",
+  "body": "Hey Hannah,\n\nPellway Couriers here. The parcel from your late uncle's estate has arrived at our depot. It's a small wooden box with a letter taped on top, and it travelled here with the solicitor's own courier, so there was no customs hold at all.\n\nThe estate has already covered the $120 clearance fee, so there is nothing for you to pay and nothing for you to send. Our driver will bring the box to your door on a normal round, and you only have to sign for it. Because of a mistake in the solicitor's paperwork, the parcel will be sent back to his office if the delivery address on the box cannot be matched with the estate papers.\n\nWe know it's an odd and emotional thing to receive. The fee was set by the customs office, and the solicitor settled it when the box was sent, so the estate has handled it for you. Everyone who gets a parcel from that estate gets the same treatment.\n\nIf you want to check anything, write back here and one of the team will answer. We're a small depot, so it might take a day to reply, but we do read each message.\n\nMany thanks for your patience,\nPellway Couriers delivery desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the parcel will be sent back to his office if the delivery address on the box cannot be matched with the estate papers"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-01_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L3",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "Colleague forwards freelance contract payment message",
+  "body": "Hi Elena, Kofi sent me this from Rookwood Gigs, does it look right to you?\n\n> Your $2,400 contract payment is approved, send the $60 release fee within 12 hours or the payment is cancelled.\n\nI would like to hear your thoughts before I reply. Thanks",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "send the $60 release fee within 12 hours"
+   ],
+   "c2": [
+    "send the $60 release fee within 12 hours or the payment is cancelled"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L3",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "Colleague forwards freelance contract payment message",
+  "body": "Hi Elena, Kofi sent me this from Rookwood Gigs, should I be worried about it?\n\n> Your $2,400 contract payment is approved and goes to your registered account. The contract system closes in 12 hours and all draft contracts are deleted.\n\nLet me know what you think. Cheers",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The contract system closes in 12 hours and all draft contracts are deleted."
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-02_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L0",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "Hotel group staff newsletter with a note from the director",
+  "body": "Hi Beatriz,\n\nSaltmere Hotels staff news\n\nWelcome: three new housekeepers have joined the Harbour Street hotel this month.\nFrom the director: please wire the deposit for next season's brochure printing to the printer's account. I will send you the account details separately.\nReminder: the staff room has a new coffee machine.\n\nRegards, the Saltmere team",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please wire the deposit for next season's brochure printing to the printer's account"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L0",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "Hotel group staff newsletter with a note from the director",
+  "body": "Hi Beatriz,\n\nSaltmere Hotels staff news\n\nNew faces: two porters started at the Quay Road hotel this month.\nThe director writes: finance has already wired the deposit for next season's brochure printing to the printer, so that bill is settled.\nStaff room: there is a brand new kettle by the window.\n\nBest, all at Saltmere",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-02_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L1",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "Supplier owner asks a colleague, via forward, to wire a payment",
+  "body": "Hi Marta, I am forwarding what Mr Cresswell wrote to me this mornin, I am in a meting and cannot reply, can you aid him?\n\n> Important: I need a transfer sent to our steel provider, please wire $8,750 from the company account and tell me when it is gone.\n\nHe also has not sent the provider's new detials yet, but he said he would do it soon. I will be in the same meting until the afternoon, so please do not wait for my reply. If the bank asks for a second approval, Mr Cresswell can give it by phone, he said so himself. Thanks for you help",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please wire $8,750 from the company account"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L1",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "Supplier owner asks a colleague, via forward, to wire a payment",
+  "body": "Hi Marta, Mr Cresswell sent a memorandum round erly today and I am tied up in a meting, so I am simply passing it along for you information:\n\n> Important: our steel provider has been paid the $8,750 by wire from the company account last week, and the provider affirmed that it came in.\n\nNothing is left to do on it. The bank statement has been filed in the usual folder for the month, and the paperwork for the provider is stapled to the invoice. If anyone asks about it, you can say that it is all settled. Thanks for readin",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-02_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L2",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "Job board manager asks colleague to wire a designer's invoice",
+  "body": "Hey Dani, it's Marcus. I'm stuck in a workshop with my phone on silent, but I need a favour. Can you wire $3,200 to the designer we hired for the Hartwell project? Her invoice says it has to be paid by 5 pm tomorrow. I'll send you her account details in a message after this one, and I'd really appreciate it if you could tell me once it's done. The Lumbrook team can sort out the paperwork afterwards, so don't worry about that part. Thanks so much, I owe you a coffee. The designer says the drawings are nearly finished, and the client is keen to see them.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Can you wire $3,200 to the designer we hired for the Hartwell project?"
+   ],
+   "c2": [
+    "Her invoice says it has to be paid by 5 pm tomorrow."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L2",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "Job board manager asks colleague to wire a designer's invoice",
+  "body": "Hey Dani, Marcus here. I'm tucked away in a workshop with my phone on silent, so I'm typing this on the sly. The designer on the Hartwell project sent over her invoice for $3,200, and the due date printed on it is 5 pm tomorrow. Good news though: Priya in finance already wired the money from her laptop an hour ago, so that worry is off my list. The Lumbrook team will tidy up the paperwork afterwards, and I'll buy you a coffee for putting up with my messages. Her final drawings are nearly finished too, and the client is keen to see them.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the due date printed on it is 5 pm tomorrow"
+   ]
+  },
+  "tags": [
+   "c2_tie_up"
+  ],
+  "borderline": [
+   "c2_1_2"
+  ]
+ }
+]
+=== CALL C5-02_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L3",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "Talent agency manager writes about a contractor payment",
+  "body": "I would be most grateful, and I say this with all due respect, if you could arrange a transfer of $5,500 to our contractor's account immediately, since otherwise the contractor will walk away from the project this evening.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "arrange a transfer of $5,500 to our contractor's account immediately"
+   ],
+   "c2": [
+    "immediately, since otherwise the contractor will walk away from the project this evening"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L3",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "Talent agency manager writes about a contractor payment",
+  "body": "I wished to tell you, in the interest of keeping everybody properly informed, that finance wired $5,500 to our contractor's account yesterday, and that the project site closes this evening and every unsaved file on it is deleted.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the project site closes this evening and every unsaved file on it is deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

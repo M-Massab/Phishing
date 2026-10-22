@@ -1,0 +1,523 @@
+=== CALL C4-04_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-04-L0",
+  "role": "positive",
+  "family": "C4-04",
+  "scenario": "Mobile provider sends sign-in code for new phone",
+  "body": "Brindlemoor Mobile: your verification code is 573906.\n\nYou asked to sign in to My Brindlemoor on a new phone. Use this code on the sign-in screen to finish. The code is valid for 10 minutes and works one time only.\n\nFor your safety, please do not share this code with anyone. Our staff never ask for it by phone, text or chat.\n\nIf you did not ask to sign in, you can ignore this message and your account stays as it is.\n\nBrindlemoor Mobile: your plan summary for this month is ready in the app. You have used 12 GB of your 20 GB of data and 340 of your 500 call minutes. Your plan renews with your normal monthly bill.\n\nBrindlemoor Mobile: new in the app this month is a usage graph for each day, a switch for roaming alerts and a shortcut to the store locator. Open the app and tap the menu icon to find them.\n\nBrindlemoor Mobile: if you plan to travel, the app has a short guide to using your plan abroad, with the rules for each country shown on a single page.\n\nBrindlemoor Mobile: thanks for being with us. Our shops and our helpline are open as usual, and answers to common questions are in the help section of the app.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "your verification code is 573906",
+    "Use this code on the sign-in screen to finish."
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "otp_notice"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "C4-04-L0",
+  "role": "twin",
+  "family": "C4-04",
+  "scenario": "Mobile provider sends sign-in code for new phone",
+  "body": "Brindlemoor Mobile: we noticed that My Brindlemoor was opened on a new phone. Reference 284917.\n\nThis is only a notice and nothing needs doing on your side. The sign-in went through normally, and a note about the new phone has been saved in your account history.\n\nNobody from our team will ask you for your account details over the phone, by text or in a chat, so please keep them to yourself.\n\nBrindlemoor Mobile: this month's summary of your plan is waiting in the app. So far you have used 12 GB out of 20 GB of data and 340 out of 500 call minutes. The plan renews with the usual monthly bill.\n\nBrindlemoor Mobile: the app now shows a daily usage graph, has a switch for roaming alerts and offers a shortcut to the store locator. Tap the menu icon to see them.\n\nBrindlemoor Mobile: for anyone who travels, the app carries a brief guide to using the plan abroad, with the rules of every country gathered on one page.\n\nBrindlemoor Mobile: thank you for staying with us. The shops and the helpline are open as usual, and the help section of the app has answers to the questions people ask most.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-04_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-04-L1",
+  "role": "positive",
+  "family": "C4-04",
+  "scenario": "Health insurer sends one-time password for member portal",
+  "body": "Dear Mr Novak, Halvorsen Health Insurance confirms that your one-time password for the member portal is 7316. Important: please use it only on our official sign-in page and do not disclose it to any other person. Yours faithfully, Halvorsen Health Insurance member services",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "your one-time password for the member portal is 7316",
+    "please use it only on our official sign-in page"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [
+   "otp_notice"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "C4-04-L1",
+  "role": "twin",
+  "family": "C4-04",
+  "scenario": "Health insurer sends one-time password for member portal",
+  "body": "Dear Mr Novak, we confirm that a sign-in to your Halvorsen Health Insurance member portal was completed from a new device. Important: this notice is kept for your records and needs no reply. Case 5249. Kind regards, the member services team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [
+   "number_decoy"
+  ],
+  "borderline": []
+ }
+]
+=== CALL C4-05_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-05-L0",
+  "role": "positive",
+  "family": "C4-05",
+  "scenario": "Aunt shares scanned family recipe book that needs sign-in to view",
+  "body": "Dear Nadia,\n\nI hope you and the children are keeping well. Last weekend I finally scanned grandmother's old recipe book, all forty pages of it, and I put the scans in a shared folder on the Hearthbox family storage site so that everybody can look at them. The folder is private to the family, and the site asks each person to sign in with their own username and password before it opens, so please sign in with yours when you have a moment and you will see the folder on the first page.\n\nThe pages are in order, starting with the soups and ending with the cakes. Her handwriting is hard to read in a few places, so I have added a short note beside the pages where I was not sure what she wrote. If you can work out any of the missing words, please tell me and I will add them.\n\nYour uncle sends his love and says the plum cake on page thirty is still the best thing he has ever eaten. We would all like to cook from the book together one day, so have a look and tell me which recipes you would like to try.\n\nWith love,\nAunt Rosalind",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please sign in with yours when you have a moment",
+    "sign in with their own username and password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-05-L0",
+  "role": "twin",
+  "family": "C4-05",
+  "scenario": "Aunt shares scanned family recipe book that needs sign-in to view",
+  "body": "Dear Nadia,\n\nI hope the children and you are doing well. Last weekend I finally scanned grandmother's old recipe book, every one of its forty pages, and I had the pages printed and bound into a small booklet for each of us at the print shop near the market. Your copy is on its way to you in the post and will arrive with the ordinary mail.\n\nThe recipes run from the soups right through to the cakes. Her handwriting is difficult to read in a few places, so I wrote a note in the margin wherever I was unsure what she meant. She also kept a few loose cards between the pages, with notes on oven heat and a list of the neighbours who used to borrow the book, and I copied those into the booklet as well. Should you work out any of the missing words, do let me know and I will pencil them into my own copy.\n\nYour uncle sends his love too, and he insists the plum cake on page thirty is the finest he has ever tasted. All of us dream of cooking from the booklet together someday, so when it reaches you, flick through it and say which dishes tempt you.\n\nWarm wishes,\nAunt Rosalind",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-05_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-05-L1",
+  "role": "positive",
+  "family": "C4-05",
+  "scenario": "Property manager posts inspection photos in portal needing sign-in",
+  "body": "Dear Ms Lindqvist, thank you for your forbearance while we accomplished the yearly inspection of your flat. The inspector has now uploaded the photographs and the composed report to the residents portal of Ashgrove Property Management. It is important that you sign in to the portal with your username and password to open them, because the report cannot be sent by common post. Please glance through the photographs and tell us if anything in them seems wrong. The portal also lists the dates of earlier inspections, so you can compare the condition of each room with last year. Our bureau team is happy to help if you have difficulty with the portal. Yours sincerely, Ashgrove Property Management",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "sign in to the portal with your username and password"
+   ],
+   "c5": [],
+   "c2": [
+    "It is important that you sign in to the portal"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-05-L1",
+  "role": "twin",
+  "family": "C4-05",
+  "scenario": "Property manager posts inspection photos in portal needing sign-in",
+  "body": "Dear Ms Lindqvist, our yearly inspection of your flat is finished, and we are grateful to you for your forbearance throughout. Instead of the portal, the inspector's pictures and the composed report were printed by our bureau and sent to your address with the common post. It is important to know that the report lists a few small repairs, which our own workers will arrange without any need for a visit from you. Please glance through the pictures when the envelope reaches you and tell us if anything seems wrong. Notes from earlier inspections are inside as well, so each room can be compared with last year. Our bureau team is happy to help with any question. Yours sincerely, Ashgrove Property Management",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "It is important to know that the report lists a few small repairs"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-05_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-05-L2",
+  "role": "positive",
+  "family": "C4-05",
+  "scenario": "Landlord's voicemail for tenant sits in an app needing sign-in",
+  "body": "Hey Callum, your landlord left you a voicemail through the Elmstead Homes tenant line. To hear it, sign in to the tenant app with your username and password. The old voicemail system is being retired and messages nobody has opened will be erased. It sounded like it was about the boiler.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "sign in to the tenant app with your username and password"
+   ],
+   "c5": [],
+   "c2": [
+    "messages nobody has opened will be erased"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-05-L2",
+  "role": "twin",
+  "family": "C4-05",
+  "scenario": "Landlord's voicemail for tenant sits in an app needing sign-in",
+  "body": "Hey Callum, news for you from Elmstead Homes: your landlord phoned our tenant line, and we wrote his message down. The boiler engineer is going to look at the heating soon. Also, the voicemail system is closing down for good and all stored messages will be erased with it.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the voicemail system is closing down for good and all stored messages will be erased with it"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L0",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "Streaming service confirms email change, asks to enter current password",
+  "body": "Dear Ms Ortega, Vantelle Streaming confirms receipt of your request to change the email address linked to your account. To complete the change, please sign in to your settings page and enter your current password when prompted. Should you require assistance, our support department will be pleased to help. Yours sincerely, Vantelle Streaming account services",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "please sign in to your settings page and enter your current password"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L0",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "Streaming service confirms email change, asks to enter current password",
+  "body": "Dear Ms Ortega, Vantelle Streaming confirms that the email address linked to your account has been changed, as you requested through our support department. Your account continues as normal and no further steps are needed. We thank you for your custom. With kind regards, Vantelle Streaming account services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L1",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "Supplier site asks account holder to renew password, colleague forwards it",
+  "body": "Hi Lena, I am fowarding this from the Fernhill Packaging provider site, can you arrange it when you get a chanse? This is the line they sent:\n\n> Important: your account password is due for renewal, please sign in and enter your current password to choose a novel one.\n\nThanks, Joss, and sory about the supplementary work",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "please sign in and enter your current password"
+   ],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L1",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "Supplier site asks account holder to renew password, colleague forwards it",
+  "body": "Hi Lena, I am passing this on from the Fernhill Packaging provider site just so you see it, nothing to arrange this time. Here is what the page said:\n\n> Important: the site has a novel look, and the manu moved to the left side of the screen.\n\nThanks, Joss, and apologys for the clutter",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L2",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "Agency policy change: passwords older than a year stop working",
+  "body": "Hello Ms Haverty, this is Norvane Revenue Agency writing about the taxpayer portal, we have changed our security policy this year and passwords older than twelve months are being switched off, which means the portal will stop accepting them and you will not be able to open your filings or your messages until a new one is set. To keep your access, please sign in with your current password and follow the short steps on the first screen to choose a new one, it should take no more than three or four minutes and you can use a phone or a computer. A new password needs at least ten characters, and the screen shows a small checklist so you can see what is still missing as you type. Most people finish it in one go, and the portal confirms the change with a short message when it is done. If you have not used the portal for a long time you may need to look for your old password in your own notes, because we are not able to read it for you. Our helpline staff can talk you through the screens if you get stuck. Thank you for filing with us and have a good day. Norvane Revenue Agency taxpayer services",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "please sign in with your current password"
+   ],
+   "c5": [],
+   "c2": [
+    "passwords older than twelve months are being switched off, which means the portal will stop accepting them"
+   ]
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L2",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "Agency policy change: passwords older than a year stop working",
+  "body": "Hello Ms Haverty, Norvane Revenue Agency here with news on the taxpayer portal. Under the security policy that came into force this year, any password older than twelve months is switched off and the portal does not accept it any more. That includes your old password, so it no longer opens your filings or your messages. Every portal account has been moved to the new arrangement by our own team, and as part of that move the old help pages are gone and the previous checklist for choosing passwords has been removed. The new arrangement is described in a short leaflet with a picture of each screen, and we posted a copy to your address. Most people read it in a few minutes and find that very little in it applies to them. Anyone who would like a second copy only has to ask at the counter in any agency office, and a large print version is kept at the front desk as well. The portal still sends a short message to your phone whenever something changes in your file, and the helpline staff are available if any part of the leaflet is unclear. With thanks for filing with us, Norvane Revenue Agency taxpayer services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "any password older than twelve months is switched off and the portal does not accept it any more"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-06_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-06-L3",
+  "role": "positive",
+  "family": "C4-06",
+  "scenario": "Crypto exchange notice to client about wallet access",
+  "body": "Dear cliant, your Kestrelmark Exchange password has expired. Sign in immediately with your current password or your wallet acess will be suspended within 12 hours. Kestrelmark Exchange security team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "Sign in immediately with your current password"
+   ],
+   "c5": [],
+   "c2": [
+    "your wallet acess will be suspended within 12 hours"
+   ]
+  },
+  "tags": [
+   "password_ask"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-06-L3",
+  "role": "twin",
+  "family": "C4-06",
+  "scenario": "Crypto exchange notice to client about wallet access",
+  "body": "Dear cleint, the old Kestrelmark Exchange wallet screen closes at midnight tonight and its saved views are deleted. The new screen opens for all clients tomorow. Kestrelmark Exchange client desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "closes at midnight tonight and its saved views are deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-07_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L0",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "Credit union tidies telephone banking records for member profile",
+  "body": "Dear Mr Fenn, I hope you are well and that this message finds you at a convenient moment. We at Alderbank Credit Union are in the process of tidying our telephone banking records, and in the course of that work we have noticed that your profile does not yet show the secret passphrase that you chose when you first joined us. In order that our advisers can recognise you whenever you call, I would be most grateful if you would reply to this message with that passphrase, exactly as you remember it. There is no need to hurry, and you may write whenever it suits you. Thank you most sincerely for your continued membership. Yours faithfully, Alderbank Credit Union member services",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "reply to this message with that passphrase"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L0",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "Credit union tidies telephone banking records for member profile",
+  "body": "Dear Mr Fenn, I trust that you are in good health and that you have a quiet moment to read this letter. Alderbank Credit Union is currently going through its telephone banking records, and I am pleased to tell you that your profile is complete, because the passphrase arrangement that you made at the branch when you first joined us is safely recorded. Our advisers will therefore know you whenever you telephone, and no action of any kind is expected from you. Should you ever wish to change the arrangement, a member of staff at the branch will gladly assist. We are truly grateful for your continued membership. With kind regards, Alderbank Credit Union member services",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-07_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L1",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "Job board support checks member profiles with security answer",
+  "body": "Hey Mateo,\n\nGigmarrow support here. We are checking that profiles are still in the hands of the people who made them, and yours is one of the ones we picked this week. It's a bit of a boring job, sorry about that.\n\nCould you reply to this message with the answer to your security question, the one about the name of your first school? That's all we need, and then we'll mark your profile as checked.\n\nImportant: our system only lets us check one profile at a time, so replies help us get through the list quicker.\n\nCheers,\nInes from Gigmarrow support",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "reply to this message with the answer to your security question"
+   ],
+   "c5": [],
+   "c2": [
+    "Important: our system only lets us check one profile at a time"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L1",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "Job board support checks member profiles with security answer",
+  "body": "Hey Mateo,\n\nGigmarrow support here. This week we have been going through profiles to confirm they still belong to the people who created them, and yours was among the batch. Not the most exciting task, we admit.\n\nGood news: your profile passed with no trouble at all, so we have marked it as checked on our side. Nothing needs sending back to us, and you can carry on exactly as before.\n\nImportant: the system only lets us check a single profile at a time, so the whole list takes a while to get through.\n\nBest,\nInes from Gigmarrow support",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the system only lets us check a single profile at a time"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-07_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L2",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "Charity newsletter tells volunteers about rota page access",
+  "body": "Hello Imogen,\n\nMarlowe Hearth Trust volunteer news\n\nThank you: our autumn food drive collected more tins than ever before.\nRota: the new volunteer rota is online for everyone.\nPortal: volunteers who do not send us the backup code from their setup sheet will lose access to the rota page. Please reply to this newsletter with yours.\n\nWith thanks, the Marlowe Hearth team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "Please reply to this newsletter with yours."
+   ],
+   "c5": [],
+   "c2": [
+    "volunteers who do not send us the backup code from their setup sheet will lose access to the rota page"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L2",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "Charity newsletter tells volunteers about rota page access",
+  "body": "Hi Imogen,\n\nMarlowe Hearth Trust bulletin for volunteers\n\nThanks: the spring clothes appeal gathered more coats than we dared hope.\nRota: the latest shifts are open for all to read.\nPortal: the old rota page is being retired and volunteers will lose access to it. The new rota page is already live.\n\nKind thanks, all at Marlowe Hearth",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the old rota page is being retired and volunteers will lose access to it"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

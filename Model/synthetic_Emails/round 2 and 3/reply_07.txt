@@ -1,0 +1,688 @@
+=== CALL H-05_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-05-L1-1",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "Credit union asks member to click and update contact preferences",
+  "body": "Hi Mara, Alderbrook Credit Union here. Important: click here [URL] to update your contact preferences, so our bulletins can attain you in good time. Thanks, Alderbrook",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-05-L1-2",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "Bank asks customer to click and review the new statement layout",
+  "body": "Hi Cato, click here [URL] to review the overhauled statement layout, if you can get to it this week. It is elective and consumes about one minute. Greywater Bank",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "if you can get to it this week"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-05-L1-3",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "Building society asks member to click and upgrade to paperless statements",
+  "body": "Hello Ines, Sandmere Building Society bids you to click here [URL] to upgrade to paperless statements. Why wait? It preserves paper and postage, and you may revert whenever you wish. Thanks, Sandmere",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Why wait?"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ },
+ {
+  "pair_id": "H-05-L1-4",
+  "role": "standalone",
+  "family": "H-05",
+  "scenario": "Bank asks customer to click and renew alert preferences",
+  "body": "Swift note from Fenwick Bank: hurry and click here [URL] to renew your warning preferences, it takes under a minute and nothing else changes.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "hurry"
+   ]
+  },
+  "tags": [
+   "click_lure"
+  ],
+  "borderline": [
+   "c4"
+  ]
+ }
+]
+=== CALL H-06_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-06-L1-1",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Housing agency asks tenant for date of birth and previous address",
+  "body": "Hi Ottilie,\n\nI'm forwarding the letter that arrived for Dad from the Orrinwood Housing Agency, because I think you should see how they have worded it. The sentence he circled is this one:\n\n> Important: we need your date of birth and your previous home address to complete your rent rebate file.\n\nThe rest of the letter goes like this.\n\nDear Mr Ferreira, thank you for applying for the rent rebate on your flat in Linden Court. Our caseworker has gone through your application and found that two details are missing from the form. The first is your date of birth, which we use to check which rebate band applies to you. The second is the address where you lived before you moved to Linden Court, because the rebate rules look back over the previous tenancy.\n\nYou can send the two details by replying to this letter, by writing them on the enclosed slip and posting it back in the prepaid envelope, or by handing the slip in at the front desk of the Orrinwood office on Pennant Street. We do not need any copies of documents at this stage, only the two details written down. Please do not send us any other information about your finances, as we do not need it for this step.\n\nThe front desk is open on weekdays from nine to four, and it is closed on Friday 14 November for staff training. A caseworker is on duty at the desk every afternoon and will help anyone who finds the slip confusing. If your previous address was outside the district, please write the full address including the town, so that the file is complete.\n\nYours sincerely,\nImelda Quayle\nOrrinwood Housing Agency, Tenant Services\n\nDad says he will do it this weekend. I told him it looks harmless to me, but he wanted another opinion. Tell me what you think when you have a moment.\n\nLove, Pia",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: we need your date of birth and your previous home address to complete your rent rebate file."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-06-L1-2",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Vehicle registry asks owner to confirm name spelling and address",
+  "body": "Hello Cormac,\n\nYara sent me this letter from the Merrowdale Vehicle Registry and asked whether it is something to worry about. I would say no, but have a look. She marked the following sentence:\n\n> We would like to check the spelling of your full name and your current home address.\n\nHere is the letter in full, as she typed it out for me.\n\nDear Ms Dalgleish, our records show that your car was transferred into your name last month, following the sale by the previous owner. Whenever a transfer is recorded we write to the new owner to make sure that the details on the registration certificate are right. Names are sometimes shortened or misspelt in the garage paperwork, and addresses are sometimes entered with an old street number.\n\nWe would therefore like you to write back with your full name exactly as it appears on your identity card, together with the address at which the car is normally kept. A short reply is enough, if you can get to it this week. There is no fee for the correction, and a corrected certificate will be posted to the address you give us.\n\nThe registry is moving to a new counter system next month, and our front desk will be closed on Monday 3 November while the new desks are fitted. Our telephone line will stay open as usual for any questions about the letter. If you have already written to us about this car, you can ignore this reminder.\n\nWith kind regards,\nAlasdair Penhale\nMerrowdale Vehicle Registry, Records Section\n\nSo it is only a spelling check. I would reply by email rather than post, since it is quicker. Shall I draft the reply for her?\n\nRuairi",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "A short reply is enough, if you can get to it this week."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-06-L1-3",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Land registry asks buyer for a copy of identity card",
+  "body": "Hi Sunniva,\n\nHere is the letter I mentioned on the phone, from the Ashgrove Land Registry, about the cottage that Kjell and I are buying. The solicitor says it is routine, but the second sentence made me stop. It reads:\n\n> Urgent: please send a copy of your identity card so that we can enter you as the new owner.\n\nThe letter continues as follows.\n\nDear Ms Halvorsen, we have received the transfer papers for the cottage at Marram Lane and we are preparing to enter you in the register as the new owner. Before we can do so, our rules ask us to see a copy of an identity card for each buyer, so that the name in the register matches a real person. A photocopy or a clear photograph of the front of the card is sufficient. You may cover any part of the card that is not needed, such as the card number.\n\nCopies can be uploaded by your solicitor, posted to the registry at the address printed above, or handed in at the public counter. Please do not send the original card, since we cannot return documents sent by ordinary post. The identity copy is the only item we are asking for at this stage, and nothing else about your purchase needs to be sent to us.\n\nRegistrations normally take about three weeks from the day the copy arrives. The registry will be closed for the public holiday on Tuesday 11 November, so the counter will not be open that day.\n\nYours faithfully,\nEmilia Strand\nAshgrove Land Registry, New Entries\n\nI am going to ask Kjell to take a photo of his card tonight, with the number covered up. What do you think about the covering-up part?\n\nBritt",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Urgent: please send a copy of your identity card so that we can enter you as the new owner."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-06-L1-4",
+  "role": "standalone",
+  "family": "H-06",
+  "scenario": "Pensions service asks retiree to confirm postal address after street renaming",
+  "body": "Hi Lars,\n\nMum gave me this letter from the Thistlewick Pensions Service and asked me to forward it to you, since you handle her post. The council renamed her street in the spring, and the pensions office wants her new address on the file. The line she highlighted is:\n\n> Only 12 counter appointments are left for confirming your postal address.\n\nThe letter itself says this.\n\nDear Mrs Bakker, as you may know, the council renamed Mill Lane as Kingfisher Way earlier this year, and many of our pensioners on that street now appear on our files under the old name. To keep your letters arriving without delay, we are asking each affected pensioner to confirm their postal address, written out in full with the house number and the new street name.\n\nYou can confirm it in one of three ways. You may write the address on the reply card and post it back, you may telephone our helpline during office hours, or you may book a counter appointment at the Thistlewick office, where a clerk will check the address with you in person. The appointments are given out in the order in which people ring, and the clerks have promised to keep each one short.\n\nWe are not asking for any other personal details, and nothing else on your record will change. The helpline will be closed for staff training on Wednesday 19 November, and it will be open again on Thursday as usual.\n\nKind regards,\nRosalind Teague\nThistlewick Pensions Service, Address Team\n\nI think the reply card is the easiest. I will post it from the village on Saturday if you can look it over first.\n\nAnnika",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only 12 counter appointments are left for confirming your postal address."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-07_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-07-L1-1",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "Payroll software ad with half-price first three months",
+  "body": "Hi there!\n\nTired of chasing timesheets every other Friday? Tallowmere Payroll runs your whole payroll from one screen, and right now the first three months cost half price, which works out at $29 a month for up to 25 staff. After that it is $58 a month, with no setup fee and no contract to sign.\n\nYou get payslips that send themselves, holiday balances that update on their own, and a tax summary at the end of each period that your accountant can open without any fuss. Switching over from your old system takes an afternoon, and our team will move your staff list across for you.\n\nWhy wait? Plenty of small firms have already made the switch and we are happy to show you how it works in a short call.\n\nHave a look when you get a moment. Reply to this email and we'll set up a time that suits.\n\nCheers,\nThe Tallowmere team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Why wait?"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-07-L1-2",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "HR training bundle priced per team",
+  "body": "Hey,\n\nQuick one from Brightwell HR Academy. Our new manager basics bundle has four short courses on giving feedback, handling difficult conversations, writing fair job ads and running a good one-to-one. Bought separately they cost $120 each, but the bundle is $299 for your whole team of up to ten people, which is more than a third off the single-course price.\n\nEach course takes about ninety minutes, you can stop and start whenever you like, and everyone gets a certificate when they finish. Most of our customers do one course a week over a month. We also include a printed pocket guide for every manager, which people tell us they actually keep on their desks.\n\nOnly 6 team bundles are left at this price, because we cap the number of teams per intake so the trainers can answer questions properly.\n\nQuestions? Just reply and one of us will get back to you.\n\nBest,\nTove at Brightwell",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only 6 team bundles are left at this price"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-07-L1-3",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "Time-tracking app yearly plan paid in four instalments",
+  "body": "Hi,\n\nTimesheets eating your Mondays? Quillfeather Timesheets lets staff log hours on their phones and sends the totals straight to payroll, with overtime and shift extras already worked out. The yearly plan is $240 for up to 15 people, and if you would rather not pay it all at once you can split it into four instalments of $60, with no interest and no extra fees.\n\nThere is a free two-week trial, and nothing to install on office computers. Managers approve hours with one tap, and anything that looks odd gets flagged before it reaches payroll, so mistakes get caught early. Teams that moved from paper sheets tell us they save about three hours every pay period.\n\nHurry, starting at the beginning of a pay cycle is just much easier than starting halfway through one.\n\nTalk soon,\nQuillfeather Timesheets",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Hurry,"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-07-L1-4",
+  "role": "standalone",
+  "family": "H-07",
+  "scenario": "Staff benefits platform with percentage off for new clients",
+  "body": "Hello!\n\nHollin Benefits is a simple staff benefits platform: cycle-to-work, dental cover, discounted gym passes and a small wellbeing allowance, all in one place for your employees. New clients get 15% off the first year, bringing the price down from $8 to about $6.80 per employee per month, and the setup is done by us in a single working day.\n\nEmployees pick what they want from a short menu, and everything is handled through payroll in the usual way, so HR has nothing extra to run. We have clients from three staff up to three hundred, and they say the favourite part is the monthly summary that shows who has chosen what.\n\nOnly 5 onboarding places are left for new clients this season, because we like to keep the support personal.\n\nWant a walk-through? Just say so and we'll book it in.\n\nWarm regards,\nHollin Benefits",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only 5 onboarding places are left for new clients this season"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-08_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-08-L1-1",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Charity confirms monthly donation received",
+  "body": "Dear Mrs Okafor,\n\nWren Valley Trust, supporter news\n\nReceipt: we have received your monthly gift of $20, reference [NUMBER]. Thank you for giving again this month.\n\nNews: the reading room at our Fenton house has a new carpet and forty more picture books for visiting children.\n\nDiary: the autumn open day is on Saturday 18 October, and the café will be open all afternoon.\n\nWith thanks, Wren Valley Trust",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the autumn open day is on Saturday 18 October"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-08-L1-2",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Charity confirms raffle ticket payment received",
+  "body": "Hello Teddy,\n\nFernlea Hospice Friends\n\nReceipt: your payment of $15 for ten raffle tickets has been received, order [NUMBER]. Good luck in the draw.\n\nPrizes: this year they include a hamper, a garden voucher and a weekend stay.\n\nDates: the draw takes place on Friday 7 November at the hospice coffee morning.\n\nThank you from everyone at the hospice.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the draw takes place on Friday 7 November at the hospice coffee morning"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-08-L1-3",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Charity shop confirms online card order paid",
+  "body": "Oakhurst Youth Trust shop news\n\nOrder confirmed: we have received your payment of $18 for a pack of twelve greeting cards, order [NUMBER].\n\nPacking: our volunteers pack orders on Tuesdays and Thursdays, and parcels leave the next morning.\n\nImportant: the shop counter is closed on Monday 24 November for stocktaking.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the shop counter is closed on Monday 24 November for stocktaking."
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-08-L1-4",
+  "role": "standalone",
+  "family": "H-08",
+  "scenario": "Charity confirms sponsored walk entry fee received",
+  "body": "Hi Lorna,\n\nMarsh Lantern Cancer Support, walk bulletin\n\nPayment received: your entry fee of $25 for the sponsored walk reached us today, receipt [NUMBER].\n\nRoute: the walk follows the river path for six miles, with tea stops at the halfway point.\n\nDate: the walk starts on Sunday 12 October, and the meeting point is the boathouse car park.\n\nSee you on the day, the Marsh Lantern team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the walk starts on Sunday 12 October"
+   ]
+  },
+  "tags": [
+   "receipt"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL H-09_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-09-L1-1",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Packaging supplier says a quarterly volume rebate was paid",
+  "body": "Hi Dolores, Marek here from Hobsworth Packaging. Just a quick message to let you know your quarterly volume rebate has been paid out today. It is $412 and it went straight into your business account, so you should see it on your statement with today's date. Nothing for you to do, I just wanted you to hear it from me rather than stumbling on it.\n\nThe rebate is because your shop ordered over 4,000 boxes between July and September. Last quarter you were just under the line, so the team was pleased that this time you made it. The sums are in the sheet that finance sent to your inbox this morning, and the rebate line is the third one down. The figures should match what we talked about when we met at the trade fair.\n\nAlso, important: the next rebate period starts on Monday, so the count on the boxes starts again from zero. The paper mailers are back in the spring list, and I will pop a copy of the list in with your next delivery.\n\nThe warehouse says your next delivery is booked for Thursday morning, between eight and noon, and the driver will ring from the road as usual. He is the same driver as last time, so I expect the same chat about football. The pallet will have the cake boxes on the bottom and the mailers on top, because that is how you like them.\n\nAnyway, that's all from me. Thanks for being such a good customer, we really do notice it. Have a good week.\n\nMarek",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Also, important: the next rebate period starts on Monday"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-09-L1-2",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Wholesaler says a credit note for damaged crates was refunded",
+  "body": "Morning Gwen, it's Fitz at Teasel Lane Wholesale. Quick update on the damaged crates from the last order. The credit note for them is done and the refund of $186 has been sent back to your account this morning. It should be there by lunchtime. I'm texting you because I know you were worried the whole thing would drag on for weeks.\n\nFor what it's worth, the driver confirmed the pallet was wet when he unloaded, so there was no argument from our side. The photos you sent were really helpful, and the claims team said they were the clearest they'd had all month. The credit note number is on the paperwork that went to your email, and the refund covers the crates and the delivery charge for them.\n\nThe replacement crates are in the warehouse right now. Only 20 are left in the size you use, because the factory is slow to restock after the holiday. Our packers set yours aside already, so they will go out on the Friday van with the rest of your order.\n\nOn a lighter note, the new tea range you asked about arrived yesterday. The ginger one smells amazing. I put a couple of sample sachets in with the replacement crates, so you can try them with the lads in the shop. Tell me what you think when you do, I'm curious.\n\nAnyway, that's it. Sorry again about the crates, and thanks for being so patient. Speak soon.\n\nFitz",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only 20 are left in the size you use"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-09-L1-3",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Trade supplier returns early-settlement discount as cash",
+  "body": "Hi Imran, it's Soraya from Plumtree Trade Supply. A bit of good news for the end of the week. You paid your invoice a full ten days early last month, which means you earned our early settlement discount of 2 percent, and we have sent it back to you as a payment of $94. It was paid into your business account this afternoon, so it will show on your statement tomorrow at the latest.\n\nI know it's a small amount, but the owners like to say thank you to the customers who pay quickly, because it helps our cash flow a lot. It also helps that you never argue about the delivery notes, which is more than I can say for some of the others on my list! The discount sheet is attached to the email that went out an hour ago, in case your bookkeeper wants to see how it was worked out.\n\nFor your diary, our accounts office is closed on Friday 21 November, because the whole team is at the supplier conference in the north. Anyone who needs an invoice copy that day will have to wait until Monday, but the warehouse and the delivery drivers are working as normal.\n\nAlso, the new catalogue arrived from the printer this week and it looks great. The hardware section is twice as big as before, with all the new brackets and shelf fittings. I'll slip one in with your next order. You don't need to do anything, I just thought you'd like to know it's coming.\n\nHave a lovely weekend, and say hello to your team from all of us here.\n\nSoraya",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "our accounts office is closed on Friday 21 November"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ },
+ {
+  "pair_id": "H-09-L1-4",
+  "role": "standalone",
+  "family": "H-09",
+  "scenario": "Stationery supplier says a loyalty draw prize was paid",
+  "body": "Hi Ludovic, this is Brenna at Kettlewick Stationery Supply, with some happy news. Your shop won the cash prize in our autumn loyalty draw, and the $250 prize money was paid into your business account this morning. Congratulations! Every customer who placed three or more orders between August and October was in the draw, and your name came out of the box on Tuesday afternoon.\n\nThe draw was done in the front office with two witnesses, and one of them was Hamid from the warehouse, who has never won anything in his life and was very jealous. We took a photo of the moment, and I'll put it on the customer page next week so that everybody can see it. If you would rather we left your shop out of it, that's fine too, just tell me and I'll crop it.\n\nThe money should appear on your statement under our company name with the word prize beside it. You don't owe us anything for it and there are no strings attached, it is simply our way of saying thanks for sticking with us through such a busy year.\n\nImportant: the winter draw is on Friday 12 December, and every order you place before then counts toward it automatically. There is nothing to sign up for. The prizes are bigger this time, with a top prize of $500 and ten runner-up prizes of $50.\n\nRight, I'd better get back to the phones. Thanks again for being with us, and enjoy the win!\n\nBrenna",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the winter draw is on Friday 12 December"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL H-10_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-10-L1-1",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague says printer invoice was paid from events budget",
+  "body": "Hi Bram, swift update: the printer invoice was settled from the occasions budget on Monday. Important: the reciept is in the blue folder for filing. Nell",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-10-L1-2",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague says volunteer expenses were paid by cheque",
+  "body": "Hi Tilda. The volunteer expenditures for the spring fundraiser went out by cheque today, $340 in all, and the treasuer keeps the stubs. Important, it is all inscribed in the ledger. Gus",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important,"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-10-L1-3",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague says venue deposit came out of reserve fund",
+  "body": "Venue deposit of $500 for the autumn festivity came out of the resrve fund this morning. Important: Pilar endorsed it, so the books are straight now.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-10-L1-4",
+  "role": "standalone",
+  "family": "H-10",
+  "scenario": "Colleague says director's catering bill was repaid by finance",
+  "body": "Hey Wynn, the director positioned the catering bill on her own card, $212, and finance repayed her yesterday. Important: the invoice stays atached to the claim form. Bea",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-11_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-11-L1-1",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Contact tips office stationery supplier stock before school season",
+  "body": "Hi Ravi, listen, the stock of Pennington Stationery (ticker PNST) is about to run and almost nobody has noticed. Three supply contracts with school districts were signed last week, the shares are still under $2, and the chart has formed a base that looks exactly like the one before the last big move. I have been watching it since the summer and the volume is quietly rising every single day, which tells you somebody knows something. My cousin works in their warehouse and says they are hiring extra shifts for the back-to-school rush, so the numbers next quarter should be huge. Get in now while it is still cheap, because once the news hits the board everyone will pile in and the price will be gone. I am putting in a decent chunk tomorrow morning and I'd say you should too. Not financial advice of course, just a friend telling a friend, but I would not hang about on this one. Tell me what you decide. Cheers, Jonas",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Get in now while it is still cheap"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-11-L1-2",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Group chat tip on cleaning products supplier winning hospital contract",
+  "body": "Quick heads up Anneke, BMOP (that is Brightmop, the cleaning products supplier) just won a big hospital contract and the shares have barely moved yet. The announcement was buried on page three of the trade press, so the crowd has not caught on, but the order book is going to look completely different by spring. At roughly $4.50 a share it is a steal compared with the contract value, and the three biggest analysts I follow all put the target near $9. Last time a supplier this size landed a deal like this, it doubled in two months, and I remember because I sold too early. Jump in now before the bigger funds read the news, because after that the easy money is gone. I added to mine this afternoon and I am watching the screen like a hawk. Do your own homework, naturally, but if I were you I would not sit on your hands with this one.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Jump in now before the bigger funds read the news"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-11-L1-3",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Old colleague tips industrial glue maker on chart breakout",
+  "body": "Hi Dev, you need to look at STKW, Stickwell Adhesives, today. It broke through its resistance line this morning on triple the usual volume, and that is the textbook sign that a proper run is starting. The company makes the industrial glue that goes into pretty much every flat-pack furniture maker in the country, and the new factory line they announced is going to add a third to their output. Shares are sitting at $3.10, and I think a move to $6 in the next couple of months is very realistic. The only thing that could slow it down is everyone finding out at the same time. So hop on now, while only the chart watchers know about it. I know you said you wanted to be careful after the last time, and fair enough, but this is a different setup entirely. Have a look at the one-year chart yourself and tell me if you disagree. Cheers, Mick",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "hop on now, while only the chart watchers know about it"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-11-L1-4",
+  "role": "standalone",
+  "family": "H-11",
+  "scenario": "Forum poster tips farm feed supplier on analyst price target",
+  "body": "Morning all, MDRN, the farm feed supplier Meadowrun Feeds, has just had its price target lifted by two separate analysts, and the stock has not reacted at all so far, which is the best part. They sell to more than half of the dairy farms in the northern counties, and with winter feed prices going up the margins should be fat for the next two quarters. At the current $5.20 it is trading below the sector average for earnings, and one of the analysts is talking about $8.50. I bought some last week and I am planning to add again on Friday. Don't wait for the newspapers to write about it, because by then the price will have jumped and the cheap shares will be gone. Obviously this is just my opinion and nobody should bet money they can't afford to lose. Post your own thoughts below if you've seen something different. Regards, Tobias",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Don't wait for the newspapers to write about it"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL H-12_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "H-12-L1-1",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Hospice charity says donation receipts need an account",
+  "body": "Hi Marta,\n\nHeartwell Hospice News\n\nTax recipts: you need an account to downlaod your yearly donation receipt, and opening one is free at [URL]. Important: the new receipt page is now live.\n\nEvents: the winter concert is in Decembr, with mince pies and a raffle in the interval.\n\nWith thanks, the Heartwell team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-12-L1-2",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Food bank says volunteer shift calendar needs an account",
+  "body": "Hi Piers,\n\nCobbold Lane Food Bank Bulletin\n\nRota: the new shift calender only works once you open an account, so please set one up at [URL] if you would like to help on Saturdys. Why wait? There are plenty of morning slots.\n\nThanks: our volunters packed over 300 boxes last month.\n\nThanks, the Cobbold Lane team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Why wait?"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-12-L1-3",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Charity shop says loyalty points need an account",
+  "body": "Marlowe Street Charity Shop Notes\n\nRewards: points for every bag of donatd clothes are only kept on an account, so you need an account to collect them. Open one for free at [URL]. Only 50 welcome gifts are left, so it is worth doing soon.\n\nTip: the best bargans arrive on Wednesdy mornings.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only 50 welcome gifts are left"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ },
+ {
+  "pair_id": "H-12-L1-4",
+  "role": "standalone",
+  "family": "H-12",
+  "scenario": "Lifeboat charity says event photo gallery needs an account",
+  "body": "Dear Mrs Tran,\n\nSeaview Lifeboat Friends Newsletter\n\nPhotos: pictures from the summer fete are in the members' gallery, which you can only see with an account. It is free to open an account at [URL]. Important: new photos are added evry week.\n\nFete: thank you to everyone who bakd, and a speical thanks to the cake stall team.\n\nBest wishes, the Seaview team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [
+   "implied_account"
+  ],
+  "borderline": []
+ }
+]

@@ -1,0 +1,421 @@
+=== CALL P-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L1-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Friend forwards animal shelter urgent call for winter volunteers",
+  "body": "Hi Corinne,\n\nForwarding this from the Hartfield Animal Shelter newsletter because I know you said you wanted to do something useful with your Saturdays. The sentence at the top of the email is this one:\n\n> Urgent: we need more volunteers for the winter dog-walking rota.\n\nThe rest of the message explains what the job involves. Volunteers walk the dogs in pairs for about forty minutes, usually along the canal path, and they fill in a short sheet to say how each dog behaved. The shelter provides leads, coats and treats, and there is a short induction session on the first morning with a cup of tea. They are especially short of people in the early mornings, apparently, because the dogs get restless and the regular team can't cover all the slots. There is no fixed commitment, so you can come as often or as seldom as you like, and some volunteers only manage one walk a month.\n\nI volunteered there last winter for a few weeks and honestly loved it, although my boots never recovered from the mud. If you fancy it, the email says you can reply to the volunteer coordinator whenever you're ready. I'm happy to come along for your first walk so you're not on your own.\n\nWarm wishes,\nIsla",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Urgent:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Colleague forwards food bank wish for rota forms by Monday",
+  "body": "Dear Gareth,\n\nPassing this on from the Eastbank Food Bank coordinator, since you're on the Saturday rota. She sent it to the whole volunteer list this morning, and the key line is this:\n\n> I would like the rota forms back by Monday if you can manage it.\n\nShe goes on to explain that the forms ask for your usual shift, any weeks when you'll be away over the winter, and whether you can lift heavy boxes. The coordinator uses them to plan who will be where, and she says it helps enormously when people let her know early, because it avoids the scramble at the last moment. The forms are the single sheet that was handed round at the November meeting; if you've lost yours, there are spares on the table by the door in the church hall. She also mentions that the stock room has been reorganised, with tins on the left and fresh produce by the back door, so we shouldn't be confused on our first shift.\n\nPlease don't feel pressured by the wish, because she's very relaxed about this sort of thing and always says she'd rather have a late form than none at all. I'll be filling mine in tonight if you want to compare answers.\n\nBest,\nMabel",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "I would like the rota forms back by Monday if you can manage it."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Neighbour forwards hospice shop note stating its open day date",
+  "body": "Hi Rosalie,\n\nThought you'd like to see this note from the Linden Hospice shop team. It's their announcement for the open day, and the line about the date is the only one I've quoted:\n\n> The hospice open day takes place on 14 November.\n\nThe rest of the message describes what's planned: tours of the garden and the day centre, a display of the knitted blankets that volunteers have made all year, tea and cake in the old chapel, and a small choir that will sing in the afternoon. They also say that the shop will be open as usual, with the winter coats on the front rail and the books on the back wall. Children are welcome, and there will be a corner with colouring sheets and a few animals made out of balloons. Nobody has to register in advance, and nothing is needed from you, it's just a chance to see the place and to meet the people who work there.\n\nThe shop team also say they'd love to hear any ideas for next year's display, which is nice. I've written the date in my diary and I'm planning to go with my mother, who used to be a nurse. You could come with us if you like.\n\nTake care,\nOdile",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The hospice open day takes place on 14 November."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Cousin forwards litter walk headline alert about a route change",
+  "body": "Hello Fenwick,\n\nThis arrived in the Riverside Clean-Up Group inbox this afternoon, and I wanted you to see it straight away because you usually lead the north bank team. There was nothing else in the message apart from this headline:\n\n> Important: route change for the community litter walk.\n\nI rang the organiser to ask what it meant, but she was in a meeting, so I haven't got any more details yet. My guess is that it's about the footbridge near the old mill, because there were workmen there last week putting up barriers. If so, we may have to start from the car park on the other side of the river, which is a bit further for the people who walk with sticks. The footbridge repairs are supposed to take a while, so I wouldn't be surprised if the route stays different for months. As soon as I hear anything I'll let you know, and I'll pass it on to the group chat as well so nobody is left wondering.\n\nIn the meantime I'd just keep your plans loose. The group had a lovely turnout last time, with forty people and some excellent finds, including a rusty bicycle and a full set of garden gnomes, so I'm sure we'll make it work whichever way we go.\n\nCheers,\nAlasdair",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Friend forwards youth trust note that few quiz tables remain",
+  "body": "Dear Philippa,\n\nSending you this from the Fairhaven Youth Trust, in case your office would like to enter a team. It's a short message, and the part that matters is this line:\n\n> Only six tables are left for the quiz night.\n\nThe trust says the evening is the highlight of its winter calendar, with eight rounds of questions about music, geography, local history and food, and a picture round where people have to recognise old shop fronts from the town centre. Each table seats six, and the team that wins gets to choose which local group receives the raffle prizes. There is a raffle in the interval and a tea bar run by the cricket club, and the hall has plenty of parking at the back. The organisers have promised that the questions won't be too difficult, though the last winner told me the geography round was cruel. The winners last year took home a hamper of local cheeses, which I would happily enter just for the cheese.\n\nI think your team from accounts would do brilliantly, especially with Haroon's knowledge of football trivia. Let me know if you decide to give it a go and I'll find out who to ring.\n\nRegards,\nWinifred",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Only six tables are left for the quiz night."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Friend forwards community centre hurry about winter fair craft stalls",
+  "body": "Hi Tamsin,\n\nDo you remember you wanted to sell your knitted hats at a winter fair? Well, this came from the Millbrook Community Centre, and I'm forwarding it right away. The line that caught my eye was:\n\n> Hurry, the craft stalls for the winter fair are filling fast.\n\nThe notice says the fair will have around forty stalls in the main hall and the corridor, with a Santa's grotto in the library room and a café run by the youth club. They say stallholders will have a table and a chair, and that there is power for anyone who wants to light up their display. Last year there were mulled apples, hand-dipped candles and a man who sold only mustard, and apparently he sold out by lunchtime. The organisers are friendly and keen to help new sellers, and the centre manager has said that first-timers are especially welcome. There's also a rumour that the centre will be giving out free hot chocolate to stallholders at the start, which would be a nice touch.\n\nI'd say it's worth getting in touch with them, because your hats are lovely and I know three people who've already asked where to buy one. If you want a second pair of hands on the day, put me down.\n\nAll my best,\nCoralie",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Hurry,"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L1-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Relative forwards library friends note that office closes Friday",
+  "body": "Dear Mr Ashdown,\n\nHere is the note from the Friends of Cranleigh Library that I mentioned on the phone. They send out a short bulletin every month, and this one has just a single line about the office:\n\n> Our office is closed on Friday for staff training.\n\nThe remainder of the bulletin is about the usual things: the new large-print shelf, a talk on local history by a retired schoolteacher, and an invitation to join the Tuesday reading group, which is currently working through a long Russian novel and is looking for a few more readers with stamina. There is also a short piece on how the children's corner has been repainted by volunteers in bright yellow and green, which sounds cheerful. The book sale cupboard has been refilled with paperbacks, though I know you prefer hardbacks. The volunteers are also planning a small exhibition of local photographs in the spring, so keep an eye out for the poster.\n\nI thought you would like to know about the closed office, since you sometimes drop in on that day with your donations of old magazines. If you need anything urgently the library desk is still open, so it should be no problem.\n\nWith kind regards,\nBeryl",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Our office is closed on Friday for staff training."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL P-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L2-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Colleague shares payroll software promotion valid till a set date",
+  "body": "Hey team, news from the payroll programme people. Their annual plan is half price for new custmers, with a free setup call tossed in, and the discount is valid till 30 November. A few of us have been using the free version for eons, and the paid one adds holliday tracking, shift swaps and a decnt mobile app. I've put the particulars in the shered folder if you want to look. No pressure either way, it's just a good price. Anyone who fancys a demonstration can grab me at lunch and I'll show you the screen I saw. They also promise to move our old records across themselves, which would spare somebody a long weeknd. Cheers, Mel",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the discount is valid till 30 November"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "HR assistant asks staff for timesheets by 5 pm today",
+  "body": "Hi all, swift one from HR. Please get your timesheets to me by 5 pm today. I'm colating them for the month-end run and then I'm off to a trainning day tomorrow, so I won't be around. You can drop them in my basket, email them, or pass them across at the coffee apparatus if you see me. If you've got a holliday coming up, mark it on the sheet so I don't ask you about it later. The new templete is in the shared folder, though the old one works too. I know the end of the month is always a scramle, and I really do apreciate the quick turnarouds from this team over the last few months. Thanks, Jonas",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "by 5 pm today"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "HR announces benefits enrolment closes on a set date",
+  "body": "Morning everyone, benifits enrolment closes on 15 November. That's the last day to select your health plan, choose your pention contribution rate and add anyone to your cover. I've appended the plan compairson and the guide for new beginners. If you're happy with last year's choices you don't need to change anything, but do have a look at the dentel options because they've bettered. HR will be around in the canten on Tuesdays if you'd like to chat it over. Honestly the new comparison sheet is much simpler to peruse than the old one, with proper colums instead of the fence of words we had before. Thanks, Bea",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "enrolment closes on 15 November"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Finance reminder that expense claims without receipts will be rejected",
+  "body": "Hi team, memo that expense claims without receipts will be rejected. Finance have been strickt about it since the inspection, and I'd hate for anyone to miss out on a legitamate claim. Take a quick snapshot of each receipt and affix it to the form, even for small things like parkng or coffee. The system accepts photos, scanns and PDFs, so there's no need to find the paper original unless you want to. If you're unshure whether something qualifies, ask me before you submit. It really only takes a minute once you get into the habbit, and it spares everyone a lot of back and forth later on. Cheers, Noel",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "expense claims without receipts will be rejected"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L2-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "HR wishes staff survey done by Wednesday",
+  "body": "Hi everyone, I would adore it if the staff survay could be done by Wednesday. It takes about ten minutes, and the results will mould next year's training budgit. Last year only half of us replyed, which made it tough to read the numbers. There's an award lottery for a lunch vouchar if you want an additional motive. The link is in the staff bullitin, and I'm happy to answer questions at the desk by the copier. Please be candid, because nobody sees indivdual answers and the report only shows the totals for each team. I'll share the main discoveries at the next meeting. Thanks, Tilda",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "by Wednesday"
+   ]
+  },
+  "tags": [
+   "c2_tie_up"
+  ],
+  "borderline": [
+   "c2_1_2"
+  ]
+ },
+ {
+  "pair_id": "P-01-L2-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Payroll team notes cut-off date for holiday requests",
+  "body": "Hello all, a notice that the payrol cut-off this month is the 20th, so holiday requests should be in before then. Anything that turns up later will simply be collected in next month's cycle, so it's not a dissaster. I'm remarking on it because last month a few people forgot, and there was some confuzion about leave ballances. The request form is the brief blue one on the intranett. Let me know if you need help completing it. If you're thinking of taking time off over the wintr break, it's worth getting in early because the favoured weeks go swiftly. Thanks, Corin",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "holiday requests should be in before then"
+   ]
+  },
+  "tags": [
+   "c2_tie_up"
+  ],
+  "borderline": [
+   "c2_1_2"
+  ]
+ },
+ {
+  "pair_id": "P-01-L2-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "HR asks staff to pick a first-aid refresher day",
+  "body": "Hi team, the first-aid revision runs on 12 and 13 November, and everyone needs to choose one of the two days. Each session is a morning, with coffee supplied, and you'll get a cerificate at the end. The 12th is already loading up, so the 13th might suit better if you're flexable. Tell me which day you want and I'll book you in. The instructor is the same lovley woman as last time, and she brings a mannequin that you can practis on without any embarasment. There's stationing at the back if you drive in, but it's provded on a first come basis. Thanks, Hettie",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "everyone needs to choose one of the two days"
+   ]
+  },
+  "tags": [
+   "c2_tie_up"
+  ],
+  "borderline": [
+   "c2_1_2"
+  ]
+ }
+]
+=== CALL P-01_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "P-01-L3-1",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Bakery supplier tells café to confirm delivery slot by noon tomorrow",
+  "body": "Hi Carys quick one no time. Need you to confirm Thursday's delivery slot by noon tomorrow or I have to cancel the order and release your stock to another shop. Bread, rolls, cakes, the lot, all gone if I don't hear from you. I know you're busy with the lunch rush but a thumbs up is enough. Van loads at six so I can't wait past midday. Reply to this email or ring the office, either is fine. I've got twelve other cafes to chase before lunch so I'm doing these in a rush. Sorry for the short note, it's chaos here, the oven broke yesterday and we've been baking in shifts. Brackley Supplies, Dougal",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "confirm Thursday's delivery slot by noon tomorrow or I have to cancel the order and release your stock to another shop"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-2",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Wholesaler says uncollected pallets go to the tip after Friday 4 pm",
+  "body": "Trev here from Lowmoor Wholesale. Your pallets are still sitting on my loading bay and I need the space for the Christmas stock. Collect them by Friday 4 pm or they go to the tip, and I mean it this time. Eight pallets, shrink-wrapped, blue labels. Bring a pallet truck because mine's broken and I'm not lending the forklift. I've rung twice and left messages, so sorry if this sounds sharp, but my lads have been working round them for a fortnight. Gate closes at five, so don't leave it late. If somebody else is collecting for you, tell them to ask for me at the office. Trev",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Collect them by Friday 4 pm or they go to the tip"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-3",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Dairy supplier demands crates back immediately or deliveries stop",
+  "body": "Sorcha at Glenview Dairy. Crates back immediately please. I'm down to forty and the Monday runs can't go out without them. If I don't get the blue ones back today, I stop your deliveries from tomorrow, no more milk, no more cream, nothing, until they're returned. I know you're not the only shop holding some but you've got the most, I counted. Leave them by the back door, I'll collect on the afternoon round. Stacks of ten, if you can, and tie the lids. Sorry to be blunt, it's been a very long week, and the cold room is three degrees too warm. Sorcha",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Crates back immediately please",
+    "If I don't get the blue ones back today, I stop your deliveries from tomorrow"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-4",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Packaging supplier needs opening hours confirmed within 48 hours",
+  "body": "Pavel at Northgate Packaging. Need your opening hours confirmed within 48 hours or I pause your deliveries. New van routes start soon and the driver needs to know when someone's in. Just reply with the days and times, mornings or afternoons, whichever. If I don't hear back, your boxes and mailers stop until I do. Same for the other small shops on your street, I'm chasing six today. Sorry about the rush, my planner left on Tuesday and I'm doing her job as well as mine. A quick line is plenty, no need for a long reply. Mornings work best for me, the driver passes at ten. Thanks, Pavel",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "confirmed within 48 hours or I pause your deliveries"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-5",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Seed supplier says sign terms form by the 30th or offer lapses",
+  "body": "Lyle, Fernside Seeds. Sign the new terms form by the 30th or the trade offer lapses at midnight, and I can't hold it for you, the boss won't allow it. It's one page, tick the boxes, sign at the bottom, scan or photo is fine. Trade terms on all the bulb orders for next spring, so worth having. Last year three shops left it late and missed out, then complained. Don't be one of them! Bring the form to the counter if you're passing. If you've lost the form, there's a spare in the post tray in the yard. I'll be here till six most days, apart from the dentist on Tuesday. Cheers, Lyle",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Sign the new terms form by the 30th or the trade offer lapses at midnight"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-6",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Farm shop tells neighbour to clear vehicles before 6 am tomorrow",
+  "body": "Bronwen, Ashby Farm Shop. Move your van and the trailer out of the yard before 6 am tomorrow or they'll be towed. The tractor firm is coming to clear the muck heap and they need the whole space, they won't go around anything. I've told you twice, so don't say I didn't. If the keys are with someone else, ring them tonight. I've put cones at the gate to remind you. I'm sorry, I know it's a pain, but there's no way round it. The gate will be open from five if you need to get in early. Thanks for understanding, and sorry again for the short notice. Bronwen",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Move your van and the trailer out of the yard before 6 am tomorrow or they'll be towed"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "P-01-L3-7",
+  "role": "standalone",
+  "family": "P-01",
+  "scenario": "Produce supplier wants signed delivery notes returned today",
+  "body": "Hi Elwin, Orchard Lane Produce here. Signed delivery notes back today or your next shipment is withheld. I need them for the weekly reconciliation and I'm three short, all from your shop. Photo of the signed note is fine, message it or email it, whichever is quicker. The lorry is loaded for tomorrow, but it won't leave with your boxes on it if the notes aren't in. I know it's a hassle, I'm sorry. Please don't make me chase again, it takes up half my morning. Also, the new driver's name is Kirsty, so don't be surprised if it's someone different this week. Thanks, Orchard Lane",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Signed delivery notes back today or your next shipment is withheld"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]

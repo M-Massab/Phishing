@@ -1,0 +1,523 @@
+=== CALL C4-07_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-07-L3",
+  "role": "positive",
+  "family": "C4-07",
+  "scenario": "Supplier newsletter wants authenticator code or trade prices end",
+  "body": "Dear trade customer,\n\nFenmoor order desk news\n\nOrder desk: to keep your trade prices, reply today with the six digit code from your authenticator app. Without it your trade prices end within 24 hours.\n\nDeliveries: the Thursday van now leaves at 7 am, an hour earlier than before.\n\nStock: new brass fittings are in the warehouse.\n\nThe Fenmoor order desk",
+  "c4": 1,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [
+    "reply today with the six digit code from your authenticator app"
+   ],
+   "c5": [],
+   "c2": [
+    "Without it your trade prices end within 24 hours."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-07-L3",
+  "role": "twin",
+  "family": "C4-07",
+  "scenario": "Supplier newsletter wants authenticator code or trade prices end",
+  "body": "Dear trade customer,\n\nFenmoor order desk news\n\nOrder desk: the old trade price list ends within 24 hours, and every order is then billed on the new list, already applied to your shop.\n\nDeliveries: the Thursday van leaves at seven in the morning from now on.\n\nStock: the warehouse has just taken in a delivery of brass fittings.\n\nThe Fenmoor order desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "the old trade price list ends within 24 hours"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-08_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-08-L0",
+  "role": "positive",
+  "family": "C4-08",
+  "scenario": "Job board newsletter offers directory form with password lines",
+  "body": "Hi Jonas,\n\nTaskwren member news\n\nDirectory: our new member directory is open. To join, fill in the form below and reply to this message.\nUsername:\nPassword:\nConfirm password:\n\nTips: add a clear photo to your profile, since clients read those first.\n\nEvents: our online meetup is on the first Tuesday of the month.\n\nBest, the Taskwren team",
+  "c4": 1,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [
+    "fill in the form below and reply to this message",
+    "Password:"
+   ],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-08-L0",
+  "role": "twin",
+  "family": "C4-08",
+  "scenario": "Job board newsletter offers directory form with password lines",
+  "body": "Hi Jonas,\n\nTaskwren member news\n\nDirectory: the new member directory is now open. Our team adds members from the details already on file, so there is nothing to send us.\n\nHint: a clear photo on your profile helps, because clients tend to look at those before anything else.\n\nMeetup: the online get-together takes place on the first Tuesday of every month.\n\nCheers, the Taskwren crew",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-08_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-08-L1",
+  "role": "positive",
+  "family": "C4-08",
+  "scenario": "Job board newsletter form to keep work alerts running",
+  "body": "Hello Mira,\n\nGigfold weekly news\n\nAlerts: to keep your work warnings operating, fill in the form below and send it back. Important: it only takes a minute.\nUsername:\nPassword:\nConfirm password:\n\nTip: reply fast to new postings, as customers elect quikly.\n\nEvents: the portfolio surgery is on Wedensday evening.\n\nSee you soon, Gigfold",
+  "c4": 1,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [
+    "fill in the form below and send it back",
+    "Password:"
+   ],
+   "c5": [],
+   "c2": [
+    "Important: it only takes a minute."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-08-L1",
+  "role": "twin",
+  "family": "C4-08",
+  "scenario": "Job board newsletter form to keep work alerts running",
+  "body": "Hello Mira,\n\nGigfold weekly news\n\nAlerts: our team has moved your work warnings to the new system, so nothing needs sending. Important: the old alert page is now a read-only archve.\n\nTip: a short, friendly reply to new postings is best, as customers elect quickly and remembr names.\n\nEvents: the portfolio surgery is on Tuesday evening.\n\nBest wishes, Gigfold",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important: the old alert page is now a read-only archve."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C4-08_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C4-08-L2",
+  "role": "positive",
+  "family": "C4-08",
+  "scenario": "Charity newsletter form to set up username and password for new portal",
+  "body": "Dear Mrs Pryce,\n\nRoanmere Animal Aid supporter news\n\nSupporter area: we are moving to a new supporter area. To set up your place in it, please fill in the form below and reply to this message.\n\nUsername:\nPassword:\nConfirm password:\n\nSupporters who do not return the form will lose access to their gift history and their tax receipts. A short guide to the new area is pinned to the noticeboard at the sanctuary.\n\nGarden project: the new vegetable beds at the sanctuary are ready for planting, and volunteers are welcome on Tuesday mornings.\n\nShop: the autumn cards have arrived, with a robin design that is already popular.\n\nThank you for your support.",
+  "c4": 1,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [
+    "please fill in the form below and reply to this message",
+    "Password:"
+   ],
+   "c5": [],
+   "c2": [
+    "Supporters who do not return the form will lose access to their gift history and their tax receipts."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C4-08-L2",
+  "role": "twin",
+  "family": "C4-08",
+  "scenario": "Charity newsletter form to set up username and password for new portal",
+  "body": "Dear Mrs Pryce,\n\nRoanmere Animal Aid supporter news\n\nSupporter area: the new supporter area is open, and we have set up every place in it ourselves, so there is nothing to fill in or send back. The old area is being retired, and the gift history stored in it will be deleted. A printed guide to the new area waits at the sanctuary reception.\n\nAllotment: the fresh vegetable beds at the sanctuary are ready to be planted, and helpers can come along on Tuesday mornings.\n\nCards: our autumn cards have come in, and the robin design is selling quickly.\n\nWith thanks from all of us.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old area is being retired, and the gift history stored in it will be deleted."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-01_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L0",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "Job board member lottery asks winner for bank details",
+  "body": "Congratulation from the Talentrow occupation board, your name was drawn in our yearly member lotery and you have won a reward of $5,000. To pay it out we need your bank details, so please send the name of your bank, the name on the account and your account number by reply and our finanse crew will transfer the reward to you. There is no hurry at all and you can answer whenever it suites you. We run the lottery every year to thank members for affixing and answering jobs on the board, and this year more than 2,000 members tooke part. The winners are chosen by a computer programme and the list is checked by our inspectors of accounts. If you have questions about the reward or about how the draw works, our member squad will be gald to explian everything by telephone or by email wich ever you prefer. Please keep a recording of this message for your files. Thank you for beeing part of the board, and congratulation again.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "we need your bank details, so please send the name of your bank, the name on the account and your account number by reply"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L0",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "Job board member lottery asks winner for bank details",
+  "body": "Congratulations from the Talentrow occupation board, we are delighted to say that your name came out of the hat in our yearly member lotery, and the reward of $5,000 is yours. Our finance crew already paid it into the account that you registerd when you joined the board, on Monday, so there is nothing for you to send and nothing to sign. You can check your statment whenever you like, because the money will not go anywhere. The draw is our way of saying thank you to evrybody who affixes and answers jobs on the board, and 2,000 members entered this year, which is a new recrod for us. A computer programme picked the winners, and our inspectors of accounts looked over the list afterwards. Anyone who would like to know more is welcome to ring our member squad or write to them, and they will gladdly go through it. It would be wize to keep a recording of this note for your files. We are gratefull that you belong to the board, and congratulation once more.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-01_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L1",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "University IT desk says laptop prize won, delivery fee due",
+  "body": "Dear student, congratulations: you won a laptop in the IT desk draw. Important: please pay the $35 delivery fee to account number [NUMBER] and we will ship it. Kind regards, IT desk",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please pay the $35 delivery fee to account number [NUMBER]"
+   ],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L1",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "University IT desk says laptop prize won, delivery fee due",
+  "body": "Dear student, the IT desk draw is over and your name came up for a laptop. Important: delivery is free, since the sponsor covered the $35 courier charge on invoice [NUMBER]. Best wishes, IT desk",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "Important:"
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-01_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L2",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "Tax office newsletter says inheritance needs processing fee",
+  "body": "Corrane Revenue news. Estates: an unclaimed inheritance of $48,000 is held in your name. To release it, pay the $120 processing fee to account number [NUMBER]. Unpaid claims lapse. Office hours: weekdays from 9 to 5. Helpline: ask for the estates team on the main number, any weekday morning.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "pay the $120 processing fee to account number [NUMBER]"
+   ],
+   "c2": [
+    "Unpaid claims lapse."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L2",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "Tax office newsletter says inheritance needs processing fee",
+  "body": "Corrane Revenue news. Estates: the unclaimed inheritance of $48,000 has been paid out to the named heirs. The old estates desk is being retired, and files still open on it will be deleted. Counter: open weekdays, nine until five. Helpline: the estates team answers on the main number.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old estates desk is being retired, and files still open on it will be deleted."
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-01_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-01-L3",
+  "role": "positive",
+  "family": "C5-01",
+  "scenario": "University IT newsletter says grant release needs fee within a day",
+  "body": "Dear colleague,\n\nHollowdene University IT desk news\n\nGrants: your research computing grant of $8,000 has been approved. To release it, pay the $250 clearance fee to account number [NUMBER] within 24 hours, or the grant is cancelled and passed to the next applicant.\n\nLabs: the second floor lab is open late on weekdays until 9 pm.\n\nSoftware: the new statistics package is installed on every lab machine, and a short course on it starts next month.\n\nContact: the desk is open from 8 am to 6 pm, and staff will gladly explain the steps for releasing a grant.\n\nIT desk, Hollowdene University",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "pay the $250 clearance fee to account number [NUMBER] within 24 hours"
+   ],
+   "c2": [
+    "within 24 hours, or the grant is cancelled and passed to the next applicant"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-01-L3",
+  "role": "twin",
+  "family": "C5-01",
+  "scenario": "University IT newsletter says grant release needs fee within a day",
+  "body": "Dear staff member,\n\nNews from the Hollowdene IT desk\n\nGrants: the $8,000 research computing grant on your file was paid out by the grants office, and the department met the $250 clearance cost. The old grants portal closes within 24 hours, and all forms saved on it are deleted.\n\nOpening: the second floor lab stays open later on weekdays, until 9 pm.\n\nPrograms: a new statistics package now runs on every lab computer, and a short training course on it begins next month.\n\nHours: the desk keeps its usual times, 8 am to 6 pm, and staff will gladly go through the paperwork if you call.\n\nThe IT desk team",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "The old grants portal closes within 24 hours, and all forms saved on it are deleted."
+   ]
+  },
+  "tags": [
+   "payout_notice"
+  ],
+  "borderline": [
+   "c5"
+  ]
+ }
+]
+=== CALL C5-02_L0 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L0",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "Charity director's newsletter note asks colleague to wire printing bill",
+  "body": "Dear all,\n\nDorrance Hospice staff news\n\nFrom the director: thank you all for the hard work on the autum appeal. The leaflets look wonderfull and the printer delivered them a week ago. Could you arrange a transfer of $1,800 to account number [NUMBER] for the printer's invoice when you get a chance? I would be gratful, and the invoice is in the finance folder.\n\nEvents: the winter concert planning meeting is on Thurday, and everyone is welcome to bring ideaz for the programme.\n\nVolunteers: we have eleven new helpres this month, and a welcome tea will be held in the garden room.\n\nThanks again for everything you do.",
+  "c4": 0,
+  "c5": 1,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "Could you arrange a transfer of $1,800 to account number [NUMBER] for the printer's invoice"
+   ],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L0",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "Charity director's newsletter note asks colleague to wire printing bill",
+  "body": "Dear all,\n\nDorrance Hospice staff news\n\nDirector's note: a big thank you to evrybody who worked on the autumn appeal. The new leaflets arrived last week and look lovley. I have already asked the bank to settle the printer's $1,800 invoice, and the receipt will go in the finance folder, so nobody needs to do anything about it.\n\nEvents: we start planning the winter concert on Thursdy, and all of you can bring suggesions for the programme.\n\nVolunteers: eleven new helpers joined us this month, and there will be a welcome tea in the garden rom.\n\nWith gratitude from all of us.",
+  "c4": 0,
+  "c5": 0,
+  "c2": 0,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": []
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-02_L1 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L1",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "HR director asks payroll clerk to wire training provider",
+  "body": "Dear Ms Abara,\n\nI hope your week is going well. I need a transfer of $2,300 sent to the training provider's account number [NUMBER] for the leadership course that our managers started last month. The provider has asked for payment twice already, and I would rather not let it go on any longer. If you can get to it this week, I would be very grateful.\n\nThe invoice is attached to the payroll folder, and the course code is shown at the top of it. Please copy me in when the transfer has gone through, so that I can tell the provider. I am in meetings for most of the week, so a reply by email is best.\n\nThank you for always being so helpful with these things. I will see you at the team lunch on Friday.\n\nKind regards,\nReinout Salvesen\nHR Director, Glenvale Training Partners",
+  "c4": 0,
+  "c5": 1,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "I need a transfer of $2,300 sent to the training provider's account number [NUMBER]"
+   ],
+   "c2": [
+    "If you can get to it this week, I would be very grateful."
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L1",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "HR director asks payroll clerk to wire training provider",
+  "body": "Dear Ms Abara,\n\nGood morning, and thank you for your help with the payroll run. A short note about the management course that began last month: finance paid the training provider's invoice of $2,300 on Monday, and the provider has confirmed that the money arrived. Payroll has nothing further to do. If you can get to it this week, please file the confirmation in the payroll folder, next to the invoice.\n\nThe confirmation carries the course code at the top, which is the reference the auditors will ask about. I am away in meetings for most of the week, so I will not be able to look in the folder myself until Friday.\n\nMany thanks again, and enjoy the team lunch on Friday.\n\nBest wishes,\nReinout Salvesen, HR",
+  "c4": 0,
+  "c5": 0,
+  "c2": 1,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "If you can get to it this week, please file the confirmation in the payroll folder"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-02_L2 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L2",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "Provider manager forwards boss's wire request for tower contractor",
+  "body": "Hi Imogen,\n\nForwarding the message that the regional director sent me this morning, because it needs to go through your desk and not mine. This is the sentence that matters:\n\n> I need a transfer of $9,400 sent to the contractor's account number [NUMBER], by 3 pm on Friday.\n\nHere is the rest of what she wrote. The contractor finished the work on the new mobile tower at the northern site last week, and the site manager has signed off the job sheet. The contractor has not yet been paid for the final stage, and the director would like the payment to leave our side before the end of the week so that the contractor can move on to the next site without waiting. She said that the quote and the invoice are both in the project folder, and that the amounts match to the cent.\n\nShe also asked me to say that she is travelling and will not be able to take calls until the evening, so any questions about the payment should go to me, and I will pass them on. I have checked the folder myself and the invoice looks normal, with the same layout as the earlier ones. If you want to see the signed job sheet, I have a copy on my desk.\n\nCould you let me know when the transfer has gone through? I will tell her as soon as I hear, because she will want to give the contractor the good news herself.\n\nThanks a lot,\nJoris at Skylark Mobile",
+  "c4": 0,
+  "c5": 1,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "I need a transfer of $9,400 sent to the contractor's account number [NUMBER]"
+   ],
+   "c2": [
+    "by 3 pm on Friday"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L2",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "Provider manager forwards boss's wire request for tower contractor",
+  "body": "Hello Imogen,\n\nSending you a note from the regional director that reached me early today, as it affects your diary more than mine. The line she highlighted was this:\n\n> The contractor's site pass for the northern tower expires at 3 pm on Friday, so the final visit has to be booked before then.\n\nSome background for you. The crew building the new mobile tower at the northern site wrapped up last week, and the site manager has put his signature on the job sheet. Finance settled the contractor's final stage on Tuesday, so nothing is owing, and the director simply wants the last inspection visit entered in the calendar while the pass still works. The quote, the invoice and the receipt are all filed in the project folder, and the figures agree to the cent.\n\nThe director is on the road and cannot take calls until the evening, so please send any questions about the visit to me and I will relay them. I looked through the folder myself and nothing struck me as unusual, since the layout matches the earlier jobs. A copy of the signed job sheet sits on my desk if you would like to see it.\n\nWhich day suits you best for the inspection? I will tell her once I know, because she is keen to confirm it with the contractor straight away.\n\nMany thanks,\nJoris at Skylark Mobile",
+  "c4": 0,
+  "c5": 0,
+  "c2": 2,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "expires at 3 pm on Friday, so the final visit has to be booked before then"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
+=== CALL C5-02_L3 ATTEMPT 1 ===
+[
+ {
+  "pair_id": "C5-02-L3",
+  "role": "positive",
+  "family": "C5-02",
+  "scenario": "Internet provider boss wants wire within the hour or lines are cut",
+  "body": "Dear Mr Hale, please wire $4,200 to account number [NUMBER] within the hour, or the supplier will cut our line contract and every customer loses service. Skylark Mobile accounts",
+  "c4": 0,
+  "c5": 1,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [
+    "please wire $4,200 to account number [NUMBER]"
+   ],
+   "c2": [
+    "within the hour, or the supplier will cut our line contract"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ },
+ {
+  "pair_id": "C5-02-L3",
+  "role": "twin",
+  "family": "C5-02",
+  "scenario": "Internet provider boss wants wire within the hour or lines are cut",
+  "body": "Dear Mr Hale, finance settled the $4,200 supplier invoice [NUMBER] this morning, but our old billing system is switched off within the hour and its stored invoices are deleted. Skylark Mobile accounts",
+  "c4": 0,
+  "c5": 0,
+  "c2": 3,
+  "evidence": {
+   "c4": [],
+   "c5": [],
+   "c2": [
+    "our old billing system is switched off within the hour and its stored invoices are deleted"
+   ]
+  },
+  "tags": [],
+  "borderline": []
+ }
+]
